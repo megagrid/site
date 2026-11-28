@@ -1,27 +1,28 @@
 {
-  "updated": "2026-11-28T02:07:18Z",
+  "updated": "2026-11-28T19:17:57Z",
   "total": 60,
   "itens": [
     {
-      "id": "tarifas_45390",
-      "titulo": "Conta de luz: Aneel mantém bandeira tarifária verde em dezembro",
-      "lead": "Conta de luz: Aneel mantém bandeira tarifária verde em dezembro",
-      "fonte": "Expressão Rondônia",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaFdvdVdwS0c2cUc5d1A1NC1ia1ZudG9lM05TMUdWTGcyQ3pkZWZTbGhLc1JsTERqSTBobEwtSVNNWjFLTVJsZjRWSjA2X2hwOVIxZkZiSTZ6MkdBOUtSSXpRaGpPZlVkeXJRZm5DY3pQRkNzU1dzUGF5VWRDaFNER0dHT0ZMam5pU0hVQi12SThUM2pXeUFRa05lODQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "id": "tarifas_67519",
+      "titulo": "Conta de luz terá bandeira verde em dezembro, anuncia Aneel",
+      "lead": "Conta de luz terá bandeira verde em dezembro, anuncia Aneel",
+      "fonte": "SeLigaPB",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTjRmbVlDYnRPd3VpU2NuS0F4VjZmd2M0bDlDWDVRNXUxWTZEeEJLWkJOVFItUTctd1hGeW9vcWdHeHRGQWdVc3hTSW52V3h5Y0RhVHd1OVBoZFVjR2RweWFudFJjb3pDWGhjdFVtV0RZR3hZQzJpSS02OVpxa3BPUVl0N1Zoa2FNQkNB?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
       "editoria": "tarifas",
-      "data": "2026-11-28T00:31:46Z",
-      "dominio": "expressaorondonia.com.br",
+      "data": "2026-11-28T18:52:58Z",
+      "dominio": "seligapb.com.br",
       "tambem_em": [
-        "Metrópoles",
+        "Transmissão Política",
+        "Gazeta do Povo",
+        "Click Guarulhos",
+        "NOVO Notícias",
+        "Jornal do Tocantins",
+        "Expressão Rondônia",
         "UOL Economia",
-        "Estadão",
-        "SBT News",
-        "conexaoes.com.br",
-        "ANEEL",
         "Agência Brasil",
         "G1",
-        "CNN Brasil"
+        "Governo Federal"
       ],
       "tema": "consumidor-residencial"
     },
@@ -227,17 +228,17 @@
       "tema": "precos-mercado"
     },
     {
-      "id": "mercado-livre_30957",
-      "titulo": "CDE, fundo de subsídios de energia, eleva carga do setor para o maior nível desde 2022",
-      "lead": "CDE, fundo de subsídios de energia, eleva carga do setor para o maior nível desde 2022",
-      "fonte": "Repórter PB",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMmxDRHkza3Z5WjZZTWtpYkx2emhUSXdSWElwRUV4MllWbDk0bmZIaURMMWZMR0pWMXhqNTdldWlxRUhiS2x3LVJmdTB0bjl6Mlk3R191N1N4bnBtNkp6eXlKY1lCVkFjTllnM0hpM2FXc2ZOMTdIS0dSdWRING9DRllQa1haVE9URWJqRnB1MmpFdUtQVXRiV3JwTWxCNUtUUzUwSjhoOGpTcW1oQm1ORzJ2XzhaWGE5dUg0SmMxekRhYU5IMkxrYnFkZERQcm5BaExWRTA0SVBLbmxVVkQ2ZlFKdDlPUQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
+      "id": "mercado-livre_21464",
+      "titulo": "Painel S.A.: CDE, fundo de subsídios de energia, eleva carga do setor para o maior nível desde 2022",
+      "lead": "Painel S.A.: CDE, fundo de subsídios de energia, eleva carga do setor para o maior nível desde 2022",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRVdNaHkxNE5XdFQwRXI2aENjX3ZrbFRhSVd3Nmdmb2NUSkNaVlBwY3RGb25KUFRNY192azJrOW9nNmprb0tXV19GNE1hOTFWSm84MTZLejBXTHJSdkRtd25lVFVaOThVUER6TnpTUVNtYldRTjY1Ti03XzZPTHF3Z0RteHBZVmVXVXc5a0RsZENJZXFmN3RGdjd5eXJnb1RGNURHdDduTE1reWJHbGhsVVZBS09PUXh2eWxPdHBUejhJbDVQSjhFa1MwV0dsdXdKdkNKOFZzS3k1c2x3M0E?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-11-26T19:43:00Z",
-      "dominio": "www.reporterpb.com.br",
+      "dominio": "www1.folha.uol.com.br",
       "tambem_em": [
-        "Folha de S.Paulo"
+        "Repórter PB"
       ],
       "tema": "regulacao-institucional"
     },
@@ -247,7 +248,7 @@
       "lead": "MME apresenta 6º Plano Anual de Aplicação de Recursos do Procel, com previsão de investimentos de R$ 279,3 milhões para a eficiência energética",
       "fonte": "MME",
       "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQMWJXMXR5UTNjUjQ4MGQzTnMtM3pWODh2Y09Fb29IV2hJaTZTS2RYNDJVZVB6Z3JHQVM2WkJMTGFBVThTc0dZcl8xM3l6NW80VjFSSDhKeTFzeXN6OGJ1MlpScWozNFVOZ0xYTlFYVURrUlBpN2dsM0RGMlVhS2RXbllWNW5MVE1JcTJKQktSWE1xazFYY0ZqNGFjNXJGUHpUQ3ljY2dxTGNTYTJXenU5cF9ReWN5WElCZkhCSjJjV2xuWk95QkI2ZDkyamkzU2FvRlp6MkhyU2pjMEJuWlAtTTBuZkliTUVOa3p4Ull5RDNteU9sdkMyVHpXR3pXSDI1QWNMejB2RDVNSVJoMDhxbWwxLXI1REpWZlBqUHIwdXZ6RENsLWdR?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-11-26T18:40:49Z",
       "dominio": "www.gov.br",
@@ -271,7 +272,7 @@
       "lead": "MME apresenta Política Nacional de Minerais Críticos e Estratégicos em reunião da OLACDE www.gov.br",
       "fonte": "MME",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNUVHVEpEMVp3RTZTaWlWOU1OUFNRSmloVnNPa2k5TXB6QXRJRl9wZUhaX1N0bERPODljUFo2dlMzQUszUGJLSEZiWUpaSDRkOHdwWnZkb2M5elJtZ2NyNGRwc0huOXFyMEFCRzF5RG9yQTk5WFVvOFUyUHlqaTZGbUVTLWdHTjVoR0R1dW9hMzd3ZzA5RlpRYkdiNE5VSF9ZeG1EOHRDdHAzaHJTYThSYXdIUlk0M1pBUnlPQkw2VkRZZENWeHFmWVdUY25YdzhteWp5eUZwbkNwZWY4Z2NGRQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-11-26T17:27:05Z",
       "dominio": "www.gov.br",

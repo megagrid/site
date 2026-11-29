@@ -1,25 +1,24 @@
 {
-  "updated": "2026-11-28T19:17:57Z",
+  "updated": "2026-11-29T00:47:43Z",
   "total": 60,
   "itens": [
     {
-      "id": "tarifas_67519",
-      "titulo": "Conta de luz terá bandeira verde em dezembro, anuncia Aneel",
-      "lead": "Conta de luz terá bandeira verde em dezembro, anuncia Aneel",
-      "fonte": "SeLigaPB",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTjRmbVlDYnRPd3VpU2NuS0F4VjZmd2M0bDlDWDVRNXUxWTZEeEJLWkJOVFItUTctd1hGeW9vcWdHeHRGQWdVc3hTSW52V3h5Y0RhVHd1OVBoZFVjR2RweWFudFJjb3pDWGhjdFVtV0RZR3hZQzJpSS02OVpxa3BPUVl0N1Zoa2FNQkNB?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
+      "id": "tarifas_79319",
+      "titulo": "Paraíba terá dezembro sem cobrança extra de bandeira na conta de luz",
+      "lead": "Paraíba terá dezembro sem cobrança extra de bandeira na conta de luz",
+      "fonte": "Paraíba Business",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRzFYOEhySXMxYnRLengySVA3OENkZTBialFVNVZQeXZRYXMxOFJPc25UWG9iZTJ0SzhhT3QwZFJYTG92WXNPTnY5WDdlREZ4OVJIeDNnTFQxSmxpMl9DcmNEMnFTZTFtdmxtRlM3amxrLW05VmphclBlUzk5ZTN2Y1FHNmRZQzhVTEZpUkFjMjRiRzRvalR5ZTQ0SzBSc2t5SVE?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
       "editoria": "tarifas",
-      "data": "2026-11-28T18:52:58Z",
-      "dominio": "seligapb.com.br",
+      "data": "2026-11-28T19:00:00Z",
+      "dominio": "paraibabusiness.com.br",
       "tambem_em": [
+        "SeLigaPB",
         "Transmissão Política",
         "Gazeta do Povo",
         "Click Guarulhos",
         "NOVO Notícias",
         "Jornal do Tocantins",
-        "Expressão Rondônia",
-        "UOL Economia",
         "Agência Brasil",
         "G1",
         "Governo Federal"
@@ -243,12 +242,24 @@
       "tema": "regulacao-institucional"
     },
     {
+      "id": "regulacao_15230",
+      "titulo": "ANEEL monitora restabelecimento do fornecimento de energia em Tupanciretã (RS)",
+      "lead": "ANEEL monitora restabelecimento do fornecimento de energia em Tupanciretã (RS) www.gov.br",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0ZkZDBVYTdVN18yZUdqUkUyYjZ2Szd1dlVPOVpqR3kwb0pSZ1FlbmpIWG1nbXFxYUNidVB5Sk1ZaVFydGkzdXlrd2Q1Q1Fhb1NUT0tRR2dDbU1NeGFmaFdFOGQ3ZENpc21lRjBocG8zSmVWS0cydUlaaGtOYk9rQ2ZzRzB4Q2YwTkJVSDgwWGM3NE5JeXpkQk9BTmNZUGJ3RDk3aU5xbFlKNzFKeS1PXzBWRDVLemgzVTZyTTZGcXNlRlh4SjRDNFd3?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-11-26T19:37:33Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
       "id": "politica-energetica_2243",
       "titulo": "MME apresenta 6º Plano Anual de Aplicação de Recursos do Procel, com previsão de investimentos de R$ 279,3 milhões para a eficiência energética",
       "lead": "MME apresenta 6º Plano Anual de Aplicação de Recursos do Procel, com previsão de investimentos de R$ 279,3 milhões para a eficiência energética",
       "fonte": "MME",
       "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQMWJXMXR5UTNjUjQ4MGQzTnMtM3pWODh2Y09Fb29IV2hJaTZTS2RYNDJVZVB6Z3JHQVM2WkJMTGFBVThTc0dZcl8xM3l6NW80VjFSSDhKeTFzeXN6OGJ1MlpScWozNFVOZ0xYTlFYVURrUlBpN2dsM0RGMlVhS2RXbllWNW5MVE1JcTJKQktSWE1xazFYY0ZqNGFjNXJGUHpUQ3ljY2dxTGNTYTJXenU5cF9ReWN5WElCZkhCSjJjV2xuWk95QkI2ZDkyamkzU2FvRlp6MkhyU2pjMEJuWlAtTTBuZkliTUVOa3p4Ull5RDNteU9sdkMyVHpXR3pXSDI1QWNMejB2RDVNSVJoMDhxbWwxLXI1REpWZlBqUHIwdXZ6RENsLWdR?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-11-26T18:40:49Z",
       "dominio": "www.gov.br",
@@ -272,7 +283,7 @@
       "lead": "MME apresenta Política Nacional de Minerais Críticos e Estratégicos em reunião da OLACDE www.gov.br",
       "fonte": "MME",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNUVHVEpEMVp3RTZTaWlWOU1OUFNRSmloVnNPa2k5TXB6QXRJRl9wZUhaX1N0bERPODljUFo2dlMzQUszUGJLSEZiWUpaSDRkOHdwWnZkb2M5elJtZ2NyNGRwc0huOXFyMEFCRzF5RG9yQTk5WFVvOFUyUHlqaTZGbUVTLWdHTjVoR0R1dW9hMzd3ZzA5RlpRYkdiNE5VSF9ZeG1EOHRDdHAzaHJTYThSYXdIUlk0M1pBUnlPQkw2VkRZZENWeHFmWVdUY25YdzhteWp5eUZwbkNwZWY4Z2NGRQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-11-26T17:27:05Z",
       "dominio": "www.gov.br",
@@ -742,18 +753,6 @@
       "editoria": "regulacao",
       "data": "2026-11-23T14:18:00Z",
       "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "mercado-livre_90300",
-      "titulo": "Aneel anuncia nova fiscalização e alerta para desafios da abertura do mercado de energia a milhões de brasileiros",
-      "lead": "Aneel anuncia nova fiscalização e alerta para desafios da abertura do mercado de energia a milhões de brasileiros",
-      "fonte": "JBNEWS",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRGZlc0MyNlg1dXlXS3J4d2dPOTR0eWFfZ0dLeUcxMDgyUTRWN29jVjY3YjJSNWVBcjFnU0NWYllVVU5LTGVHWnF4WUFkRjRZeU9PQ0pEV3E2YmczdjExN1duTjZ4bHRvZTJjM2FGOTBxT3dQNGNxcnRYRmZmMTR3ajc4a2RBTFp2X0tyRkM0b1NXZEZ1dVpXWkw0NVJhRk1CSnBPQjUzbmJiRjg1OGhSWUlOOTF4a2tMSjZmUHpMMmZZOHRoWFpWbW1PdGx6UkZGVmc?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-11-23T14:03:34Z",
-      "dominio": "jbnews.com.br",
       "tema": "regulacao-institucional"
     }
   ]

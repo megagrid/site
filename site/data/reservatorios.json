@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-29T00:44:23Z",
-  "data_ref": "2026-11-27",
+  "updated": "2026-11-29T19:39:36Z",
+  "data_ref": "2026-11-28",
   "fonte": "ONS — Dados Abertos (dados.ons.org.br)",
-  "ear_percentual": 58.4,
+  "ear_percentual": 58.5,
   "metodo": "ponderada por capacidade (soma ear_verif / soma ear_max)",
-  "ear_verif_mwmes": 167913.9,
+  "ear_verif_mwmes": 168096.8,
   "ear_max_mwmes": 287459.5,
   "subsistemas": {
     "NE": 58.6,
-    "N": 50.8,
-    "SE/CO": 56.6,
-    "S": 82.0
+    "N": 49.2,
+    "SE/CO": 56.9,
+    "S": 81.8
   }
 }

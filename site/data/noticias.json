@@ -1,29 +1,42 @@
 {
-  "updated": "2026-11-29T00:47:43Z",
+  "updated": "2026-11-29T19:42:56Z",
   "total": 60,
   "itens": [
     {
-      "id": "tarifas_79319",
-      "titulo": "Paraíba terá dezembro sem cobrança extra de bandeira na conta de luz",
-      "lead": "Paraíba terá dezembro sem cobrança extra de bandeira na conta de luz",
-      "fonte": "Paraíba Business",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRzFYOEhySXMxYnRLengySVA3OENkZTBialFVNVZQeXZRYXMxOFJPc25UWG9iZTJ0SzhhT3QwZFJYTG92WXNPTnY5WDdlREZ4OVJIeDNnTFQxSmxpMl9DcmNEMnFTZTFtdmxtRlM3amxrLW05VmphclBlUzk5ZTN2Y1FHNmRZQzhVTEZpUkFjMjRiRzRvalR5ZTQ0SzBSc2t5SVE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "id": "tarifas_10086",
+      "titulo": "Conta de luz não terá taxa extra em dezembro: Aneel mantém bandeira verde pelo terceiro mês",
+      "lead": "Conta de luz não terá taxa extra em dezembro: Aneel mantém bandeira verde pelo terceiro mês",
+      "fonte": "MEON",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOekh5a1pUdFhnSnNrZmt2VDd6VEM1M2Zocmo5Tnh6amc1Z1g4MV9sQUI5dEU4bjVzRHM0TEpPcVg1ek5EV0pzQ0h2SHhUTjVzRHplc01Pbnh0S3BNLVVZRno5OVRPM1JKSjlIdU5VMTFvOXQ1ZXZtQzAtX1V2NG5EbmdpY0s1blNsMkVRdXpnRXRLUDRVZDhQR2ljVzE4QWxyRXRtNDZ3?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
       "editoria": "tarifas",
-      "data": "2026-11-28T19:00:00Z",
-      "dominio": "paraibabusiness.com.br",
+      "data": "2026-11-29T14:30:00Z",
+      "dominio": "www.meon.com.br",
       "tambem_em": [
-        "SeLigaPB",
-        "Transmissão Política",
-        "Gazeta do Povo",
-        "Click Guarulhos",
-        "NOVO Notícias",
-        "Jornal do Tocantins",
+        "HoraMS",
+        "Ceará Agora",
+        "Hora Hiper",
+        "Paraíba Business",
+        "UOL Economia",
+        "Estadão",
         "Agência Brasil",
         "G1",
+        "CNN Brasil",
         "Governo Federal"
       ],
       "tema": "consumidor-residencial"
+    },
+    {
+      "id": "transicao_58693",
+      "titulo": "Brasil realiza 1º leilão de baterias para o sistema elétrico",
+      "lead": "Brasil realiza 1º leilão de baterias para o sistema elétrico",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVUwSldfSmh4b3dPbjBnOU5jTUZHTXFWVm54X0MwX0hNaGRjakZrTUVTbWtBZGhaanRLcnkwOTBUR1ZFdElLcFVBMVA4QTlUZ2NpWURYSVNJbVJoRnB0ZEJMeENIU3pCamJBTUdnVGI4OTV2QkdIdXhwZWQ3ZndIMDJMM0pFNEtFeVQzNE9GUi1LMEdQVGlDWkNKS2RuMzAwWVJFLWR3?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-11-29T09:04:43Z",
+      "dominio": "www.poder360.com.br",
+      "tema": "baterias-armazenamento"
     },
     {
       "id": "tarifas_90632",
@@ -31,7 +44,7 @@
       "lead": "Conta de luz seguirá sem cobrança extra pelo terceiro mês consecutivo",
       "fonte": "Campo Grande News",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQlgtbUc4ZFBFLTZJSTRMblN6MGozSXRfVU1kVnZVclJ2UFYtdFNmZl9iZ3dkOHVLaVZ5VEVEWmYteTBLYTZzNk5JSGZSSkV1NFA3OGwzOXp2ck5PM0JibW1yLXI1Q29VT0kyQi1rblZMTi10dTRyNlVTQ2hvSHBJNVljNmJ2bGwzN1hwSGtOOXJxdlR6RjB2R1JZTFRjODEyVG11VVdlUEItLWxCeUh1b1g0Yw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
       "editoria": "tarifas",
       "data": "2026-11-28T00:13:00Z",
       "dominio": "www.campograndenews.com.br",
@@ -82,7 +95,7 @@
       "lead": "ABEEólica Defende Rateio Do Custo De Baterias Entre Usuários Do Sistema Elétrico",
       "fonte": "Cenário Energia",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR0xpMktPY0I4TnlvdC16bDJyemV6QlY2M1o5VUxQak8wbWxrMDRVSXZadkN3TmRtVDdnNW50V05Ud3cxbzhmbkVMQmJ6MUV0eF85U1RPbDlQN0lKNk42UzBISERnY2RrRldLYzltSjhOdzVraWlnZkljek80aURfdEJUalJCN2MwUF85NlE2VXhMelVYSGFtSjB1SEx4Umx3SlZvMkFCemo2NW1pOWlkWjlMbDZBS2NvYlowcWwxNA?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-11-27T14:01:16Z",
       "dominio": "cenarioenergia.com.br",
@@ -522,21 +535,6 @@
       "tema": "baterias-armazenamento"
     },
     {
-      "id": "regulacao_96015",
-      "titulo": "Aneel aprova regras para adiar encargos de transmissão com ONS tomando providências para ajuste",
-      "lead": "Aneel aprova regras para adiar encargos de transmissão com ONS tomando providências para ajuste",
-      "fonte": "Folha PE",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdVZFTWpNVVlNQV9nZkg1RW9mRDl0bW51b1Jxd0FZUVNPZ2NlTXJtTXk3V3BUWDRwYjVpbXVvSlJEQjY5Z1ZMc2xyZ0RIMm8yTlJTMUYtMnVjQjBIYXFSU0RDekJwaHBaN2VxNUg1SVNGX3lTcHNiV0VhWFp2N09yOXdHY2RIX05xWFdVVzBfc0dhUVhGaURHQk9Hd0g3WlpXeFBMQmk4SUxpY1JWSXZyekxfRXI4QkdR0gG4AUFVX3lxTFB1VkVNak1VWU1BX2dmSDVFb2ZEOXRtbnVvUnF3QVlRU09nY2VNcm1NeTdXcFRYNHBiNWltdW9KUkRCNjlnVkxzbHJnREgybzJOUlMxRi0ydWNCMEhhcVJTREN6QnBocFo3ZXE1SDVJU0ZfeVNwc2JXRWFYWnY3T3I5d0djZEhfTnFYV1VXMF9zR2FRWEZpREdCT0d3SDdaWld4UExCaThJTGljUlZJdnJ6TF9FcjhCR1E?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1610028290816-5d937a395a49?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-11-24T21:26:45Z",
-      "dominio": "www.folhape.com.br",
-      "tema": "transmissao-rede",
-      "tambem_em": [
-        "Folha PE"
-      ]
-    },
-    {
       "id": "mercado-livre_26585",
       "titulo": "CCEE amplia prazo para inscrições no Ciclo Piloto 2026 do Hub de Inovação",
       "lead": "CCEE amplia prazo para inscrições no Ciclo Piloto 2026 do Hub de Inovação",
@@ -547,6 +545,21 @@
       "data": "2026-11-24T21:04:00Z",
       "dominio": "www.ccee.org.br",
       "tema": "regulacao-institucional"
+    },
+    {
+      "id": "regulacao_34309",
+      "titulo": "Aneel aprova regras para adiar encargos de transmissão com ONS tomando providências para ajuste",
+      "lead": "Aneel aprova regras para adiar encargos de transmissão com ONS tomando providências para ajuste",
+      "fonte": "Agência eixos",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYjd6UmJ3ZDAwUlVCVlZDUEstN1lUcHdBbEt6aTQ0cUxLQTIydzYxRjZxejE3YV9mcnZ2bWJFY1Y2TkV6WFdBZFkwdFZvY1BndV9WV19kZ0JYRUtiWUVVUHBERGltUU5xNGFycnNpa05qX1ZTeTBGWlJGUkxMOVlFWXlSdTNXcC0tdFlUVW1JcDJlWWxjdTltbHlONW13SUZKLWxZcHYxMFVoVnJTTHVJOFMyajZuV0FRMUJ4TXhIQ2tYblpjd3ZxRkdmVjZlRG8?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1552772588-12592fc15a64?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-11-24T20:56:00Z",
+      "dominio": "eixos.com.br",
+      "tambem_em": [
+        "Folha PE"
+      ],
+      "tema": "transmissao-rede"
     },
     {
       "id": "mercado-livre_49505",
@@ -742,18 +755,6 @@
       "data": "2026-11-23T14:52:44Z",
       "dominio": "www.jornalocandeeiro.com.br",
       "tema": "precos-mercado"
-    },
-    {
-      "id": "regulacao_89308",
-      "titulo": "ANEEL promove webinar para apresentar o Projeto de Governança Colaborativa do \"Sandbox\" Energias da Floresta",
-      "lead": "ANEEL promove webinar para apresentar o Projeto de Governança Colaborativa do \"Sandbox\" Energias da Floresta Governo Federal",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd0lnOVRaYnhsemZYbXVlbEM4WkFIZjNTMjdOY3JHMDBHMXRfZWlvYVJtUVdaSy0tbmNSZEdTcHJmeDlaM3R2MEN2UVBuQkZhYjUwS1F6bTlhM2JVMGtLSURpOWlCbDB2b1F4OE84bXNILTloN09HdkNaVGRGZWtic3h1QlplbGZGNFlqNEc5MmtsbWxVTzJycFJ6WHlSaURFODRvUmNnUXB1aXhzWEpGSmltUC1sVGVydDFXR1NQUEJSX3ctZ1hGd0pfQ1VCdE5EQVVYd2d4c0x5R3BRNXJNbklVRWQ3M2JYUlNVdlZPcHh2NGs?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-11-23T14:18:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
     }
   ]
 }

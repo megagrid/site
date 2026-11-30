@@ -1,22 +1,32 @@
 {
-  "updated": "2026-11-29T19:42:56Z",
+  "updated": "2026-11-30T01:33:08Z",
   "total": 60,
   "itens": [
+    {
+      "id": "tarifas_42504",
+      "titulo": "Conta de luz no Acre terá 3º mês seguido sem adicional de bandeira",
+      "lead": "Conta de luz no Acre terá 3º mês seguido sem adicional de bandeira",
+      "fonte": "Acre Agora",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUkFFX0tiaDNMVnM1ZXBVWUlQTDFsaE03dWZCYUdBVFB4Z2h2MzZfOFBWSE1SYUswUTVkU0N6WnZSUHRTTUFQV3NiX0Z4VlA5bjRIVEZneTFkTnllQmZGMV9aR1YwOTBxbm9pcFQ5MnlJdms4NmJVeXY5cDVodFpMS3FkWXE1UVM0b2hva3RSU3JoLW51enhiQWg5dGhIeVlKd1HSAaoBQVVfeXFMTkh1dG44TnhNNWdzTVFPYnR1bUFsbVhkcWRkY01CYUU4NURfWjdlRXNubDdJTzZNVEJMMFpRYWhQTG5RMWMtSUxJY2NvQVVreG9KMlNncmV4Q3JPWmVHTjZxQlVVWVRmX1dKVDNmQlNBNndNWUtmQ1VSQXJIQW8xS1lrc2otZElXeXN5bllmcmplMGdoaHhGemlsZHdKMEdjOGw4SjhLcWM5dnc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-11-30T00:22:24Z",
+      "dominio": "acreagora.com",
+      "tema": "consumidor-residencial"
+    },
     {
       "id": "tarifas_10086",
       "titulo": "Conta de luz não terá taxa extra em dezembro: Aneel mantém bandeira verde pelo terceiro mês",
       "lead": "Conta de luz não terá taxa extra em dezembro: Aneel mantém bandeira verde pelo terceiro mês",
       "fonte": "MEON",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOekh5a1pUdFhnSnNrZmt2VDd6VEM1M2Zocmo5Tnh6amc1Z1g4MV9sQUI5dEU4bjVzRHM0TEpPcVg1ek5EV0pzQ0h2SHhUTjVzRHplc01Pbnh0S3BNLVVZRno5OVRPM1JKSjlIdU5VMTFvOXQ1ZXZtQzAtX1V2NG5EbmdpY0s1blNsMkVRdXpnRXRLUDRVZDhQR2ljVzE4QWxyRXRtNDZ3?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
       "editoria": "tarifas",
       "data": "2026-11-29T14:30:00Z",
       "dominio": "www.meon.com.br",
       "tambem_em": [
         "HoraMS",
         "Ceará Agora",
-        "Hora Hiper",
-        "Paraíba Business",
         "UOL Economia",
         "Estadão",
         "Agência Brasil",
@@ -32,7 +42,7 @@
       "lead": "Brasil realiza 1º leilão de baterias para o sistema elétrico",
       "fonte": "Poder360",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVUwSldfSmh4b3dPbjBnOU5jTUZHTXFWVm54X0MwX0hNaGRjakZrTUVTbWtBZGhaanRLcnkwOTBUR1ZFdElLcFVBMVA4QTlUZ2NpWURYSVNJbVJoRnB0ZEJMeENIU3pCamJBTUdnVGI4OTV2QkdIdXhwZWQ3ZndIMDJMM0pFNEtFeVQzNE9GUi1LMEdQVGlDWkNKS2RuMzAwWVJFLWR3?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-11-29T09:04:43Z",
       "dominio": "www.poder360.com.br",
@@ -44,7 +54,7 @@
       "lead": "Conta de luz seguirá sem cobrança extra pelo terceiro mês consecutivo",
       "fonte": "Campo Grande News",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQlgtbUc4ZFBFLTZJSTRMblN6MGozSXRfVU1kVnZVclJ2UFYtdFNmZl9iZ3dkOHVLaVZ5VEVEWmYteTBLYTZzNk5JSGZSSkV1NFA3OGwzOXp2ck5PM0JibW1yLXI1Q29VT0kyQi1rblZMTi10dTRyNlVTQ2hvSHBJNVljNmJ2bGwzN1hwSGtOOXJxdlR6RjB2R1JZTFRjODEyVG11VVdlUEItLWxCeUh1b1g0Yw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
       "editoria": "tarifas",
       "data": "2026-11-28T00:13:00Z",
       "dominio": "www.campograndenews.com.br",
@@ -95,7 +105,7 @@
       "lead": "ABEEólica Defende Rateio Do Custo De Baterias Entre Usuários Do Sistema Elétrico",
       "fonte": "Cenário Energia",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR0xpMktPY0I4TnlvdC16bDJyemV6QlY2M1o5VUxQak8wbWxrMDRVSXZadkN3TmRtVDdnNW50V05Ud3cxbzhmbkVMQmJ6MUV0eF85U1RPbDlQN0lKNk42UzBISERnY2RrRldLYzltSjhOdzVraWlnZkljek80aURfdEJUalJCN2MwUF85NlE2VXhMelVYSGFtSjB1SEx4Umx3SlZvMkFCemo2NW1pOWlkWjlMbDZBS2NvYlowcWwxNA?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-11-27T14:01:16Z",
       "dominio": "cenarioenergia.com.br",
@@ -240,17 +250,17 @@
       "tema": "precos-mercado"
     },
     {
-      "id": "mercado-livre_21464",
-      "titulo": "Painel S.A.: CDE, fundo de subsídios de energia, eleva carga do setor para o maior nível desde 2022",
-      "lead": "Painel S.A.: CDE, fundo de subsídios de energia, eleva carga do setor para o maior nível desde 2022",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRVdNaHkxNE5XdFQwRXI2aENjX3ZrbFRhSVd3Nmdmb2NUSkNaVlBwY3RGb25KUFRNY192azJrOW9nNmprb0tXV19GNE1hOTFWSm84MTZLejBXTHJSdkRtd25lVFVaOThVUER6TnpTUVNtYldRTjY1Ti03XzZPTHF3Z0RteHBZVmVXVXc5a0RsZENJZXFmN3RGdjd5eXJnb1RGNURHdDduTE1reWJHbGhsVVZBS09PUXh2eWxPdHBUejhJbDVQSjhFa1MwV0dsdXdKdkNKOFZzS3k1c2x3M0E?oc=5",
+      "id": "mercado-livre_43286",
+      "titulo": "CDE, fundo de subsídios de energia, eleva carga do setor para o maior nível desde 2022",
+      "lead": "CDE, fundo de subsídios de energia, eleva carga do setor para o maior nível desde 2022",
+      "fonte": "Repórter PB",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMmxDRHkza3Z5WjZZTWtpYkx2emhUSXdSWElwRUV4MllWbDk0bmZIaURMMWZMR0pWMXhqNTdldWlxRUhiS2x3LVJmdTB0bjl6Mlk3R191N1N4bnBtNkp6eXlKY1lCVkFjTllnM0hpM2FXc2ZOMTdIS0dSdWRING9DRllQa1haVE9URWJqRnB1MmpFdUtQVXRiV3JwTWxCNUtUUzUwSjhoOGpTcW1oQm1ORzJ2XzhaWGE5dUg0SmMxekRhYU5IMkxrYnFkZERQcm5BaExWRTA0SVBLbmxVVkQ2ZlFKdDlPUQ?oc=5",
       "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-11-26T19:43:00Z",
-      "dominio": "www1.folha.uol.com.br",
+      "dominio": "www.reporterpb.com.br",
       "tambem_em": [
-        "Repórter PB"
+        "Folha de S.Paulo"
       ],
       "tema": "regulacao-institucional"
     },
@@ -704,7 +714,7 @@
       "data": "2026-11-23T20:35:00Z",
       "dominio": "bomdiasorocaba.com.br",
       "tambem_em": [
-        "Portal da Câmara dos Deputados"
+        "reconcavobahia.com.br"
       ],
       "tema": "consumidor-residencial"
     },
@@ -742,18 +752,6 @@
       "editoria": "mercado-livre",
       "data": "2026-11-23T14:54:00Z",
       "dominio": "www.bra1.com.br",
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "mercado-livre_2710",
-      "titulo": "Mercado livre de energia registra 811 migrações em agosto e prepara abertura para pequenos negócios em 2027",
-      "lead": "Mercado livre de energia registra 811 migrações em agosto e prepara abertura para pequenos negócios em 2027",
-      "fonte": "Jornal O candeeiro",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVnhhNmExaHkxLWtDSUtHdW1XSU84WGZ4SVd5LTZfa1laWlZGeGNISXZhN0kycEkxRWVVV1ZpQU8tT3dRTnNNTlNadzBvQlNKR0QwMDNidUJ6NXh4Z0F6OXRaWVlod2tacE5sUnc2VFZRUXJuOE43UU1oUU9uNGs1TU8xU2tyQmtiOVJEa0pJYmxzMWlqVEJVQXc1UUlZMzJRVlBCLVZjbTNMZjBrdGRtQmFQemFLS3Vya3VKeVpoOXg0MTZiUmtPZzlGTWhVSUs0c3lieUFLR08?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-11-23T14:52:44Z",
-      "dominio": "www.jornalocandeeiro.com.br",
       "tema": "precos-mercado"
     }
   ]

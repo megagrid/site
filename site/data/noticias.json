@@ -1,40 +1,67 @@
 {
-  "updated": "2026-11-30T01:33:08Z",
+  "updated": "2026-12-01T00:37:08Z",
   "total": 60,
   "itens": [
     {
-      "id": "tarifas_42504",
-      "titulo": "Conta de luz no Acre terá 3º mês seguido sem adicional de bandeira",
-      "lead": "Conta de luz no Acre terá 3º mês seguido sem adicional de bandeira",
-      "fonte": "Acre Agora",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUkFFX0tiaDNMVnM1ZXBVWUlQTDFsaE03dWZCYUdBVFB4Z2h2MzZfOFBWSE1SYUswUTVkU0N6WnZSUHRTTUFQV3NiX0Z4VlA5bjRIVEZneTFkTnllQmZGMV9aR1YwOTBxbm9pcFQ5MnlJdms4NmJVeXY5cDVodFpMS3FkWXE1UVM0b2hva3RSU3JoLW51enhiQWg5dGhIeVlKd1HSAaoBQVVfeXFMTkh1dG44TnhNNWdzTVFPYnR1bUFsbVhkcWRkY01CYUU4NURfWjdlRXNubDdJTzZNVEJMMFpRYWhQTG5RMWMtSUxJY2NvQVVreG9KMlNncmV4Q3JPWmVHTjZxQlVVWVRmX1dKVDNmQlNBNndNWUtmQ1VSQXJIQW8xS1lrc2otZElXeXN5bllmcmplMGdoaHhGemlsZHdKMEdjOGw4SjhLcWM5dnc?oc=5",
+      "id": "transicao_90690",
+      "titulo": "O BRASIL AVANÇA NO SETOR DE BATERIAS COM A PRODUÇÃO DE LÍTIO E EQUIPAMENTOS, MAS AINDA ESBARRA NA IMPORTAÇÃO DE CÉLULAS ESPECIAIS",
+      "lead": "O BRASIL AVANÇA NO SETOR DE BATERIAS COM A PRODUÇÃO DE LÍTIO E EQUIPAMENTOS, MAS AINDA ESBARRA NA IMPORTAÇÃO DE CÉLULAS ESPECIAIS",
+      "fonte": "Petronotícias",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT1hUdVlwUXQwNDJjUjZQMDVIVDJsWlVTTmhSellBU05iempjaUtmSF83TG1WTDVnbExyY0h5Ml9RRHRHWTRtMUJONEUxSTUzenA0eHYyU2NPUDFTRmIxM2pYTi1tajJ0Y3ZXWHQtQVEzTmhsNzFjQXNCUXdTV1VKRmZobS13TFNfWHBud3d2TGxaTTZFSEloRWlWZHhhN0hhMkl4clllQWZGbFR1enBNeWp6WGhMS0VGMWZSOVBiZ3RYWHoxSmFiT3lLQkVxb3pUbmF0WHdUS2RiZmVvWV9odVhhSGFHTVh3MnJTbUlRZw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-11-30T18:00:00Z",
+      "dominio": "petronoticias.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "tarifas_98157",
+      "titulo": "Conta de luz seguirá sem cobrança extra em dezembro pelo terceiro mês consecutivo",
+      "lead": "Conta de luz seguirá sem cobrança extra em dezembro pelo terceiro mês consecutivo",
+      "fonte": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tM1RpMFAzY1RiTkhPbGM0bFJoZlVGZ0lvd0pNRGNPbWpDQy1tcGc4YkRZd3pDLUdoWU5NZDYwWkZIQ25DV0tweXoyaWxQOTNhMzRta0NzbjdkT3dGWW5HQUVUTnJtX3NUSHVRZ2RNS0dYMF9IR0FURmI4RDZGZw?oc=5",
       "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
       "editoria": "tarifas",
-      "data": "2026-11-30T00:22:24Z",
-      "dominio": "acreagora.com",
+      "data": "2026-11-30T11:51:45Z",
+      "dominio": "canalsolar.com.br",
+      "tambem_em": [
+        "Rede 98",
+        "Portal AquiVale",
+        "TAGD Advogados",
+        "União Metropolitana Curitiba",
+        "Folha do Mate",
+        "O Estado CE",
+        "Acre Agora",
+        "MEON",
+        "Agência Brasil",
+        "G1",
+        "GOV.BR"
+      ],
       "tema": "consumidor-residencial"
     },
     {
-      "id": "tarifas_10086",
-      "titulo": "Conta de luz não terá taxa extra em dezembro: Aneel mantém bandeira verde pelo terceiro mês",
-      "lead": "Conta de luz não terá taxa extra em dezembro: Aneel mantém bandeira verde pelo terceiro mês",
-      "fonte": "MEON",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOekh5a1pUdFhnSnNrZmt2VDd6VEM1M2Zocmo5Tnh6amc1Z1g4MV9sQUI5dEU4bjVzRHM0TEpPcVg1ek5EV0pzQ0h2SHhUTjVzRHplc01Pbnh0S3BNLVVZRno5OVRPM1JKSjlIdU5VMTFvOXQ1ZXZtQzAtX1V2NG5EbmdpY0s1blNsMkVRdXpnRXRLUDRVZDhQR2ljVzE4QWxyRXRtNDZ3?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-11-29T14:30:00Z",
-      "dominio": "www.meon.com.br",
-      "tambem_em": [
-        "HoraMS",
-        "Ceará Agora",
-        "UOL Economia",
-        "Estadão",
-        "Agência Brasil",
-        "G1",
-        "CNN Brasil",
-        "Governo Federal"
-      ],
-      "tema": "consumidor-residencial"
+      "id": "transicao_53476",
+      "titulo": "Transmissão e reserva de capacidade devem liderar oportunidades no setor elétrico em 2027, diz Rystad",
+      "lead": "Transmissão e reserva de capacidade devem liderar oportunidades no setor elétrico em 2027, diz Rystad",
+      "fonte": "BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPR0MtZ29VQlBFbUxuZlFuTzkxeEFsZlNYMndfNHZfOHFYWDFoSHY3amtTc3d4ck9jSWlDZ2htQmZQRjlUUXdLWGdEUzhCNVJLVkdDaFBCT2JuV3NlcWlMWXJ1TUQ1Si1iMW1MY2ZQZnRET2VBQ3RjVFhraF9aUHRpX283bGxyaS1TTVNzYXRneU1OWDFyUFdVSC13UzNzbnV1b2N3Z1U5Z0tpazdja3pxNmxTeGFjVWFNZ2FLd3lxdVFvSWtuQWZTcHp2SFh1R21YSzVXQ041YWF4dXlHQjlqODYxbUk3OVdvcXFYdUx6ZFpLa29SX19YTg?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1509389807183-f0fbe962761a?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-11-30T10:55:30Z",
+      "dominio": "www.bnamericas.com",
+      "tema": "transmissao-rede"
+    },
+    {
+      "id": "politica-energetica_33929",
+      "titulo": "Congresso prorroga MP que abre crédito de R$ 7,52 bilhões para o MME",
+      "lead": "Congresso prorroga MP que abre crédito de R$ 7,52 bilhões para o MME",
+      "fonte": "Agência eixos",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZlppdFdFWnJ2UW5rTFNYcG5SRGVUNHM2a2JTWGNXcnhPM3Q5ckxERVFzR2t1Ry1ic0I1b3lPMnFXNFNPRTdRZUVOcF91RF9aTHBXWDQ2RzRRdmZBRGMyOWh2N3hFYVVfd2kwU0ZjM2dpRm9MeDhKMkNVWkZrMlVSWHhzdl9ZdjRuU1o0Z3JCR1Y3cnNnbmJIdWVQUkNYLWVPb2hVUjVOMXRUeTg?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-11-30T08:48:34Z",
+      "dominio": "eixos.com.br",
+      "tema": "regulacao-institucional"
     },
     {
       "id": "transicao_58693",
@@ -42,7 +69,7 @@
       "lead": "Brasil realiza 1º leilão de baterias para o sistema elétrico",
       "fonte": "Poder360",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVUwSldfSmh4b3dPbjBnOU5jTUZHTXFWVm54X0MwX0hNaGRjakZrTUVTbWtBZGhaanRLcnkwOTBUR1ZFdElLcFVBMVA4QTlUZ2NpWURYSVNJbVJoRnB0ZEJMeENIU3pCamJBTUdnVGI4OTV2QkdIdXhwZWQ3ZndIMDJMM0pFNEtFeVQzNE9GUi1LMEdQVGlDWkNKS2RuMzAwWVJFLWR3?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-11-29T09:04:43Z",
       "dominio": "www.poder360.com.br",
@@ -54,7 +81,7 @@
       "lead": "Conta de luz seguirá sem cobrança extra pelo terceiro mês consecutivo",
       "fonte": "Campo Grande News",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQlgtbUc4ZFBFLTZJSTRMblN6MGozSXRfVU1kVnZVclJ2UFYtdFNmZl9iZ3dkOHVLaVZ5VEVEWmYteTBLYTZzNk5JSGZSSkV1NFA3OGwzOXp2ck5PM0JibW1yLXI1Q29VT0kyQi1rblZMTi10dTRyNlVTQ2hvSHBJNVljNmJ2bGwzN1hwSGtOOXJxdlR6RjB2R1JZTFRjODEyVG11VVdlUEItLWxCeUh1b1g0Yw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
       "editoria": "tarifas",
       "data": "2026-11-28T00:13:00Z",
       "dominio": "www.campograndenews.com.br",
@@ -78,7 +105,7 @@
       "lead": "MME apresenta avanços do Gás do Povo e destaca combate à pobreza energética em seminário",
       "fonte": "MINUTO MT",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcmdRdUJKTGVIcXdpMTJFQmZfRXdMdEVOSThhYlhMNjByZldabXpKNlV0R0tnVUcwX0xTMFgxMEExZ2tnb1RSdE40eTRTNHBPa01LTFVfbGxrcHoxdHU0YUIyRHg0RG1ydGhRSnFTMmIzSDR3OEUxT1BhX0hOaVZNdkxQQjZzQXgxc0NmS0pYbjBtQWt0U2lmSVJWSDV2RUt4VTJMRkVheHp3MWxPVUxnQWNYZDZycUgtaG1DWVRMUkJvaFp5ODJkY1lHUE0?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-11-27T19:05:39Z",
       "dominio": "minutomt.com.br",
@@ -105,7 +132,7 @@
       "lead": "ABEEólica Defende Rateio Do Custo De Baterias Entre Usuários Do Sistema Elétrico",
       "fonte": "Cenário Energia",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR0xpMktPY0I4TnlvdC16bDJyemV6QlY2M1o5VUxQak8wbWxrMDRVSXZadkN3TmRtVDdnNW50V05Ud3cxbzhmbkVMQmJ6MUV0eF85U1RPbDlQN0lKNk42UzBISERnY2RrRldLYzltSjhOdzVraWlnZkljek80aURfdEJUalJCN2MwUF85NlE2VXhMelVYSGFtSjB1SEx4Umx3SlZvMkFCemo2NW1pOWlkWjlMbDZBS2NvYlowcWwxNA?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-11-27T14:01:16Z",
       "dominio": "cenarioenergia.com.br",
@@ -250,17 +277,17 @@
       "tema": "precos-mercado"
     },
     {
-      "id": "mercado-livre_43286",
-      "titulo": "CDE, fundo de subsídios de energia, eleva carga do setor para o maior nível desde 2022",
-      "lead": "CDE, fundo de subsídios de energia, eleva carga do setor para o maior nível desde 2022",
-      "fonte": "Repórter PB",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMmxDRHkza3Z5WjZZTWtpYkx2emhUSXdSWElwRUV4MllWbDk0bmZIaURMMWZMR0pWMXhqNTdldWlxRUhiS2x3LVJmdTB0bjl6Mlk3R191N1N4bnBtNkp6eXlKY1lCVkFjTllnM0hpM2FXc2ZOMTdIS0dSdWRING9DRllQa1haVE9URWJqRnB1MmpFdUtQVXRiV3JwTWxCNUtUUzUwSjhoOGpTcW1oQm1ORzJ2XzhaWGE5dUg0SmMxekRhYU5IMkxrYnFkZERQcm5BaExWRTA0SVBLbmxVVkQ2ZlFKdDlPUQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
+      "id": "mercado-livre_78367",
+      "titulo": "Painel S.A.: CDE, fundo de subsídios de energia, eleva carga do setor para o maior nível desde 2022",
+      "lead": "Painel S.A.: CDE, fundo de subsídios de energia, eleva carga do setor para o maior nível desde 2022",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRVdNaHkxNE5XdFQwRXI2aENjX3ZrbFRhSVd3Nmdmb2NUSkNaVlBwY3RGb25KUFRNY192azJrOW9nNmprb0tXV19GNE1hOTFWSm84MTZLejBXTHJSdkRtd25lVFVaOThVUER6TnpTUVNtYldRTjY1Ti03XzZPTHF3Z0RteHBZVmVXVXc5a0RsZENJZXFmN3RGdjd5eXJnb1RGNURHdDduTE1reWJHbGhsVVZBS09PUXh2eWxPdHBUejhJbDVQSjhFa1MwV0dsdXdKdkNKOFZzS3k1c2x3M0E?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-11-26T19:43:00Z",
-      "dominio": "www.reporterpb.com.br",
+      "dominio": "www1.folha.uol.com.br",
       "tambem_em": [
-        "Folha de S.Paulo"
+        "Repórter PB"
       ],
       "tema": "regulacao-institucional"
     },
@@ -337,6 +364,18 @@
       "editoria": "politica-energetica",
       "data": "2026-11-26T12:29:05Z",
       "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "regulacao_22394",
+      "titulo": "MME estuda janela de três a quatro horas para cobrança de reserva de capacidade",
+      "lead": "MME estuda janela de três a quatro horas para cobrança de reserva de capacidade",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSXRLTTRFR1BMbzZ6Z2EzMFJzNEVUVldpWmVmWExLQ3NWa0tUYjJPYUlxUWkyOExzTGgwdUtTOUJpb3NvU0VGMU0wS0M5TU51Yk0wcXNmdm5SdTM4aGRWNzZpVE11NHZJVG9kQXhJSUt2ek5LdmtvSGRLZTctOTYzbzhvTGN3QzEzeUU1SFVldEZXSnh4bXg0dFZKZ1dxS1lMVDZBb0c0Nlp5SHg4cU9UQXhZNC14OXUtV2Jsd2pUamFIVkdtakZvaFBiWmNEd2Rl?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-11-26T11:10:09Z",
+      "dominio": "megawhat.uol.com.br",
       "tema": "regulacao-institucional"
     },
     {
@@ -717,42 +756,6 @@
         "reconcavobahia.com.br"
       ],
       "tema": "consumidor-residencial"
-    },
-    {
-      "id": "transicao_83846",
-      "titulo": "BNDES credencia sistema de armazenamento da Moura para leilão de baterias com conteúdo local",
-      "lead": "BNDES credencia sistema de armazenamento da Moura para leilão de baterias com conteúdo local",
-      "fonte": "Agência eixos",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZTVYLTRvWndtNnhQMXpfOVVYc3FSODExVmRxN3BRVmlDU2FQcU8tem01eWNnRGFDQ3dTYlZLQVNpVWRieC1zWUlXVUtvVlFNc2dnMWs3SU1Db3NvdWpTZ2pkTzZ1NThrU1pTeEs1VWdfUlZwZnJ4blBQdWVDS2JkMUFMV2pDZ19tM3pQRGx2a2UxSlVrdVR1SjN6QU9rdDc2Sk9vYk0zcTNydWRpYlFlVVowZ0lpa2h0R1ltSHZWcmxvdFBETnV5X1plUUpzcGdW?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-11-23T17:31:52Z",
-      "dominio": "eixos.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "mercado-livre_6507",
-      "titulo": "Governo amplia prazo para discutir recarga de veículos elétricos",
-      "lead": "Governo amplia prazo para discutir recarga de veículos elétricos",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcFQ1cVczOXoyYlliMW9HTi1sdWw3ak5EWl83R0hmLWVpMjdtN3RZc3JyeGN0NmZza3RNd1BUeHlvMUs5RjZKUk5JYTZ4bGhmTUlPTzVHMTVqaEZZUXFWOTdUc1NNa2hGRDlJN1FsbWo0aHNiNHZLUmNxekRrYWdUSFhtVlFBTzZjZU9mM0ZaWDJVc2VCcUY3ay1JMUVJc2ZtakpZS0txbk1FbHVqa0tNZjh2TQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1669399213378-2853e748f217?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-11-23T17:13:38Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "mercado-livre_97654",
-      "titulo": "Pequenos negócios e residências poderão escolher fornecedor de energia a partir de 2027",
-      "lead": "Pequenos negócios e residências poderão escolher fornecedor de energia a partir de 2027",
-      "fonte": "bra1.com.br",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZDFlOWhDU3VETk9rWDlxbkdLYmtPa1ZtS0trMHVGMlNqN2hZTXJhRkNfZnliNkhMYTAxQnh2cURGR3NJN0tycU9Vd1VaVkJWQ181YUdsZHcydnNELThvYTVGelIyTTlmRl8xRF9yaXNjUTIya01PbDd0UGdsQ3FQUTNnTXduczUxMG45b2lYbHNPNjg0QlVkTUl3WDlfb1lYTDhsMTlQZ2ZvOFpRUVVEc1JNczIweWhkeDF6Qm4wRlZjdE41U3NLM1dn?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1767424196045-030bbde122a4?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-11-23T14:54:00Z",
-      "dominio": "www.bra1.com.br",
-      "tema": "precos-mercado"
     }
   ]
 }

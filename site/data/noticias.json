@@ -1,17 +1,70 @@
 {
-  "updated": "2026-12-05T02:00:47Z",
+  "updated": "2026-12-05T19:42:17Z",
   "total": 60,
   "itens": [
+    {
+      "id": "transicao_86180",
+      "titulo": "Leilões de baterias mudam a forma como o Brasil aproveita a energia renovável",
+      "lead": "Leilões de baterias mudam a forma como o Brasil aproveita a energia renovável",
+      "fonte": "Economic News Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1NHeERZNXVCd2ZXM1piVWJxZDUxWGh1X2JzNzRnWUtKdEZUQWd5TEVVMzJGWldYSU1UcHJ5WmhJZFp6Q0xyUVlrZW5OdkNuTXRZSXZEMTVGR1J2WE4yZ0NUN2tvaTRyVTF5LUV5RWZmQWFOWWVzZ05xX3Q3dHV3QVdPV1BfTUJYMTcw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-05T17:31:00Z",
+      "dominio": "economicnewsbrasil.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "mercado-livre_29120",
+      "titulo": "Mercado livre de energia no Rio Grande do Sul: o efeito dos reajustes adiados no orçamento das empresas",
+      "lead": "Mercado livre de energia no Rio Grande do Sul: o efeito dos reajustes adiados no orçamento das empresas",
+      "fonte": "Hora Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcTc1NFUydEZPeUhkSnM3ekJzV1Jlb25JT2NVbW9wQ3BKT1pHVTg4REdxTGZqRU5tSkhFSUtvUEs5eFc3azRteVlzVG9nZ25leE0xbW1HYUhPbmdIRWR4UEFvWEEwQUZucUVsbnZ4Tnc5WVJfT0swLXJycG93SXVNLTF6cjFkdWpya0lucHNiTEl6NVd1WXZkNkFGM1UzemFERG5EcE0xRTlOMHRKUHI5N2Fxa0ptZUl3QzNnRGZyQml6VldtN0VZb1duNTlqNHlNZjVPRkRSYUdaQ2RO?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-05T14:49:56Z",
+      "dominio": "www.horabrasil.com.br",
+      "tema": "precos-mercado"
+    },
+    {
+      "id": "transicao_92357",
+      "titulo": "Infra em 1 minuto: solução para baterias está no mercado",
+      "lead": "Infra em 1 minuto: solução para baterias está no mercado",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbWRFc3l4RFRtNG1TdHZQV3RRQVFXT1VBZ1VhMkFZSGtzYjZDNlBBa2FiU2F1eVFlRnA5NTR2V0xMZnYwVWRmV1FtZjlMM1kxdjhURllpMHhYckhRY2VyOVRFZVdPLXN5cU4xUktldXdobkEteDlwNGlQdTlIY0pxUk53NFVKWEtzLUpiY3cyQTdWdXpka2dmR1RTb1lTMkE?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-05T09:03:57Z",
+      "dominio": "www.poder360.com.br",
+      "tema": "baterias-armazenamento"
+    },
     {
       "id": "transicao_44015",
       "titulo": "Entenda como as baterias podem mudar o setor elétrico e baratear a conta de luz",
       "lead": "Entenda como as baterias podem mudar o setor elétrico e baratear a conta de luz",
       "fonte": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTE9mckdjVmt3b2hXeUJDd3I5QkVfeE4xdF9KeF9xdUU1LUdvc3d5dmVGUkFvQjRmbHF5UElGXzNKTGVfblVGSDJEeXUzQURXN0lMb0dTNWZjOE90UWVhZzg2R3M2SHhqMVhRQTVZbGtWTTNFMElZTlo2Z2NwcUpBc004RmZNTGR6eGNWOXBtNDNJQUlZNUFQU2o3VzBYYWFUM1lqUzhwcWpBMlZHbGh5eDBWWV9sbWPSAbwBQVVfeXFMUFVfb2ZoS25hZGxzckp0bXhDWFBFOHJjMEM0OHRSRXpWaUc4Slo1bXVudHRyczAwMDVod1lXeDdRMk9QWE9reE9IeHdfZkN4SU9ZOXo3enhad2JNMWxSZklKdEFKQXRIRzBYUWJoMnJZU0VWeXgwOHdidDM2SHVtazh5aGlFOGNrTzBxMmpvNzZYbG1UOWcxbGp0amYteDFPMjdWakl3MHljTFlLMVRjYThuNlhDMmppeUtYOEs?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-04T23:03:00Z",
       "dominio": "www.estadao.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "regulacao_18476",
+      "titulo": "Leilão de baterias realizado hoje contrata 824 MW em baterias e prevê R$ 5,51 bilhões em investimentos",
+      "lead": "Leilão de baterias realizado hoje contrata 824 MW em baterias e prevê R$ 5,51 bilhões em investimentos GOV.BR",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0s4VVhIdHYyTlQzaWI0NlFpbF9ZM0RKLWVYOEZoS3hEbFFOM0xDMEpSX0VQV3VUd3Jwck1NbkpUdjNWcjF4b2taeGlObEdCajhjaXlVMFozNXhLZkxiYzVNc1BER2Q5VFk1LUlyY1NvZXVEMnNfT1B6WG5wdk11SzN2WXFiNjhydUI3aHlUTjlBcXAxX1pFeU9Vdm9LZ1lTSFlNcFpSVFZQVzJkTGxIQTdzUUdsOEthQzk5dndHUVVLbnY5dmJJU2lwQ09xRmFnM25OR2NQb3FzMkhmaWRGNmNPTUk4Z1hzWW9n?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-04T21:41:19Z",
+      "dominio": "www.gov.br",
+      "tambem_em": [
+        "MME",
+        "Times Brasil | CNBC",
+        "Monitor Mercantil"
+      ],
       "tema": "baterias-armazenamento"
     },
     {
@@ -37,25 +90,22 @@
       "data": "2026-12-04T20:00:55Z",
       "dominio": "canalsolar.com.br",
       "tambem_em": [
-        "Monitor Mercantil",
-        "Folha PE",
-        "O GLOBO",
         "Poder360",
         "agência eixos"
       ],
       "tema": "baterias-armazenamento"
     },
     {
-      "id": "politica-energetica_26187",
-      "titulo": "Com alta competitividade, Leilão de Baterias contrata 3 GW e garante R$ 20 bilhões em investimentos",
-      "lead": "Com alta competitividade, Leilão de Baterias contrata 3 GW e garante R$ 20 bilhões em investimentos GOV.BR",
+      "id": "politica-energetica_14889",
+      "titulo": "Em Lisboa, Alexandre Silveira defende parcerias com a União Europeia para industrializar terras raras no Brasil",
+      "lead": "Em Lisboa, Alexandre Silveira defende parcerias com a União Europeia para industrializar terras raras no Brasil GOV.BR",
       "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVm0xTXVPU2xNcktmUkhfYjEycnF6SjF0SHNnem9vQkdvcFFIcGJJOEJHNXRnam9DZHY3WTJjSmFjcEc5Ukl5UXppMXd5QW96bHIzQW5mb1hyUnNBeV96WE9EN0VDQUx3SWRJZ01MVGM2VkJWaGlYVHU5ZmZEMk9Vb0R6TXp5RE5vSURGOGdOY3dyVW1zUUxVeV8wVTduMjBKX01UeVRzdHM0WnRRUnk3c0hIYmVCeXJNUldyenVtTmRVYXBkYlRiSlR4ZUk1dkVSV1hYYU9WZ3drc3ZKVmNKX09NY3VmZE5LdjNtRA?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdGhvakVWQjJwS3Q3TmVTOFVsV0ZEMFVfS2NpRXI1RWtxUGtuRVBaa1B5QzJZbkhyX1kxMU5seEdGZl9ZcnNJdWNlNzNFLWplR2hNVDJ1T3hGZE0zdlRmYmswLUN0b3JnVjMyZ3dqV3hmLUJZZ0RUcktiRnVqYkxKbE5NczhVVVVkUjh2LW5oQmh2ZlZOWmFKcXJKRUtMa0d1SkhRU2xteG9uNDVKS1dSSWRTZGFXOXBDZndFaWxRSms0MGVHNG5hNHhybGlTVHh5bENrRGlTNkJRdldjd2dkZUUyUkc0TFBDMDNoUDFJbWZsVS12S1FfQ2hnSmdwZw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
       "editoria": "politica-energetica",
-      "data": "2026-12-04T18:25:27Z",
+      "data": "2026-12-04T17:44:36Z",
       "dominio": "www.gov.br",
-      "tema": "baterias-armazenamento"
+      "tema": "regulacao-institucional"
     },
     {
       "id": "transicao_78957",
@@ -63,7 +113,7 @@
       "lead": "Leilões de baterias evidenciam papel estratégico de Itaipu no sistema elétrico brasileiro",
       "fonte": "GDia",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnFYOVppaTE4TjhrYXBaT09kX252VGJkT0dRV3VKVUxjNEJVMXBCbzNnamY3YXhwaVNFdm1HcTZuOWhKN3JGYWp1bVVuem5KYXZUdHMxc2J4dkFaNnpNa0tNSlFBZEY4WmlPV2lOcVJNMXQ2WVZOeWFrRzN2QVZUUmNTNkhxXzhGRG1zQXZpVkFsVzl4VDZrOWk0VFNCQ2swbkZiS25rdTFXclZvUlBsNmM0cHpXSUR3QzFEWHkwWQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-04T16:49:00Z",
       "dominio": "gdia.com.br",
@@ -87,26 +137,11 @@
       "lead": "BBCE estreia negociação de derivativos com R$ 683 milhões",
       "fonte": "MegaWhat",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0RzNW9vUFloQlJIWWRXWElrU01zeVhHN3Z4WWdPT3puZFhzNUN5UlN6NXRwTTMwaE1LVUZtMWZFVENQeVBWa1I4elhORUtBVUxxWllSckN3cFFfaUF4Y3F4TWlId2R3dEdMb3JoaURqSHphWmJFNjZmcXhkbzVzMG5aVjBTYmlPVHRIenR5bENOVnZXbmJVa1ZB?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-04T11:53:34Z",
       "dominio": "megawhat.uol.com.br",
       "tema": "precos-mercado"
-    },
-    {
-      "id": "transicao_65898",
-      "titulo": "Leilão de baterias para armazenamento de energia prevê R$ 14,91 bilhões em investimentos",
-      "lead": "Leilão de baterias para armazenamento de energia prevê R$ 14,91 bilhões em investimentos",
-      "fonte": "Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMmFqYXdpVTNwamU2bk01bXBJaENZSWgwbzlYRmF5QUtZVDBzQ0tINFMtRWdTRmRGbzlPN2E1UVY1ZHN2Z1BNTmt4aWxaeUotLTQtUHZ4dnBKZm1Xb0M0SWFpaEV0V0t5ZzBhcW13MnZuak5fSEZlcDBaT1pqVUVjUWFHUDZORnBmM1g5WFByTFJsSG1DUUwxUC14LXV3WlNENEZaWjBpdkFMOTBYYjZOOHhpVV95c1ZoSUE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-04T11:00:00Z",
-      "dominio": "timesbrasil.com.br",
-      "tambem_em": [
-        "Monitor Mercantil"
-      ],
-      "tema": "baterias-armazenamento"
     },
     {
       "id": "regulacao_47645",
@@ -138,7 +173,7 @@
       "lead": "ANEEL prorroga prazo para apresentação de propostas de governança colaborativa do Sandbox Energias da Floresta GOV.BR",
       "fonte": "ANEEL",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQT1VIZFVpeHA5V00wUG54NlZ3WXBxeTRVc0NJYjNXSmtZdlA4YlZMMXFBMm15Y3FXTlZOTEhSbzRvM1I2SWdPMVB3UTFGVThubHllN0ItMXFfNThDdzJxOEhNbEtNb0xYNWs2cTBkTlhaWmRVMXFvRnJqLTN2aU1UN3poU0I1blNuTHBacGdUZDRGcGxPTkJVdVVJczQzVzB4QVpqRTFCYXZnOV9fTTZ6ZzhlTncyY1FwV3A2TkVyMzd0WHdxdUxKaTVJbWowNTZBRWpWSS1sV2ZhX0V6dEswMEkwY3k3NWYxWGVCbmJWLUZQa19IaTZn?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
       "editoria": "regulacao",
       "data": "2026-12-04T08:00:00Z",
       "dominio": "www.gov.br",
@@ -157,12 +192,24 @@
       "tema": "regulacao-institucional"
     },
     {
+      "id": "transicao_4817",
+      "titulo": "Mercado de armazenamento por baterias deve crescer 68% em 2027, diz Absolar",
+      "lead": "Mercado de armazenamento por baterias deve crescer 68% em 2027, diz Absolar",
+      "fonte": "agência eixos",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYmxaRktOV01uMXc0VktvcFhrS3FoQnJFTTFxZVBQZUlXWDExd0Q3SUpUWkdvRnhpNUpCOWxHYXJBZ2FnaTFDNlMzeUFuUkxYU2ZhMmo4c2VTSHBaQXR0WXdVUXVyRy0yN00zMzJrZ1QyeFRpYnowWERnZlFxLVhjdVF4ZWkxaUNSSWRySGMtc0F0ZGdSX25nVUpRNFpjOGE2a3czTWdTZjRMcE5TeHRaOGFFbjRNUUk?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-03T20:14:49Z",
+      "dominio": "eixos.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
       "id": "transicao_36293",
       "titulo": "Armazenamento sai 66% mais econômico que térmicas em 1º leilão",
       "lead": "Armazenamento sai 66% mais econômico que térmicas em 1º leilão",
       "fonte": "Canal Solar",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VNkxKdGo2aktBdkVuWEV4ak02SWdxWUN5ZGFxZ1RRRjNpNndmbXVOX0E1dUg2YjhkS2VUUXpqOGdFZjVWR0FiQVlQWi10T1R5UkxPbjZKLUpYeXNhQ1I4QmcyVkltWnA4TEJmVzJlOUU3TW1RNGxwTkNEcWN6RGs?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-03T20:06:04Z",
       "dominio": "canalsolar.com.br",
@@ -229,6 +276,18 @@
       "tema": "baterias-armazenamento"
     },
     {
+      "id": "politica-energetica_6194",
+      "titulo": "Primeiro leilão de baterias do Brasil impulsiona a indústria nacional com R$ 14,9 bilhões em investimentos",
+      "lead": "Primeiro leilão de baterias do Brasil impulsiona a indústria nacional com R$ 14,9 bilhões em investimentos GOV.BR",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeERfSHN2RlJURmRXNlNwbXY0TkRlbVdIQ2hWSHhUSjdKalJibzkzZTBTcHZDMWZkZldNaDVqSjdwWGNabEk5NW9LZ1EyNnNrajdkNTdaczlwZ0lGcXdUbnhtanUzMXVUZ1Jja2EyM3MwUDVXT0FuZGZ3ZGJBYVpGWmdKd0xOYjFGR2VsMzc4VEl3OUF0UElIWElubkJIWjdmekExUi1RWjVHZ3pvaFVBeHowUTlLSm5NQks0ODJGVTlMT1dYbGxqRjhLUThmMGgxS2ZUaTBBMlFZWXdzc2QySXp6bC15T3VNZDRUMkljVlAtVTBaX2VB?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-03T15:42:07Z",
+      "dominio": "www.gov.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
       "id": "transicao_46957",
       "titulo": "Leilão escolhe 17 fabricantes de baterias para armazenar energia elétrica excedente",
       "lead": "Leilão escolhe 17 fabricantes de baterias para armazenar energia elétrica excedente",
@@ -270,7 +329,7 @@
       "lead": "Notícias do Piauí, Teresina, Brasil e mundo",
       "fonte": "Portal O Dia",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb1J4aUlXNEZ3WWwwX1o4OW1iMm8xQ3pTa01udmlDajhMMzIwQWEzeXJqTGo5T05VTUhmNE1pRFpOZlNObExTMHpvTFhReDBRZVdaWDY3a1JMcnd1Z25jR3hpaTFRT21HZjItSHl6Qm9IX2s2UG9ZN2RSYS05dTkwUkJpeEQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-03T03:37:12Z",
       "dominio": "portalodia.com",
@@ -337,6 +396,21 @@
       "tema": "regulacao-institucional"
     },
     {
+      "id": "transicao_82209",
+      "titulo": "STF mantém norma de rateio de custos de armazenamento de energia por baterias",
+      "lead": "STF mantém norma de rateio de custos de armazenamento de energia por baterias",
+      "fonte": "Consultor Jurídico",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXZKU2EzV05rbDkxcWluMjEtT193ZkRwU0FFTF9mVW5uN2pJa0RWZVNRMmdlWlV0WW9EVWFSY1E1Z0VvQzhacVJUa0FQeEpSNll5RFBWM0U4UjRxLThCUkx5Si1aOXJjT0NVWk5ZNV9ua09mb2FVQ1ZlVGFnQWhtcEtqSWZXNGt1NHZVYUtObDYySFl5amEteXc5Qy1PUzhBOEZzQTBsZllWNVhmeTZMNW9n?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-02T15:53:18Z",
+      "dominio": "conjur.com.br",
+      "tambem_em": [
+        "stf noticias"
+      ],
+      "tema": "baterias-armazenamento"
+    },
+    {
       "id": "transicao_45641",
       "titulo": "Leilão de energia de 2027 inclui obras para data centers no Nordeste",
       "lead": "Leilão de energia de 2027 inclui obras para data centers no Nordeste",
@@ -354,7 +428,7 @@
       "lead": "A VOLTXS AVANÇA NO MERCADO REGULADO DE ENERGIA E VAI INVESTIR EM ARMAZENAMENTO EM BATERIAS NOS PRÓXIMOS ANOS",
       "fonte": "Petronotícias",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ3dud1ZvYzZUY0g3YlhJVTV4dTdRSTQtZlBGV2RCQmt6YThoakptM1BZcFg5dEZqaWx4M1FlQjVkc3BfRldFTDI2UUdGVVpVTjZDV1Y2WEJTUWtMQ2pfUTZQZjBvUHJCelJVaHJvMTl4M0JxNTVZbWp1Wm9uOGxDelExUzZ0YV9rMGpseFAtczNOVFNrS2VxREk2QlpZc2J0UEVUZjRXTG5heHZiZ3hKUEtHRXRoZmo3bHE4OUVNdUFrem5SUnlLVTZSd2VzMWluUzVvSw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-02T15:00:00Z",
       "dominio": "petronoticias.com.br",
@@ -378,7 +452,7 @@
       "lead": "Leilão de baterias é suspenso temporariamente por dificuldade de acesso",
       "fonte": "Poder360",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSDhDcjIteHpTeW5JNk9KTU13ZUhzaVlTckMxR3dJXzMteHktdks1UTAtTzRMcE1PZlJfY2sxNXZZVVBsbVlTYlJqWTBKa2J0dEh3Ym5oZkdBTVRaalg2QlJLVXhoZzBJbm1haGd1WlZZWFZrd1JuS29lTkpPdTZCQUZnTF9DN2hUamZCSjhUUU9XYnNmWThGUWNLTWc5dVFxOXV4VC1GV09tSGRqZVY1UXkzelQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-02T14:27:01Z",
       "dominio": "www.poder360.com.br",
@@ -551,18 +625,6 @@
       "tema": "regulacao-institucional"
     },
     {
-      "id": "transicao_21899",
-      "titulo": "STF nega liminar contra norma de rateio de custos de armazenamento de energia por baterias",
-      "lead": "STF nega liminar contra norma de rateio de custos de armazenamento de energia por baterias",
-      "fonte": "stf noticias",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX1FpdnpkTWg5cU1JM3liaUNhWm9pNGdMdXRmS3Z3Y2IxQXhxMjV3VmtwNkxza2JUa1AtQnhNWFRiQUpRQkxjeU1rYW5fTjludzU3UkpDZ1dCNDNlOFItbDRDazdzeXdGRmxja0dYRjBHaXFXVHB6RFVsNUxzVExDeWZoRHZNNUZDVHppekZOOXA3S0lDUGY3ZlFaVzk4Vy1sQzJ4ZWQ0SkxGWEpWTjZNckFGUFNTcHdmam1iVnFHWDJ6b2ZZV3g4Nms2UGhRdw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-01T20:10:00Z",
-      "dominio": "noticias.stf.jus.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
       "id": "transicao_68087",
       "titulo": "Chinesas contestam juros do Fundo Clima para leilão de baterias",
       "lead": "Chinesas contestam juros do Fundo Clima para leilão de baterias",
@@ -651,7 +713,6 @@
       "data": "2026-12-01T17:00:46Z",
       "dominio": "agenciainfra.com",
       "tambem_em": [
-        "Âncora 1",
         "CNN Brasil"
       ],
       "tema": "regulacao-institucional"
@@ -694,69 +755,6 @@
       "tambem_em": [
         "ANEEL"
       ]
-    },
-    {
-      "id": "regulacao_59665",
-      "titulo": "Aneel aprova regra definitiva para rateio dos custos de Angra 1 e 2 entre consumidores",
-      "lead": "Aneel aprova regra definitiva para rateio dos custos de Angra 1 e 2 entre consumidores",
-      "fonte": "agência eixos",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOblNwSm9QSnBySHM5VjE4OU81MkZkTkhRcW5BNTItRERzdjkxbnNuaVVtM1A3b2lHMFF1bzF6ekxnVGxGdkh0dVBzLTJmQzV6TVoxQWVXWGdFSlFzcWNqZHlsVlVxckkyVzd2ZHQ0ZEFwS0JtemJTbG1obzI5V1Z4UVA4ejRUV1hBcVg4aFg1RV9tc2ZneHphM3F4LTdzNXJqRkN1ekQxUXJwS0xjSnRHRExxT0FCZXlM?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1555009784-ae7e7d1b97aa?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-01T15:47:00Z",
-      "dominio": "eixos.com.br",
-      "tambem_em": [
-        "Agência iNFRA"
-      ],
-      "tema": "consumidor-residencial"
-    },
-    {
-      "id": "regulacao_57114",
-      "titulo": "Distribuidoras e GD questionam Aneel e decisão da tarifa horária é adiada",
-      "lead": "Distribuidoras e GD questionam Aneel e decisão da tarifa horária é adiada",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2o5elhnc043SE1Sa184SHN5YUVReUc3RHZqQXE5d3lIZFlSS2d4YlJZbkZCT1p6Vk5ERnVqRHhISEI3OVlOOU1PRDJkYXRveWZkRWFHMl8xU0NVRXhxek9wOW5ZU1Q1RG5wbXA3cFNkWU8tQjB5eFZsQjVrY0lfYnpkQTR5Tm1HeXNmVWdTVWRRNDFBTmRyb1JSNFMtS2dfdVFhMHRrYW5NdDZ1M0g4dU5n?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-01T15:44:26Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "transicao_6945",
-      "titulo": "Leilões de baterias prometem disputa acirrada e preços abaixo do teto",
-      "lead": "Leilões de baterias prometem disputa acirrada e preços abaixo do teto",
-      "fonte": "Movimento Econômico",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYWhDdnVoWEZzR29vMTBWWnc4TzZscnhFZndlRDQyRW5vV2tQeGlKd0MwZmxGU0FCTDBDMDJiYk1vSy0wcXV5cS1LQnNxZVF5X25YelVkamppcjlKMDY5V2ZFLVJCMWlyQ2lFVzVtLXk0ZHpOWVQ2RUM4WTI4bjYzaklyUzdIMi1yYUE0TGU4NG1OR3hHaG9JcGdPTEdfeXpaVXZldWlrMllHa3F6c3dxVEVuSGt4NE5BeEFFNE9WdElHaUNGUDJta3dWNzY?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-01T15:26:42Z",
-      "dominio": "movimentoeconomico.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "regulacao_22192",
-      "titulo": "Luz do Povo: famílias têm até 30 de abril de 2027 para regularizar o cadastro",
-      "lead": "Luz do Povo: famílias têm até 30 de abril de 2027 para regularizar o cadastro GOV.BR",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLWF3YUNEU0ljNS1JLVZRRnEtVVVIY2tsUjh1dDN5TjB2dld6Z3lLUmtyZVNjODNTRzN2dXQ0eC0wUnJtS3ZyN2xsX2NlYWhmWTIySzhiVmNyNE5mc0lsUGotYzJCU213NFFBNUI2WHl1Y3dhTkNNU2Z1UnpQOXI3VGRKbWNrR19iT0RTcGdvbW05RnBGTHl5Wk8tVUl2UjhyRUpvdnlsdXVkTGxJalNLVjhhSUk0YllYeHZFR29HVmw2RjZXcXE2Ynh3?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-01T14:54:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_49392",
-      "titulo": "Agência mantém multas no valor total superior a R$ 6 milhões por interrupção de energia no país em 2023",
-      "lead": "Agência mantém multas no valor total superior a R$ 6 milhões por interrupção de energia no país em 2023 GOV.BR",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYmFrRGxGbkZoNk5SNzROcU1Qam1xY0F5cHNVX0hVZktsQUFjTHAzYVFGd01xOWJ1alVGWnRKYkxMS2EwZWJQN3NuUzg1WG55OTI5NXBUNTFLVGRGNEtYRVFNWV8xbklYbE9Ga2xGczdqWG9JRV9tSVN6eWdiTkFvOUV2TTRkUGdWaHNlUjB2d09scGh0X283OTdZSUV0RnJWOWVNdGxtYzQwYVpDTjlQRVBZdlJoalphbzFWT2k3dEEzRl93UlZBN2NXYnRyZmxibjVEWjBUa3Z2eGV3elRzSXlTcm5kY2czZWtaUg?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-01T14:54:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
     }
   ]
 }

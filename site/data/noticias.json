@@ -1,17 +1,60 @@
 {
-  "updated": "2026-12-04T20:03:45Z",
+  "updated": "2026-12-05T02:00:47Z",
   "total": 60,
   "itens": [
     {
-      "id": "transicao_12360",
-      "titulo": "2ª fase do leilão de baterias contrata 824 MW e terá aportes de R$ 5,5 bi",
-      "lead": "2ª fase do leilão de baterias contrata 824 MW e terá aportes de R$ 5,5 bi",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlVDaWlLTnBLQXoxV1R2Y3VmYnA1WXJjcjR3aTZjc2p4WjFvRTRIeEZQU0RrbzVEaXFIT0VZYWt4amxoUldOZW9kM2J3Qmw3MWdvY0k5dUJ0UklVcjl5WUN0aTJaV25GMllzT3UwRUd6d3kwU0xwckRybGxOMjhDcjRsek52dTQ5S0dhNGtqd3NKalVYUDQtbnFUdjYyajdYdld0ajZuOE8zeUprMDNLWTNTQQ?oc=5",
+      "id": "transicao_44015",
+      "titulo": "Entenda como as baterias podem mudar o setor elétrico e baratear a conta de luz",
+      "lead": "Entenda como as baterias podem mudar o setor elétrico e baratear a conta de luz",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTE9mckdjVmt3b2hXeUJDd3I5QkVfeE4xdF9KeF9xdUU1LUdvc3d5dmVGUkFvQjRmbHF5UElGXzNKTGVfblVGSDJEeXUzQURXN0lMb0dTNWZjOE90UWVhZzg2R3M2SHhqMVhRQTVZbGtWTTNFMElZTlo2Z2NwcUpBc004RmZNTGR6eGNWOXBtNDNJQUlZNUFQU2o3VzBYYWFUM1lqUzhwcWpBMlZHbGh5eDBWWV9sbWPSAbwBQVVfeXFMUFVfb2ZoS25hZGxzckp0bXhDWFBFOHJjMEM0OHRSRXpWaUc4Slo1bXVudHRyczAwMDVod1lXeDdRMk9QWE9reE9IeHdfZkN4SU9ZOXo3enhad2JNMWxSZklKdEFKQXRIRzBYUWJoMnJZU0VWeXgwOHdidDM2SHVtazh5aGlFOGNrTzBxMmpvNzZYbG1UOWcxbGp0amYteDFPMjdWakl3MHljTFlLMVRjYThuNlhDMmppeUtYOEs?oc=5",
       "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
       "editoria": "transicao",
-      "data": "2026-12-04T17:21:34Z",
-      "dominio": "www.poder360.com.br",
+      "data": "2026-12-04T23:03:00Z",
+      "dominio": "www.estadao.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "mercado-livre_87876",
+      "titulo": "Leilão de suprimento elétrico 2026/01 do Chile atrai 11 propostas para consumidores regulados",
+      "lead": "Leilão de suprimento elétrico 2026/01 do Chile atrai 11 propostas para consumidores regulados",
+      "fonte": "BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT3J4bi1Kak9CcEVuYjl6aGVfWUJBd0gwazh5NzRGbVZ5Y19lRURZRWZVV2xiMml3UUtBWWxYNHNLVVk5VFNESzE5VUxsZ0dGVkNTSEE2MWw2eWpvbjJyaThsSGkxdE85Q0cyenRmcTF6VjRjQXJjOWxRU3dIMjViVzZQR2NNTjBYSVozVmRpRTBDeU1HMUZNX0VYY2FzZFJ4dmxOXzRIN09NaFdwRV9KXzNXVGk3Z25yM0Q1Q0RZd01YaFZlSkNabTVQWQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-04T20:35:04Z",
+      "dominio": "www.bnamericas.com",
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "transicao_57256",
+      "titulo": "Segundo leilão de baterias contrata 824 MW de disponibilidade de potência",
+      "lead": "Segundo leilão de baterias contrata 824 MW de disponibilidade de potência",
+      "fonte": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVSzJ2b3QyQ0hScHluS2hHVV9QRGREaUlhY3JUcXJPWnJFbUxIUlhlMmVzTzJpUnhfcmxVRS02cTJaWk9UOWQ1azcyWldybVh1aW9fT3k2aUVmeGhHN0tWQUFvTWVTNmNpUVU0TktvU3E1VVJLeklveQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-04T20:00:55Z",
+      "dominio": "canalsolar.com.br",
+      "tambem_em": [
+        "Monitor Mercantil",
+        "Folha PE",
+        "O GLOBO",
+        "Poder360",
+        "agência eixos"
+      ],
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "politica-energetica_26187",
+      "titulo": "Com alta competitividade, Leilão de Baterias contrata 3 GW e garante R$ 20 bilhões em investimentos",
+      "lead": "Com alta competitividade, Leilão de Baterias contrata 3 GW e garante R$ 20 bilhões em investimentos GOV.BR",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVm0xTXVPU2xNcktmUkhfYjEycnF6SjF0SHNnem9vQkdvcFFIcGJJOEJHNXRnam9DZHY3WTJjSmFjcEc5Ukl5UXppMXd5QW96bHIzQW5mb1hyUnNBeV96WE9EN0VDQUx3SWRJZ01MVGM2VkJWaGlYVHU5ZmZEMk9Vb0R6TXp5RE5vSURGOGdOY3dyVW1zUUxVeV8wVTduMjBKX01UeVRzdHM0WnRRUnk3c0hIYmVCeXJNUldyenVtTmRVYXBkYlRiSlR4ZUk1dkVSV1hYYU9WZ3drc3ZKVmNKX09NY3VmZE5LdjNtRA?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-04T18:25:27Z",
+      "dominio": "www.gov.br",
       "tema": "baterias-armazenamento"
     },
     {
@@ -20,7 +63,7 @@
       "lead": "Leilões de baterias evidenciam papel estratégico de Itaipu no sistema elétrico brasileiro",
       "fonte": "GDia",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnFYOVppaTE4TjhrYXBaT09kX252VGJkT0dRV3VKVUxjNEJVMXBCbzNnamY3YXhwaVNFdm1HcTZuOWhKN3JGYWp1bVVuem5KYXZUdHMxc2J4dkFaNnpNa0tNSlFBZEY4WmlPV2lOcVJNMXQ2WVZOeWFrRzN2QVZUUmNTNkhxXzhGRG1zQXZpVkFsVzl4VDZrOWk0VFNCQ2swbkZiS25rdTFXclZvUlBsNmM0cHpXSUR3QzFEWHkwWQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-04T16:49:00Z",
       "dominio": "gdia.com.br",
@@ -32,7 +75,7 @@
       "lead": "Campo Grande vai receber duas unidades de baterias de grande porte, com 60 MW de potência total",
       "fonte": "A Crítica de Campo Grande",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4bkZrUjZQQmRfRWRNRHVjOHF3V1FKaW1JUFVqamV2am1YaTRQWi1LWVgteUVlWWVNRENYWEJoUmFyMkhMaEVaX1ZaMWdxQ1V0emt3REViekNtREFHeFJiQVk5c29uSXlCN2NQYjNoaTRDOE5EMlc0N0lTdmFxcUE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-04T12:58:14Z",
       "dominio": "acritica.net",
@@ -61,8 +104,7 @@
       "data": "2026-12-04T11:00:00Z",
       "dominio": "timesbrasil.com.br",
       "tambem_em": [
-        "Monitor Mercantil",
-        "Diário do Nordeste"
+        "Monitor Mercantil"
       ],
       "tema": "baterias-armazenamento"
     },
@@ -125,6 +167,18 @@
       "data": "2026-12-03T20:06:04Z",
       "dominio": "canalsolar.com.br",
       "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "regulacao_35817",
+      "titulo": "ANEEL recebe homenagens pelos de 30 anos de atuação",
+      "lead": "ANEEL recebe homenagens pelos de 30 anos de atuação GOV.BR",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSWxSaG5uMlI4VDl4MmxibjBralpDQ0d6MjJLZzFmZU1tTWo5YldsYTZjNG5fTXBJTEdKNk1GelFBY0ZvMnNnZzh6aTdlZkVBbUFOZXNEQ2pKQl9CMGlnVmJkRnBjZzU5SHQzU0Nid3hiTlcxbkd6Y2ZiV1hzMTBnWW1jSDBPaGNWVTRGM0lCT2w2YUdCcUpRaEE3MmNMZGZZa3ZXR19Wdlg?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-03T18:56:43Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
     },
     {
       "id": "transicao_52857",
@@ -247,22 +301,6 @@
       "tema": "baterias-armazenamento"
     },
     {
-      "id": "transicao_23846",
-      "titulo": "Leilão de baterias contrata 2,2 GW com deságio médio de 54%",
-      "lead": "Leilão de baterias contrata 2,2 GW com deságio médio de 54%",
-      "fonte": "agência eixos",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRElxSVpCSWdZVHJJWWNyQ1IwclBiajZqdzh6aVhUbENoalVmeEltU3FuTk9LSGR4dHowWE5CVHNDMWU2NHlJU2tVOXBqSk1hQlNzYk9tZDc1Y0NnRm04OHF4ellNZUZTUTlUNi1iRHBhNW4zMTRVc0VzZS1VLVFwUm94aGpHTlBNblhkY2lBdHhlZkg1YkRET1lQSUJMdw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-02T23:31:32Z",
-      "dominio": "eixos.com.br",
-      "tambem_em": [
-        "Monitor Mercantil",
-        "Canal Solar"
-      ],
-      "tema": "baterias-armazenamento"
-    },
-    {
       "id": "politica-energetica_18485",
       "titulo": "Leilão inédito de baterias contrata 2 GW para modernizar o setor elétrico — Ministério de Minas e Energia",
       "lead": "Leilão inédito de baterias contrata 2 GW para modernizar o setor elétrico",
@@ -328,7 +366,7 @@
       "lead": "Conta de luz no Piauí fica 6,7% mais cara",
       "fonte": "40graus.com.br",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYTWlRTE9ISXRPRkV3TkVPWTFBSWlYODl6a3F2QWRhR3kyT2I3a3VyRWpteHU3V0lOUzhTVDR6V0hjN09vek1EaDMxTmNJcXFXdWJ3WmFzZGhUMUFlTTJqbG1jUVFxS0N3MWtFeXNRbXJvc3c?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
       "editoria": "tarifas",
       "data": "2026-12-02T14:35:21Z",
       "dominio": "40graus.com.br",
@@ -489,6 +527,18 @@
       "tema": "precos-mercado"
     },
     {
+      "id": "politica-energetica_10098",
+      "titulo": "Alexandre Silveira participa, em São Paulo, do primeiro leilão de baterias da história do Brasil",
+      "lead": "Alexandre Silveira participa, em São Paulo, do primeiro leilão de baterias da história do Brasil GOV.BR",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMHV3WGNsQjBBQm9CcHZzNVQteFZHd2hoQ3pvVzJzRHJyazhxZzI2VkdqNUR4Z2FaUWM2OVlvbXVVd3BYSlJ3S08xbkFrRHdreXRwS25jVDdjX1VaTUJLMUpRRWZzV0JVQXJISU9LLThHOWNBNXNVWmo2Zzd4ZDNSaWlOV0diZ25DMU9HUVBsdzhhcVhSNzViSlpWVDl6UXdCVWhHNFpFZDlsRS1fMzJsaDVsYXE1a0hndEh6anpIeDg4bEFIRFhTclBoUEhnR09oc3loLW9xRGxrRlk5aS11cnUwVUJrQVNK?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-01T22:00:00Z",
+      "dominio": "www.gov.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
       "id": "politica-energetica_14214",
       "titulo": "Brasil sedia I Diálogo Regional sobre Pobreza Energética e Transição Justa na América Latina e no Caribe",
       "lead": "Brasil sedia I Diálogo Regional sobre Pobreza Energética e Transição Justa na América Latina e no Caribe www.gov.br",
@@ -506,7 +556,7 @@
       "lead": "STF nega liminar contra norma de rateio de custos de armazenamento de energia por baterias",
       "fonte": "stf noticias",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX1FpdnpkTWg5cU1JM3liaUNhWm9pNGdMdXRmS3Z3Y2IxQXhxMjV3VmtwNkxza2JUa1AtQnhNWFRiQUpRQkxjeU1rYW5fTjludzU3UkpDZ1dCNDNlOFItbDRDazdzeXdGRmxja0dYRjBHaXFXVHB6RFVsNUxzVExDeWZoRHZNNUZDVHppekZOOXA3S0lDUGY3ZlFaVzk4Vy1sQzJ4ZWQ0SkxGWEpWTjZNckFGUFNTcHdmam1iVnFHWDJ6b2ZZV3g4Nms2UGhRdw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-01T20:10:00Z",
       "dominio": "noticias.stf.jus.br",
@@ -705,54 +755,6 @@
       "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
       "editoria": "regulacao",
       "data": "2026-12-01T14:54:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_24404",
-      "titulo": "Prêmio ANEEL de Inovação terá regulamento aprimorado após contribuições da sociedade",
-      "lead": "Prêmio ANEEL de Inovação terá regulamento aprimorado após contribuições da sociedade GOV.BR",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdUtPR3VYYlY2eEY5Um93VXRRT1Y2UkZfRzBaX1hZM25jbXhMeV9hc1dSTnl4UW1oZWh1Q3FjQXNvV0Rta1VNV3NpT3hCSDE4QngwMEdkNVZ6UXVFcWg4b2hWTjlRNkJROUUzN3RURFhfMW1nNmlMN2tXb3pRVmpWLXJxWEIwX0NlRmJkdENvVTlWTm5XaW1CdjZUOEw2ME5VMzFfUmRCaWZESktPLXFuMk5RM1dPWVB1X003OFUyUnRyM3JsdVZ1eFpuT3REeUs3emx4Tg?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-01T12:32:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "mercado-livre_63553",
-      "titulo": "Aneel deve aprovar monitoramento prudencial definitivo na próxima semana",
-      "lead": "Aneel deve aprovar monitoramento prudencial definitivo na próxima semana",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT3V1SkZMRkp3QXRiRl9TVC1ranE5THBTNTJ3SzI2S25iNG14bm5iUGI5MHdrQ21YeVlieWJjT0tiNlQwT0t5V2pOSUdtOU1vSnhUaGhHcDkxcXJXazdtZnM2Y0hsMlFmT3YyUXp4S0JkQm81WHZqN2NNUWpoQ2xiU2JzcVJwQ1gxdTBHdTRYb2lORC1MSDlnQ0ZlS211MUhuaUNGdk12RVBNd2lBSXE1eHZBVjdxOEpKVHJOMg?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-01T09:00:00Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "tarifas_26193",
-      "titulo": "ANEEL aprova reajuste das tarifas da Equatorial Piauí",
-      "lead": "ANEEL aprova reajuste das tarifas da Equatorial Piauí GOV.BR",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV3AxZGkyLVVienBsUXk5Vnh0cW45TE1XSE9aRTdWUVVON0VmWHYwb0pxSDF4dGlrWFUzRzNUZ3l1S0RzSGxraXRsSHBwSUN4ZjU0amFYSUQtRHpvOFEwSlJGRHZuZjBiMUg0a200SmE4TjRHdWozS0l1dG9FWl9URXhibWFSNVlsZF9ZR3FVZnJ3cldnSTdiNTEtSDBJVlhvblR5VjB0bnoyT1E?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-01T08:48:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_98622",
-      "titulo": "Cotas de custeio e energia elétrica do Proinfa para 2027 são definidas pela ANEEL",
-      "lead": "Cotas de custeio e energia elétrica do Proinfa para 2027 são definidas pela ANEEL Governo Federal",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQVlWZTl0VXdMMHV4ekZLNDBLVmRmSURDRTZTLUtsa2VJQTA3SXJ6RjFqNlZQT1JsY1Fobm4wcGx5RkZrbHhhZFpKTjdxaE5xVHBxcDJMSTRDNWo0YnllWFBqaWFvcmpfcWU1TzVZbkduODAyUWNvYTRrZGc4NzRZaVlrRzZXNUxma0ZuVm4ycEg1MW1lY05ady11Uk5nRGhYVEZJUDNSNS1DTmZjWDAyZTUtTGRBZnMxWmxGV05CbFdiLTMxWmhkRjYxc19nTW1n?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-01T08:48:00Z",
       "dominio": "www.gov.br",
       "tema": "regulacao-institucional"
     }

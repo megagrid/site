@@ -1,14 +1,41 @@
 {
-  "updated": "2026-12-05T19:42:17Z",
+  "updated": "2026-12-06T01:08:09Z",
   "total": 60,
   "itens": [
+    {
+      "id": "transicao_82867",
+      "titulo": "Leilões de baterias contratam 3 mil MW e R$ 20,4 bilhões; MS tem projetos",
+      "lead": "Leilões de baterias contratam 3 mil MW e R$ 20,4 bilhões; MS tem projetos",
+      "fonte": "A Crítica de Campo Grande",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTTJSMVp1ZmVFLUhjQnJFLXVDQUlHTmk0NVM3cTdZS0RlLXRnekR5ZVdQenB1MGRLVFdlY0h0R2MwcVNqWGNUc0hVR2c0OW9yZmo3dy1mWFVfYWlvb2d0dnJHWElpMWJUUDBWNTNvd2FQd3EtVTk5bHoxTU5STDRBdXNOWEx1UnotMXhoemhheUJFLXBYRGczWHBHN3R6VDBsc0E?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-05T21:16:00Z",
+      "dominio": "acritica.net",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "mercado-livre_2710",
+      "titulo": "Câmara aprova urgência de projeto que leva subsídios da CDE ao orçamento da União",
+      "lead": "Câmara aprova urgência de projeto que leva subsídios da CDE ao orçamento da União",
+      "fonte": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84dGpVeFFreXRZXy1LQWdReUtaN1haWGs2X2xheTIzMEJVYTljbDNNd3d6UVJIZTFlY09xd1VwU1lkN1hrQTNNNGhpS2dHQ0JLeWR4WDk1WnI3cjJFcUFKSHVmdlVjenRnUlVKN1hXZXg5SG9KWnpiQm1NMmV5Zkk?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-05T20:00:33Z",
+      "dominio": "canalsolar.com.br",
+      "tambem_em": [
+        "Agência iNFRA"
+      ],
+      "tema": "regulacao-institucional"
+    },
     {
       "id": "transicao_86180",
       "titulo": "Leilões de baterias mudam a forma como o Brasil aproveita a energia renovável",
       "lead": "Leilões de baterias mudam a forma como o Brasil aproveita a energia renovável",
       "fonte": "Economic News Brasil",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1NHeERZNXVCd2ZXM1piVWJxZDUxWGh1X2JzNzRnWUtKdEZUQWd5TEVVMzJGWldYSU1UcHJ5WmhJZFp6Q0xyUVlrZW5OdkNuTXRZSXZEMTVGR1J2WE4yZ0NUN2tvaTRyVTF5LUV5RWZmQWFOWWVzZ05xX3Q3dHV3QVdPV1BfTUJYMTcw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-05T17:31:00Z",
       "dominio": "economicnewsbrasil.com.br",
@@ -20,7 +47,7 @@
       "lead": "Mercado livre de energia no Rio Grande do Sul: o efeito dos reajustes adiados no orçamento das empresas",
       "fonte": "Hora Brasil",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcTc1NFUydEZPeUhkSnM3ekJzV1Jlb25JT2NVbW9wQ3BKT1pHVTg4REdxTGZqRU5tSkhFSUtvUEs5eFc3azRteVlzVG9nZ25leE0xbW1HYUhPbmdIRWR4UEFvWEEwQUZucUVsbnZ4Tnc5WVJfT0swLXJycG93SXVNLTF6cjFkdWpya0lucHNiTEl6NVd1WXZkNkFGM1UzemFERG5EcE0xRTlOMHRKUHI5N2Fxa0ptZUl3QzNnRGZyQml6VldtN0VZb1duNTlqNHlNZjVPRkRSYUdaQ2RO?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1707762890671-52ef6d6f51e7?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-05T14:49:56Z",
       "dominio": "www.horabrasil.com.br",
@@ -39,12 +66,24 @@
       "tema": "baterias-armazenamento"
     },
     {
+      "id": "transicao_62439",
+      "titulo": "1º leilão de baterias contrata 3 GW e tem aportes de R$ 20,4 bi",
+      "lead": "1º leilão de baterias contrata 3 GW e tem aportes de R$ 20,4 bi",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWlRUm96Wjl5VG5Ka2hIakI0U2JzZUJLS2s5TlJLcTVGdnNCR0NBOU1EWFJYWl81dTBjalRpZHFWcjYtTFV1RHU2UkRWZ3E2NEdDUGowVlBFV3NIWmwtNVNGT2stUVE1dFV3ekdRTkdvanc4R3YwZ1Q4WmhjTnJtLWhlVVpqbXlDRGNLb1VvT0JqMGc3NEo4b3g4Szh2VE5QZDF6UC1ZWQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-05T09:02:56Z",
+      "dominio": "www.poder360.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
       "id": "transicao_44015",
       "titulo": "Entenda como as baterias podem mudar o setor elétrico e baratear a conta de luz",
       "lead": "Entenda como as baterias podem mudar o setor elétrico e baratear a conta de luz",
       "fonte": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTE9mckdjVmt3b2hXeUJDd3I5QkVfeE4xdF9KeF9xdUU1LUdvc3d5dmVGUkFvQjRmbHF5UElGXzNKTGVfblVGSDJEeXUzQURXN0lMb0dTNWZjOE90UWVhZzg2R3M2SHhqMVhRQTVZbGtWTTNFMElZTlo2Z2NwcUpBc004RmZNTGR6eGNWOXBtNDNJQUlZNUFQU2o3VzBYYWFUM1lqUzhwcWpBMlZHbGh5eDBWWV9sbWPSAbwBQVVfeXFMUFVfb2ZoS25hZGxzckp0bXhDWFBFOHJjMEM0OHRSRXpWaUc4Slo1bXVudHRyczAwMDVod1lXeDdRMk9QWE9reE9IeHdfZkN4SU9ZOXo3enhad2JNMWxSZklKdEFKQXRIRzBYUWJoMnJZU0VWeXgwOHdidDM2SHVtazh5aGlFOGNrTzBxMmpvNzZYbG1UOWcxbGp0amYteDFPMjdWakl3MHljTFlLMVRjYThuNlhDMmppeUtYOEs?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-04T23:03:00Z",
       "dominio": "www.estadao.com.br",
@@ -61,9 +100,7 @@
       "data": "2026-12-04T21:41:19Z",
       "dominio": "www.gov.br",
       "tambem_em": [
-        "MME",
-        "Times Brasil | CNBC",
-        "Monitor Mercantil"
+        "MME"
       ],
       "tema": "baterias-armazenamento"
     },
@@ -90,7 +127,6 @@
       "data": "2026-12-04T20:00:55Z",
       "dominio": "canalsolar.com.br",
       "tambem_em": [
-        "Poder360",
         "agência eixos"
       ],
       "tema": "baterias-armazenamento"
@@ -137,7 +173,7 @@
       "lead": "BBCE estreia negociação de derivativos com R$ 683 milhões",
       "fonte": "MegaWhat",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0RzNW9vUFloQlJIWWRXWElrU01zeVhHN3Z4WWdPT3puZFhzNUN5UlN6NXRwTTMwaE1LVUZtMWZFVENQeVBWa1I4elhORUtBVUxxWllSckN3cFFfaUF4Y3F4TWlId2R3dEdMb3JoaURqSHphWmJFNjZmcXhkbzVzMG5aVjBTYmlPVHRIenR5bENOVnZXbmJVa1ZB?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-04T11:53:34Z",
       "dominio": "megawhat.uol.com.br",
@@ -177,18 +213,6 @@
       "editoria": "regulacao",
       "data": "2026-12-04T08:00:00Z",
       "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "mercado-livre_39567",
-      "titulo": "Câmara aprova urgência de PL que coloca subsídios da CDE no orçamento da União",
-      "lead": "Câmara aprova urgência de PL que coloca subsídios da CDE no orçamento da União",
-      "fonte": "Agência iNFRA",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5Jc0l1R1pNUXYxck03ZWhTQm9jRmx3TUxUbm1va3lQTHJZdVdsc1BnbVJmaWF1YkZ1a3ZqZzEzMWVqelAwTTZxTGdxM28tY2dxdkhRTjRYSHQ5R1hibGUwSVZHRGtSMGV4OS1wX2g3MjhVU3UyVzNFVG1KZ3dxNk1wMnRDTTF2T3NLRWFyblAwOWdYeHM5ZVhuS0FBTVRUSGJCdDV5VlFSOUFfVVE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-03T21:03:28Z",
-      "dominio": "agenciainfra.com",
       "tema": "regulacao-institucional"
     },
     {
@@ -300,6 +324,30 @@
       "tema": "baterias-armazenamento"
     },
     {
+      "id": "transicao_1497",
+      "titulo": "Setor de energia solar prevê alta de 70% no armazenamento por baterias",
+      "lead": "Setor de energia solar prevê alta de 70% no armazenamento por baterias",
+      "fonte": "Monitor Mercantil",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMWx5c2FwLUFEUU9SbWpVV0VvdUR2ZUtXVTBOd3F5dTRFdFp3eXMzbkFLMzJUUkNzWWg1RmNQS3RCT2x3ZEhSeWhyQ1pnbDdUMFpyRi1ZSzFnaTV4Qm1nQi16eUhRMU9QbWZUUmdUbHg3RzZNT2RrTnhWN3lBR3RnZkVocFE3clJkblQxbnZ6WTlGb2tkV1p0elJhamlJd0ZKQldjc0xsU01XaDMyd21z?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1723133371535-1412bc2e412e?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-03T15:19:06Z",
+      "dominio": "monitormercantil.com.br",
+      "tema": "solar"
+    },
+    {
+      "id": "politica-energetica_49878",
+      "titulo": "Brasil e Países Baixos ampliam agenda de cooperação bilateral em energia e minerais",
+      "lead": "Brasil e Países Baixos ampliam agenda de cooperação bilateral em energia e minerais GOV.BR",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPME9PSTVIUEMzMlV3MldTMjY5TGtlUG5TQU42cTl1aE9RYzJLd1h2WkFjY0VIRWRBdXpIRE9Pd0Y5MDBMRGx0c0FEb3hMdUd1R3FTNE9hanFyS05JYzNRZ0xEeXhBenRhaV91Ukh4cGNRdFVtV0xRcGRJWTliTXdFcE5MczFtQjhWWlZBWWdtQzNFcldGTVFkQnJRT1MzLVdXazBndHliZGdiNHFZQXpMRDB4ZUhyZnFoeTZSekJ4ZlBvcGZWWFJxc3hwT0ZfR0tjS1Q0YVY4M3NPdw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-03T15:16:38Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
       "id": "transicao_5664",
       "titulo": "LEILÃO DE SISTEMAS DE ARMAZENAMENTO DE ENERGIA REFORÇA ABASTECIMENTO E INJETA BILHÕES NA ECONOMIA",
       "lead": "LEILÃO DE SISTEMAS DE ARMAZENAMENTO DE ENERGIA REFORÇA ABASTECIMENTO E INJETA BILHÕES NA ECONOMIA",
@@ -329,7 +377,7 @@
       "lead": "Notícias do Piauí, Teresina, Brasil e mundo",
       "fonte": "Portal O Dia",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb1J4aUlXNEZ3WWwwX1o4OW1iMm8xQ3pTa01udmlDajhMMzIwQWEzeXJqTGo5T05VTUhmNE1pRFpOZlNObExTMHpvTFhReDBRZVdaWDY3a1JMcnd1Z25jR3hpaTFRT21HZjItSHl6Qm9IX2s2UG9ZN2RSYS05dTkwUkJpeEQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-03T03:37:12Z",
       "dominio": "portalodia.com",
@@ -701,60 +749,6 @@
       "data": "2026-12-01T17:30:00Z",
       "dominio": "jc.uol.com.br",
       "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "regulacao_67644",
-      "titulo": "ANEEL estende até abril prazo de regularização na tarifa social",
-      "lead": "ANEEL estende até abril prazo de regularização na tarifa social",
-      "fonte": "Agência iNFRA",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcktnRFdueGtWNUhPelBGVV9NZkl4SnlLRDY0d1JSc3BfeVhpTVlEZTU5YkRlQXh3clEtUC0weURHcjlHVUFCUGxYdEVqdWd0TXVHNU0xc1ZqSnc5OGlpSHpZYkluOEJjR3M4bnZhY2VkUXFfbzNkY2dqS0JscDg3M0VZcmhMQzlGT2pKc25wOGt4Sm9vS2JGZm1R?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-01T17:00:46Z",
-      "dominio": "agenciainfra.com",
-      "tambem_em": [
-        "CNN Brasil"
-      ],
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "politica-energetica_46750",
-      "titulo": "Com investimento de R$ 234 milhões, nova linha de transmissão fortalece infraestrutura elétrica no Norte do país",
-      "lead": "Com investimento de R$ 234 milhões, nova linha de transmissão fortalece infraestrutura elétrica no Norte do país GOV.BR",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdThhUnJ6cXdLejc5ZF8tLXpmLWhBMzRJTWZqVjdjSzQ5QkZveDR4WGVleE9Cd3lwUlVvUjJYT1ZaM0ZIMVp5TEpQSEozdUlObURvUXFHaFBLVFAzZDVHWGFpeDBSOWZNcEp6QTFDZXFwZWl0YlVRa1ZSdXBsNDlrZDNVUHZJdjRhdWp1cUhxa2ZjMHhkalYtRG9sZWtGUkViYXlNZUlvaVl2QlpOOEZSZVRBV0RVWmh0TnB5MEl3SnE2d1BfQ3NnN21KU2R2T181YVFFZWlTQWI0Y0RKTE45bFpqNVdHZXNnX1dWVnV0eE1pdzlnZmNwQzBQYXRtQQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1509389807183-f0fbe962761a?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-01T16:36:17Z",
-      "dominio": "www.gov.br",
-      "tema": "transmissao-rede"
-    },
-    {
-      "id": "mercado-livre_60715",
-      "titulo": "Nova Energia é autorizada a importar energia do Paraguai",
-      "lead": "Nova Energia é autorizada a importar energia do Paraguai",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWVZUTng1VGdiSVlLVERkYmtiOUhnTi1PM2g1UWxzTDBLZTQtcWk4ZWRoenpqZmtCLWNma1ZxUml3bGlaSTJFNjB3ZWhKemVzemtlMEI5Nk5LWHNwc0duc1gybDFNUjZjSU0yWnJoQ1c4bjlTVTNMZHEwaXl0MmtVcS1JT04zSVNyazIyU0IxNFN2X2tRbjk3MzU0RjhYQWE3R3FmT1VtaVU?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-01T16:35:00Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "regulacao_7333",
-      "titulo": "Diretoria da ANEEL aprova regulamentação da reforma tributária no setor",
-      "lead": "Diretoria da ANEEL aprova regulamentação da reforma tributária no setor",
-      "fonte": "Agência iNFRA",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMDFnMEtudGdhd0tCdGhSX3E3ZUtleUM1dzZQZGFyWHVzVUNmN1N6bEI2Mk0tYUV3bk8wSEloNHI5UGRNdDlFUktjYnQ5NlpXbnRnQzFjV3F2ZDdOenBhMFJYdmhlYnhoVVdPVjk3Yk9uall4THdWbmFCZGZiZWVFLUs3SkViLXdPZG9OWlFOb3VCMW5RMEZFWkVjcDc0RHJ6R29Xeg?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-01T15:52:07Z",
-      "dominio": "agenciainfra.com",
-      "tema": "regulacao-institucional",
-      "tambem_em": [
-        "ANEEL"
-      ]
     }
   ]
 }

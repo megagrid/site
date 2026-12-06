@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:08:09Z",
+  "updated": "2026-12-06T19:40:10Z",
   "total": 60,
   "itens": [
     {
@@ -100,7 +100,9 @@
       "data": "2026-12-04T21:41:19Z",
       "dominio": "www.gov.br",
       "tambem_em": [
-        "MME"
+        "MME",
+        "Times Brasil | CNBC",
+        "Monitor Mercantil"
       ],
       "tema": "baterias-armazenamento"
     },
@@ -132,6 +134,21 @@
       "tema": "baterias-armazenamento"
     },
     {
+      "id": "empresas_63599",
+      "titulo": "Minas lidera investimento no segundo leilão de baterias",
+      "lead": "Minas lidera investimento no segundo leilão de baterias",
+      "fonte": "agência eixos",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTI5UUp6a2lGUFZLQ0RFWm1QMGlDR3VuTUNETGpQOURUbHJVaWY5SXV3b3ByNTBrYmN2WUxDUFpWUGF6SUhzazZOYWdqYlA1X1Nxcy00XzJlVm1SN0RmLXN1dFpsWTkxM080bndUSkhfNUU3R3M4WU5FbFNSWXBsYVNoYlFveVZrd2N0WGlzbjRzLWlhYS1oVUR3?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
+      "editoria": "empresas",
+      "data": "2026-12-04T19:36:38Z",
+      "dominio": "eixos.com.br",
+      "tambem_em": [
+        "Monitor Mercantil"
+      ],
+      "tema": "baterias-armazenamento"
+    },
+    {
       "id": "politica-energetica_14889",
       "titulo": "Em Lisboa, Alexandre Silveira defende parcerias com a União Europeia para industrializar terras raras no Brasil",
       "lead": "Em Lisboa, Alexandre Silveira defende parcerias com a União Europeia para industrializar terras raras no Brasil GOV.BR",
@@ -149,7 +166,7 @@
       "lead": "Leilões de baterias evidenciam papel estratégico de Itaipu no sistema elétrico brasileiro",
       "fonte": "GDia",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnFYOVppaTE4TjhrYXBaT09kX252VGJkT0dRV3VKVUxjNEJVMXBCbzNnamY3YXhwaVNFdm1HcTZuOWhKN3JGYWp1bVVuem5KYXZUdHMxc2J4dkFaNnpNa0tNSlFBZEY4WmlPV2lOcVJNMXQ2WVZOeWFrRzN2QVZUUmNTNkhxXzhGRG1zQXZpVkFsVzl4VDZrOWk0VFNCQ2swbkZiS25rdTFXclZvUlBsNmM0cHpXSUR3QzFEWHkwWQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-04T16:49:00Z",
       "dominio": "gdia.com.br",
@@ -324,18 +341,6 @@
       "tema": "baterias-armazenamento"
     },
     {
-      "id": "transicao_1497",
-      "titulo": "Setor de energia solar prevê alta de 70% no armazenamento por baterias",
-      "lead": "Setor de energia solar prevê alta de 70% no armazenamento por baterias",
-      "fonte": "Monitor Mercantil",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMWx5c2FwLUFEUU9SbWpVV0VvdUR2ZUtXVTBOd3F5dTRFdFp3eXMzbkFLMzJUUkNzWWg1RmNQS3RCT2x3ZEhSeWhyQ1pnbDdUMFpyRi1ZSzFnaTV4Qm1nQi16eUhRMU9QbWZUUmdUbHg3RzZNT2RrTnhWN3lBR3RnZkVocFE3clJkblQxbnZ6WTlGb2tkV1p0elJhamlJd0ZKQldjc0xsU01XaDMyd21z?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1723133371535-1412bc2e412e?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-03T15:19:06Z",
-      "dominio": "monitormercantil.com.br",
-      "tema": "solar"
-    },
-    {
       "id": "politica-energetica_49878",
       "titulo": "Brasil e Países Baixos ampliam agenda de cooperação bilateral em energia e minerais",
       "lead": "Brasil e Países Baixos ampliam agenda de cooperação bilateral em energia e minerais GOV.BR",
@@ -396,6 +401,18 @@
       "tema": "baterias-armazenamento"
     },
     {
+      "id": "transicao_17863",
+      "titulo": "Leilão de baterias contrata 2,2 GW em armazenamento com 53% de desconto",
+      "lead": "Leilão de baterias contrata 2,2 GW em armazenamento com 53% de desconto",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYUNMNVlUazFwWkJmZHIxOEc5V29QLUFnR0ktQXZaSDRJZ19QdW9RcEJmSE02Q0RqX0h1bWNOS0JYRzZkX0hHd0FmUFR0d2FUT2RoVFlKNnBTZnNIRVVDa3BCak5pMzcyRzVmR2hSZjM3WVg0Wm9uUUQySnRld0dmRktaR2JlV08tdDRkRG1DQjBBMk1fSmZvenZyVE5YSjVzemh5YjVnYWQtb011UlRKTXNB?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-03T01:22:18Z",
+      "dominio": "www.poder360.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
       "id": "transicao_57592",
       "titulo": "Leilão de Sistemas de Armazenamento negocia mais de 2,17 mil MW em baterias para reforçar o abastecimento de energia no Brasil",
       "lead": "Leilão de Sistemas de Armazenamento negocia mais de 2,17 mil MW em baterias para reforçar o abastecimento de energia no Brasil Governo Federal",
@@ -432,6 +449,22 @@
       "tema": "regulacao-institucional"
     },
     {
+      "id": "tarifas_19758",
+      "titulo": "Conta de luz segue sem cobrança extra em dezembro com bandeira tarifária verde",
+      "lead": "Conta de luz segue sem cobrança extra em dezembro com bandeira tarifária verde",
+      "fonte": "Taboão em foco",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2M5WWtDUVpvNktUV3BwZ2pJLVdua3JDTEVaNVZsRzB6UGFReGhkRWJsX2N3SlBrX2JsNHljVF9qd1pzTzN5b2FzNVA3TmE3d2dNU1pqakxNNl92MnlycmJjZHpFdkd4NERndF9aVlpnU3dEN3p2NjYxZ2M1M0J6cGZyZGMwdGJNUEpCVjJrVm9EZDBxTGJKNDhPZW8tZXJKM2VFQ2J5d2pqVVE?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-02T21:57:40Z",
+      "dominio": "taboaoemfoco.com.br",
+      "tambem_em": [
+        "mundial.fm.br",
+        "Rede 98"
+      ],
+      "tema": "consumidor-residencial"
+    },
+    {
       "id": "politica-energetica_3367",
       "titulo": "MME participa de encontro do MERCOSUL sobre mineração e geologia",
       "lead": "MME participa de encontro do MERCOSUL sobre mineração e geologia",
@@ -440,6 +473,18 @@
       "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-12-02T21:28:36Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "regulacao_89589",
+      "titulo": "ANEEL aprova medidas para adequar segmentos do setor elétrico à Reforma Tributária",
+      "lead": "ANEEL aprova medidas para adequar segmentos do setor elétrico à Reforma Tributária GOV.BR",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVzlHaFU5Mk1LWEJPSDB3ZkNLenBCQlVzdWxKRG1UTTVJUHFicUtrQXVWSlFseWdsdnBkb2JzU3R6ZUp0WV9sVmxnYU1zTm1wNm52S0otblQtTXVYbXhfM0tibGMwUnBqdEpQR2xfVjZvMTNNSGpTeEc1eVFvN01YNnVLdGJ3R3JyX19rQlNlSlVqMVprOVlXR0QzNjk5T08tT1N6T19JTjhRTDM4alo0dnZqNXRtUmt5RHMweENBZ1pCZ1pSc0hJUk1HSEJCLUJMSEE?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-02T17:48:56Z",
       "dominio": "www.gov.br",
       "tema": "regulacao-institucional"
     },
@@ -488,7 +533,7 @@
       "lead": "Conta de luz no Piauí fica 6,7% mais cara",
       "fonte": "40graus.com.br",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYTWlRTE9ISXRPRkV3TkVPWTFBSWlYODl6a3F2QWRhR3kyT2I3a3VyRWpteHU3V0lOUzhTVDR6V0hjN09vek1EaDMxTmNJcXFXdWJ3WmFzZGhUMUFlTTJqbG1jUVFxS0N3MWtFeXNRbXJvc3c?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
       "editoria": "tarifas",
       "data": "2026-12-02T14:35:21Z",
       "dominio": "40graus.com.br",
@@ -709,45 +754,6 @@
       "tambem_em": [
         "Jornal de Brasília"
       ],
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "mercado-livre_58385",
-      "titulo": "Abertura elétrica na Venezuela deve beneficiar primeiro autoprodução de petroleiras",
-      "lead": "Abertura elétrica na Venezuela deve beneficiar primeiro autoprodução de petroleiras",
-      "fonte": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZnhvd2Y0R0FnYmJYZmozOFBiUk9EancwbnVWaDktZEluZWZFMlB5T1JDTlpqVFliaGRZaGRNbktvalZVbmF5SkhfaWV6b3dnU2lHUzBLLXlMbHBZbTNtMVNtTjBtMzRGdDczTjNLQVRfNXFzMlhaSEh4OWw0UmU3QTlkQ0RZQXhkTjhQNFlzaS1sQkx6aUZfaFNQeTNMUHcxRVM2NnpEOG52cEpqUzhSS1Zhd05Pc1JMVkZmNzRR?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1767424196045-030bbde122a4?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-01T18:25:39Z",
-      "dominio": "www.bnamericas.com",
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "mercado-livre_38872",
-      "titulo": "CCEE e Itaipu avançam em parceria pioneira para ampliar o mercado brasileiro de certificados de energia renovável",
-      "lead": "CCEE e Itaipu avançam em parceria pioneira para ampliar o mercado brasileiro de certificados de energia renovável",
-      "fonte": "CCEE",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQVlaMDctZ2xpUlJaQ3V2Z1ZyVjBOV3RLNEhqLUwyR2o2ZkhqZEIzTmx2ME9PMFNwbHFjZWh6Q0ptaHVSWGg2UU1iRDdGVkcwaGRUV09fYUdWc1JhZEVoajZTdGoxYTdoaUhIVHJVUmhKUTk2N2Raa2tGNDVRenphMXRTWHMzVXVGUVRyN3BvR0ZpODNwUFpYMXZXcWxTYU9FeFcyN3VpQ3pvNmRGa0Z3U1pPWjV4enlRd19oa210c0FxWGRJcVhGbjVHbk5OSHplVTBmcmNabG1JZ185Z19pX0FBSQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-01T17:57:00Z",
-      "dominio": "www.ccee.org.br",
-      "tambem_em": [
-        "CCEE"
-      ],
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "empresas_19377",
-      "titulo": "Brasil faz hoje primeiro leilão de contratação de armazenamento de energia com interesse de empresas nacionais e internacionais",
-      "lead": "Brasil faz hoje primeiro leilão de contratação de armazenamento de energia com interesse de empresas nacionais e internacionais",
-      "fonte": "JC",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSEE4TVZZc0ZnbnFHelJjZ0V5LUZEQnFZcHJWV1c5UkNYSXVIaEE0ekVwejR2MG9MdS1oWFVCbG5Vb05FeHVpN0UtT2dGZUl1VDNQelZOLWx1WF94ejV5cTRScTN4RFRVbkpDTV9SZkVsVkJnalljZm5BX0hGeDBvZnJVeTQ4RUFLZk1GSnBjc0tYZkRfSU5WZlJpZjNkMXRvZHZJRjhoTmd1aUZFTkY2OU5HN2VSbjlQbjFpUUJMYjBsd3hFRERfU1Utbmtrd3I0UFFlLURTVURrRmxwUzVKcDNwTjI2WU43TXJCU0xmLVJjc0tlb3NFcEJiM1kwenpEaTYxWUNWMmdUYnYtVjRUOUt1Zw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "empresas",
-      "data": "2026-12-01T17:30:00Z",
-      "dominio": "jc.uol.com.br",
       "tema": "baterias-armazenamento"
     }
   ]

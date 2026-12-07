@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-06T19:40:10Z",
+  "updated": "2026-12-07T01:24:47Z",
   "total": 60,
   "itens": [
+    {
+      "id": "dado-2026-12-06",
+      "titulo": "Reservatórios do SIN em 59,8% e PLD estável a R$ 57,31 no Sudeste/CO",
+      "lead": "PLD SE/CO a R$ 57,31/MWh · reservatórios em 59,8% · bandeira verde. Leitura diária do Megagrid sobre os dados abertos de CCEE, ONS e ANEEL.",
+      "fonte": "Megagrid Dados",
+      "url": "https://megagrid.com.br/#precos",
+      "imagem": "https://images.unsplash.com/photo-1705747894609-6a7d17a8cfb7?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-07T01:24:47Z",
+      "tema": "hidreletrica-reservatorio"
+    },
     {
       "id": "transicao_82867",
       "titulo": "Leilões de baterias contratam 3 mil MW e R$ 20,4 bilhões; MS tem projetos",
@@ -20,7 +31,7 @@
       "lead": "Câmara aprova urgência de projeto que leva subsídios da CDE ao orçamento da União",
       "fonte": "Canal Solar",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84dGpVeFFreXRZXy1LQWdReUtaN1haWGs2X2xheTIzMEJVYTljbDNNd3d6UVJIZTFlY09xd1VwU1lkN1hrQTNNNGhpS2dHQ0JLeWR4WDk1WnI3cjJFcUFKSHVmdlVjenRnUlVKN1hXZXg5SG9KWnpiQm1NMmV5Zkk?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-05T20:00:33Z",
       "dominio": "canalsolar.com.br",
@@ -154,7 +165,7 @@
       "lead": "Em Lisboa, Alexandre Silveira defende parcerias com a União Europeia para industrializar terras raras no Brasil GOV.BR",
       "fonte": "MME",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdGhvakVWQjJwS3Q3TmVTOFVsV0ZEMFVfS2NpRXI1RWtxUGtuRVBaa1B5QzJZbkhyX1kxMU5seEdGZl9ZcnNJdWNlNzNFLWplR2hNVDJ1T3hGZE0zdlRmYmswLUN0b3JnVjMyZ3dqV3hmLUJZZ0RUcktiRnVqYkxKbE5NczhVVVVkUjh2LW5oQmh2ZlZOWmFKcXJKRUtMa0d1SkhRU2xteG9uNDVKS1dSSWRTZGFXOXBDZndFaWxRSms0MGVHNG5hNHhybGlTVHh5bENrRGlTNkJRdldjd2dkZUUyUkc0TFBDMDNoUDFJbWZsVS12S1FfQ2hnSmdwZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-12-04T17:44:36Z",
       "dominio": "www.gov.br",
@@ -226,7 +237,7 @@
       "lead": "ANEEL prorroga prazo para apresentação de propostas de governança colaborativa do Sandbox Energias da Floresta GOV.BR",
       "fonte": "ANEEL",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQT1VIZFVpeHA5V00wUG54NlZ3WXBxeTRVc0NJYjNXSmtZdlA4YlZMMXFBMm15Y3FXTlZOTEhSbzRvM1I2SWdPMVB3UTFGVThubHllN0ItMXFfNThDdzJxOEhNbEtNb0xYNWs2cTBkTlhaWmRVMXFvRnJqLTN2aU1UN3poU0I1blNuTHBacGdUZDRGcGxPTkJVdVVJczQzVzB4QVpqRTFCYXZnOV9fTTZ6ZzhlTncyY1FwV3A2TkVyMzd0WHdxdUxKaTVJbWowNTZBRWpWSS1sV2ZhX0V6dEswMEkwY3k3NWYxWGVCbmJWLUZQa19IaTZn?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
       "editoria": "regulacao",
       "data": "2026-12-04T08:00:00Z",
       "dominio": "www.gov.br",
@@ -473,18 +484,6 @@
       "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-12-02T21:28:36Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_89589",
-      "titulo": "ANEEL aprova medidas para adequar segmentos do setor elétrico à Reforma Tributária",
-      "lead": "ANEEL aprova medidas para adequar segmentos do setor elétrico à Reforma Tributária GOV.BR",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVzlHaFU5Mk1LWEJPSDB3ZkNLenBCQlVzdWxKRG1UTTVJUHFicUtrQXVWSlFseWdsdnBkb2JzU3R6ZUp0WV9sVmxnYU1zTm1wNm52S0otblQtTXVYbXhfM0tibGMwUnBqdEpQR2xfVjZvMTNNSGpTeEc1eVFvN01YNnVLdGJ3R3JyX19rQlNlSlVqMVprOVlXR0QzNjk5T08tT1N6T19JTjhRTDM4alo0dnZqNXRtUmt5RHMweENBZ1pCZ1pSc0hJUk1HSEJCLUJMSEE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-02T17:48:56Z",
       "dominio": "www.gov.br",
       "tema": "regulacao-institucional"
     },

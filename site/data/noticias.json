@@ -1,14 +1,38 @@
 {
-  "updated": "2026-12-08T00:55:37Z",
+  "updated": "2026-12-08T06:29:43Z",
   "total": 60,
   "itens": [
+    {
+      "id": "transicao_83846",
+      "titulo": "WEG fornecerá 3,4 GWh em soluções para projetos vencedores do leilão de baterias",
+      "lead": "WEG fornecerá 3,4 GWh em soluções para projetos vencedores do leilão de baterias",
+      "fonte": "Portal IN - Pompeu Vasconcelos",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTdaVXFRdEdtamFpandJdFFVQW5aczlaYUpoUkFEU2pkaUpUYnVSdkJSWlM5aktHVElfanAzSlFnMy1nNDRUZ0Z3Wk9oOF9tbUROcWlvX19FRkhGYm9ta3czQjRNNlZhSl92ZHRUN2trbnoxWkJRano4aXdxc2hzWXFib1JQRjhmOVdIR1FQdXk4d2R6M2NyRDZIbURjNWl2c3FMeTBHUXlBXzFDNjI1SzJoYjU5c1Ji?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-08T03:01:00Z",
+      "dominio": "www.portalin.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "transicao_20710",
+      "titulo": "RN fica fora de leilões de baterias e expõe desafios para setor renovável",
+      "lead": "RN fica fora de leilões de baterias e expõe desafios para setor renovável",
+      "fonte": "Tribuna do Norte",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcEtEdHJaZ0QxeGs1VnZtblI4bjI3bkVEWGlsamFFelVwY2FibUlaazVHSmJiSUxneHB5LXpMQ0FmV3UzZV8xMjZzcm9lUUNWdlpjZ1lXa3Y5ek9jX2Q2QmJJZHFURDlBWEZXaU9IdmNmbHJVX3UtUzBvYm1EZUZldXZYdTJpc1Y3cHVISzJ3SzRfdkw0NXJvUjNFUE9BTkdwNHNqOEI2WUJUdWl1eHJqaV81MA?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-08T03:00:00Z",
+      "dominio": "tribunadonorte.com.br",
+      "tema": "baterias-armazenamento"
+    },
     {
       "id": "mercado-livre_19943",
       "titulo": "Mercado livre de energia vai além do preço e requer consumidor bem informado",
       "lead": "Mercado livre de energia vai além do preço e requer consumidor bem informado",
       "fonte": "Folha de S.Paulo",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOURkUFA5eHVRRjJPNGhrZ2FNN0ZpblNFdUNPY1B2YmhENHZtMEhTTkxHZjMwY0NmdEI4R3MtVEZ5akZoakVVLWV0aEYwUDFNclBxSTNqZDh2Z0xUelNwUkVoeExKZmN5Q0VkbUs2ck5Rdy1hTU5PTnBDM2w2b1RDeThaU0JmaFZ6cG4ycGRUeHh5VWZRenFTVGl0YWV4OFIzUmtRNllsYkcyNWtyZFdxZzRUYk9QX0Y0eTJHcGlubThpSEMwVjNSR2hubjhnU2lRa1E?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1652715648725-c84d5035e9a2?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-07T23:29:00Z",
       "dominio": "www1.folha.uol.com.br",
@@ -20,11 +44,23 @@
       "lead": "Comerc Energia vai investir R$ 420 milhões em projetos de armazenamento em baterias em Minas Gerais",
       "fonte": "Diário do Comércio",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWdEUWxKNnRCU0otWWI1cjB5ejVBcVNockhXLUI4M21UM3l3UzdVOHB1Yl9NbGktY2pSWjZRcnVJQ1NOZzNwQ19qeWI5bGRsT3pSb0pzVmlzYnlKMEdpYUtNSUYzc085RGtyaUlsSjluOWlndXcxN3VrOUJpajdkTzRzbU1Kem4xWmc?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-07T21:05:00Z",
       "dominio": "diariodocomercio.com.br",
       "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "politica-energetica_70356",
+      "titulo": "Prazos do MME para energia elétrica",
+      "lead": "Prazos do MME para energia elétrica",
+      "fonte": "Revista O Empreiteiro",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfTG1Ua3pCRVFLQk5QNjl5bkFwY0Vxei1oUUgybHVyTklra1ZKNTFWZ0Q3SUlzNXZyTWhJckI0WlY1Ylk0aWVCN1FnQnJPajV6OERwRTVFVHA2VmFQSTU5Sk5RbWRVSlBQSVFtN2tR?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-07T18:36:15Z",
+      "dominio": "revistaoe.com.br",
+      "tema": "regulacao-institucional"
     },
     {
       "id": "mercado-livre_67468",
@@ -44,7 +80,7 @@
       "lead": "Raio-X do LRCAP: a visão do mercado sobre o leilão de baterias",
       "fonte": "Canal Solar",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaFM5UXN1Y0VsSEkxZ0xMWUdPQVgzNFBicUNDWktlV2UzZmNaTW1UcS1zbWlvX0dJel9uMWxtWmI5XzdRTUpuMllLMEZPTlNhb241T0RRQUNKaG84WFV4S19jcWlKa21IdWpDVDdrd1lkamNuRE5vTGpYcG43cDJib2Ywc2o?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-07T16:06:53Z",
       "dominio": "canalsolar.com.br",
@@ -56,7 +92,7 @@
       "lead": "Brasil realiza primeiros leilões de baterias para armazenar energia elétrica",
       "fonte": "Brasil Fora da Caverna",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcVRtSXBpVmhLR3ltYXVORXdRME9CYUZGN2dSYUxFVmdRWFFMaGlqLUJUTUtHa1NTb042RWZ4Nm8xQTJtWkRFSG5YTHE5Q2RHQlY3V3VTLUJjSXJnT3VRMUlpSzZXYjY3dWlNYnd5RzQ2SVRveHhINFJCcnhoSlJoOHE3X09MT3VjNHRUVk1EdUEwZW0zcjViSVk4NXVvelhHUUdVd1hTamRjS0JCeHNERlJR?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-07T15:00:16Z",
       "dominio": "brasilforadacaverna.com.br",
@@ -223,7 +259,7 @@
       "data": "2026-12-04T20:00:55Z",
       "dominio": "canalsolar.com.br",
       "tambem_em": [
-        "agência eixos"
+        "Poder360"
       ],
       "tema": "baterias-armazenamento"
     },
@@ -238,8 +274,21 @@
       "data": "2026-12-04T19:36:38Z",
       "dominio": "eixos.com.br",
       "tambem_em": [
-        "Monitor Mercantil"
+        "Monitor Mercantil",
+        "agência eixos"
       ],
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "transicao_41714",
+      "titulo": "Absae estima economia bilionária com leilões de baterias e espaço para mais 3,5 GW em 2028",
+      "lead": "Absae estima economia bilionária com leilões de baterias e espaço para mais 3,5 GW em 2028",
+      "fonte": "agência eixos",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRFRVdVo1UE9ORm9HNjRROUdmS2ZmakdxMmpJS3prLU5VQm5tMmt5Qk9LNXRwZlJVbWtPc092UmZPNTdaZW9STzJZYUZKY0RWbkxiendEVjE2Smg1ajdRQ2hGMlhxWEM2MEROWEFqbEpmOFhUbTJ2TC1FcF9sOTloY3Rsa0YxaGtoLUo0Mm9weDgyTXRoY3BIOFVwczFDQkFlR0NaS0o4cGEweGw5Q1U4MGU1UUYwTjdqUzZRdEE2R1IwMHE5UkE?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-04T19:30:06Z",
+      "dominio": "eixos.com.br",
       "tema": "baterias-armazenamento"
     },
     {
@@ -260,7 +309,7 @@
       "lead": "Leilões de baterias evidenciam papel estratégico de Itaipu no sistema elétrico brasileiro",
       "fonte": "GDia",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnFYOVppaTE4TjhrYXBaT09kX252VGJkT0dRV3VKVUxjNEJVMXBCbzNnamY3YXhwaVNFdm1HcTZuOWhKN3JGYWp1bVVuem5KYXZUdHMxc2J4dkFaNnpNa0tNSlFBZEY4WmlPV2lOcVJNMXQ2WVZOeWFrRzN2QVZUUmNTNkhxXzhGRG1zQXZpVkFsVzl4VDZrOWk0VFNCQ2swbkZiS25rdTFXclZvUlBsNmM0cHpXSUR3QzFEWHkwWQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-04T16:49:00Z",
       "dominio": "gdia.com.br",
@@ -361,6 +410,18 @@
       "data": "2026-12-03T18:56:43Z",
       "dominio": "www.gov.br",
       "tema": "regulacao-institucional"
+    },
+    {
+      "id": "politica-energetica_19639",
+      "titulo": "MME debate licenciamento ambiental para viabilizar sistemas de armazenamento hidráulico no país",
+      "lead": "MME debate licenciamento ambiental para viabilizar sistemas de armazenamento hidráulico no país GOV.BR",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNjgtQzlTTHFic0dJbmNjclJ1cmJPM1hoczFrNFEtTFBvaTMwdFlxaGZ1RjVCRDZiMmcwZmo4cEoyb2o4YVhiUWVjdWpUMzFvUllpRkJqMi1jclFCUTZXTXFnNDRWbzhHMnctMVFxUTh6TVF1Q3VaSjU1TWNVMU8wQlRlZnJ1WXJaUGZEdDQ0RFRsLWg5UU5tdTBrVnAwcUQzcENYNDlWc0l2dWxMMjNzNHBIRUx0MFZ5VW8teURvUlAwTWp1dlh0YXpobXc5TlhFdGw1c1FDUWlVbjFabnItYUNjbXpDRDZyOWc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-03T18:55:00Z",
+      "dominio": "www.gov.br",
+      "tema": "baterias-armazenamento"
     },
     {
       "id": "transicao_52857",
@@ -468,21 +529,6 @@
       "editoria": "transicao",
       "data": "2026-12-03T15:00:00Z",
       "dominio": "petronoticias.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_46236",
-      "titulo": "Leilão de baterias contrata 2,2 GW com deságio médio de 54%",
-      "lead": "Leilão de baterias contrata 2,2 GW com deságio médio de 54%",
-      "fonte": "agência eixos",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRElxSVpCSWdZVHJJWWNyQ1IwclBiajZqdzh6aVhUbENoalVmeEltU3FuTk9LSGR4dHowWE5CVHNDMWU2NHlJU2tVOXBqSk1hQlNzYk9tZDc1Y0NnRm04OHF4ellNZUZTUTlUNi1iRHBhNW4zMTRVc0VzZS1VLVFwUm94aGpHTlBNblhkY2lBdHhlZkg1YkRET1lQSUJMdw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-03T12:10:00Z",
-      "dominio": "eixos.com.br",
-      "tambem_em": [
-        "Poder360"
-      ],
       "tema": "baterias-armazenamento"
     },
     {
@@ -698,60 +744,6 @@
       "editoria": "transicao",
       "data": "2026-12-02T10:53:00Z",
       "dominio": "neofeed.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "mercado-livre_20007",
-      "titulo": "Aneel regulamenta transição da reforma tributária para contratos e tarifas de energia",
-      "lead": "Aneel regulamenta transição da reforma tributária para contratos e tarifas de energia",
-      "fonte": "agência eixos",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMEFDSnRLX3FFSnZQZFVLUnluT1pZY0FrT2xNdjllLUhHTjdmaHRmaXdoVWRuSi12T0x3X2YteGVIRHEzcS1wUGpyM2FXam5iYUlnRHk4bmRlVEZ2Z1dHbVd1ZWNRVnEwMjdDVzA4ckJYNG5yUWtVZ0tuZXNuc2dWbXpPSGM2Nm5adXc1eVpWTU9fZDdPZVliLS1ITm9GbldHT0hLU2RsSWRRNHF0V2h4YjdidEtiZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-02T09:24:44Z",
-      "dominio": "eixos.com.br",
-      "tambem_em": [
-        "MegaWhat"
-      ],
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "politica-energetica_2695",
-      "titulo": "Entenda a importância e como vai funcionar o leilão de baterias do governo federal",
-      "lead": "Entenda a importância e como vai funcionar o leilão de baterias do governo federal",
-      "fonte": "Brasil 247",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdU8yRWFFamExOEVac3pxSi0wV0RYUGk3cFJDQlZWeWFtVVN3eXNHeUM4VTJ2bE1YMjE4V05wRzJ0clA1WVIwMjhDSXp5MHZuUmpubUJBR01FUC0tNWNrZGRldzBwdmRQVGR2Vnh5MVdUNVVaMjBjTk9DM2N3S0E2X3pfLXhVV3Q5Vnp6dUI2UEo5U3BGazhBU0pOeVE0YXJxZ25HVVRTQTJtLVFPem1wN2xzdW1MZnU4REE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-02T08:26:59Z",
-      "dominio": "www.brasil247.com",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_52581",
-      "titulo": "Leilões de baterias: Brasil pode contratar até 5 GW de armazenamento nesta semana",
-      "lead": "Leilões de baterias: Brasil pode contratar até 5 GW de armazenamento nesta semana",
-      "fonte": "Engenharia é",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTktwcERDUnlTTC1hWGFOV3dMVWZwclFOUDR2VzFnbjNKWVoxb04wazlMSEdyN3pjdTBsdUdYWkxwcEVsS0lobUgzNU5mb0lEV2VLTGlHN0hId1IxdFpNV2E0WmRVa2F0ejhkR2xmSmZMbDNHTkMyeVVqTFhJWFNXTQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-02T06:03:46Z",
-      "dominio": "engenhariae.com.br",
-      "tambem_em": [
-        "Metrô News Jornal"
-      ],
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_35745",
-      "titulo": "Brasil faz hoje 1º leilão de baterias para armazenar energia, com Petrobras e gigantes do setor elétrico no páreo",
-      "lead": "Brasil faz hoje 1º leilão de baterias para armazenar energia, com Petrobras e gigantes do setor elétrico no páreo",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPM2dWOHh4WmJpVGRLdk9pd0NVd0VYWFA4U21LZlRjUGFJQ3U4aWdQUElmUDA1WWRwWElNVnI2THNVclk5VU1tbmdLNVlCaTR0MnZKbGNiWGQ2MWMta0xmNXM4MUNqS01pSEhYblMwY2FobHlQWkVxcFM4ejZEQVRTWG10OHZTU1BfQ1RYa19XaUpoN1F3YTYtQmpVQkFSRVp4aER3OFdaWk1oTkhDZ2Ffa1ZBUmtPOUZYZTh5ay1jZmNBR1k4aklZSl9SVXRTY1hLelN6Q2JXNjdBeTFXOWFBR1NnbER2NDJIbUtCQmNsOE9taWFtbW95YzZtSWNQMG1rdTRDUDhWWHNEdklI0gGbAkFVX3lxTE9PT1FQMVFyUWlIOXpZLVNtQWlmX29YWTlFUmNLeFMzSEQyVjM2eGhyV3d1RG5OcWwzNVNpTXRsbVVQRWZNYmg4eFp0ekFDWENIdGlFRzkxd0JpWmt3dDdaUHdfX3lBOWlnSmJ0S3c3NElHWTZrd2N4dVN4YmRtYXBTZElpb3ptejFYYVduRFQzbldlbURta2pqaWtNbkxYX2ZWMkVuRWpscDllRjVoRlhndUxYRm9uRjF6WnAxWUJ4YkVMVWxhY1JhcE5uYUZrbG8tcDgzSXlpNlpwTl9BZ21CT0RUTjM3YXMxZXZvQ0FYLTRWRzZQLWI1QTVuY3cxZ2tZT1dtYWxCTjV2SnowUzlMQUNmNGR4eEtkemM?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-02T03:00:00Z",
-      "dominio": "oglobo.globo.com",
       "tema": "baterias-armazenamento"
     }
   ]

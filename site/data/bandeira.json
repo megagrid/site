@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-12T19:16:16Z",
+  "updated": "2026-12-08T00:55:28Z",
   "mes": "novembro/2026",
   "competencia": "2026-11",
   "fonte": "ANEEL — Dados Abertos",
@@ -128,5 +128,7 @@
       "mes": "dezembro/2024",
       "cor": "verde"
     }
-  ]
+  ],
+  "defasado": true,
+  "aviso": "Referência: novembro/2026. Não foi possível obter o registro de dezembro/2026."
 }

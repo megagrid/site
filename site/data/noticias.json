@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-08T22:43:27Z",
+  "updated": "2026-12-09T04:11:56Z",
   "total": 60,
   "itens": [
+    {
+      "id": "politica-energetica_137",
+      "titulo": "MME renova concessão da Enel Distribuição Rio por mais 30 anos, com novas exigências de qualidade e atendimento ao consumidor",
+      "lead": "MME renova concessão da Enel Distribuição Rio por mais 30 anos, com novas exigências de qualidade e atendimento ao consumidor",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcTIyWHNzU0hkSzRsVzJ0VWQ2cy1scGRuZkNJX3hBRG9qZ0xHM1NIZG9pRFloOGpNbzVWNkYwYm5kaDlBRjlmVDh6clJYdWVoeGJxZnlfc3NURVEzdU5TZWtqUkpvWVhudVFSdFMtWmh4b3RJeFVvZmZNRFphNVhXTkY3YjhqR0lpNzNlWWtrUXNwNE5pUTF3eWpaaEd2amZqZ2h4X0ZnZWpTSHNiQnRVZjdnWjdhc0tUOWYya29aQ3VFcjNUZGV2TnRKTVFPd2padnBLVzhrc3k2ZHlfV213ZG1qamlEemRiUWdfZFFjVjZDREVYaW5RTEhseklDUnFYQWhKNnFHMjhCaVUzOXZmVA?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-08T22:52:58Z",
+      "dominio": "www.gov.br",
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "mercado-livre_77313",
+      "titulo": "CCEE, ONS e EPE divulgam a previsão da carga para o planejamento da operação energética de 2027-2031",
+      "lead": "CCEE, ONS e EPE divulgam a previsão da carga para o planejamento da operação energética de 2027-2031",
+      "fonte": "CCEE",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTGk1a09rcDBBazl3Wk56X3B2UGIxa0luaHFqOUZocmxCTWVpWElNZG9IMEYxQWpleXZ0VUNCVG1EZWFMWlp6eFFUNk1PTUN4YVNIdDl4cEpsSWpYN2diZS00bFQzSzV0TmJiYWdvTzBxWFY4aklIeVhseWJ0UFc1NElnX1FIZWoxYlAxUU40M1Fha2Fqd18wRWJlS0lMWDlvTmxuWXF0OWpyLXpaWnRwaUpzSEpORXBjY3JpQWxoMndEZkk3TmpSekNfUjVMQnRT?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-08T21:02:00Z",
+      "dominio": "www.ccee.org.br",
+      "tema": "regulacao-institucional"
+    },
     {
       "id": "mercado-livre_7734",
       "titulo": "Aneel abre CP para discutir concorrência no mercado",
@@ -20,7 +44,7 @@
       "lead": "ANEEL prepara novas consultas sobre manipulação do PLD e uso de informação privilegiada",
       "fonte": "Cenário Energia",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNXy01YWJiODVnZ0x4aE44YnpXa3lsQW9uMURBWkdTbGg5Sl9QbWRwUGtKTTRNOUJjWGY4YkFIdEJFVUFIQ0pmdElxYUd4bkJlcTU1MlNFempWNUpMNms1MzNPN2FJLUZqSlNTTDFEb3dkZ0ZLTE5qQ3IyN0ZEVWNCQU5Tc28yNVM1Yldlako4VUNWNGhyZjE0MUF1ODMxcDdaWUM2V2RuZ0dDeFBZQ19DM21ZQnB4T0FsOWFPRXM2ejlacHlTYWhLTA?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-08T20:24:05Z",
       "dominio": "cenarioenergia.com.br",
@@ -90,16 +114,52 @@
       "tema": "precos-mercado"
     },
     {
+      "id": "transicao_49543",
+      "titulo": "Leilão de baterias inaugura nova etapa para a segurança elétrica do Brasil",
+      "lead": "Leilão de baterias inaugura nova etapa para a segurança elétrica do Brasil",
+      "fonte": "Campo Grande Notícias",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3dUbmdBU3oyN0JPcjlHLXlDV1JTcU5kdnM4N0VrZnFkSWloeFF2VkJwUjJmWnBUdWpUeUpMenNtUl91UjdET2RwaFZpbkdRVTNtWXhRNVRub0ZBWUhiZnJQdXd1cHdVQWpCUThCeFJTVXdySXp5VVZXS0dzX0hoSnp1ek91S0ExRkpwUWdwQWFzV0VLQjhHM00xZmpDMlV5QVBiTEZYWG00NXI4eGpKWXExenY?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-08T18:42:36Z",
+      "dominio": "www.campograndenoticias.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
       "id": "empresas_38545",
       "titulo": "Piauí receberá R$ 1,73 bilhão em investimentos viabilizados por leilões de baterias",
       "lead": "Piauí receberá R$ 1,73 bilhão em investimentos viabilizados por leilões de baterias",
       "fonte": "Portal Piauí Hoje",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNWhocnZvTEhBZExicnlLSlg4dXBhYUhyVUlxX1JaV1FRYm1ZSHdwSEdlUE11RTZpRDltQnVnblVfMkR5dVRLOWVOM1pXOWtHTmUwdVV1LU1YMENrVlBRVzFZZE1pUjdoY1NDOHZhSmpwTVlEOVFQaDFrREsyU1FmSEFfa040OVZ3MXpHbVhsZFhTQkRUdjcxbUJPdDBNcjBsbWE4d0lFTkUtcVNxNkVuS3BvQmZlaXExX3N1dDN5X2tLMUR2TFVMaU930gHPAUFVX3lxTE52a0x0Zml2eWtrZ0F2RXdBYzlncThQWFQwTmpNeGFDWmFDbldfeVZ3Y1hKa1dDTnZIWGRRem5Bc0pxaHZDYm1ZVzQxQVF4XzByVklEN2tIci1uWGJkLVk3MGU0WHhyNW5Renducnh5X1dQX2x5aEdTeS1fTFl4Mzd6T2lwMzE2NGNfWEZETXNxMElsMk1uaTE5Z05MSTJVdjBtSHoyWVBtdEdhWFd6dUt3U2NzcUY3OUZUc3luRExuelpUMDFUa05JdU41ZVFlbw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "empresas",
       "data": "2026-12-08T18:01:30Z",
       "dominio": "piauihoje.com",
       "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "regulacao_31389",
+      "titulo": "Primeiro leilão com contratação de baterias na transmissão, marcado para 2027, tem edital enviado para o TCU",
+      "lead": "Primeiro leilão com contratação de baterias na transmissão, marcado para 2027, tem edital enviado para o TCU Governo Federal",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMkoxdFo0OW5ONlc0RG8tV1pOQy1xMVkxVnR3WGwxMWxEd3E1cjNNVFUwb1JaZE9nTjhTdnlHYnZ3Z1VvVmNuc3RPTWtyZGZYN1U5WWV5UmtJeXlrSzFPQU9JX3NrT1BCUFdJdWVHRFI4N0NBRUsxUDcyLURzaGxodmY5c0VJUG1RX2VxMmlyV3MwVWRfYXVsa2VZX21VSzVndkNRS3lyLUItQURrOXRkMk1ybnh2TGFvb0poQVE5c0E1UjE1aUd5TTNlUlhrZXdua1V4T241VlZtdHl6N0F1RzNrczJXYi1rdWdRUXN1b0YtZw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-08T17:33:24Z",
+      "dominio": "www.gov.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "mercado-livre_41273",
+      "titulo": "Aneel institui Monitoramento Prudencial e sanções a agentes",
+      "lead": "Aneel institui Monitoramento Prudencial e sanções a agentes",
+      "fonte": "CanalEnergia",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUxYYkdrSDNlWkI5WWU4ekdzMVBYYXpoQ29IdFluaTlWcVA3MjBHeGt3SE1LM2FKTWJUM0VjNUFBYVVtRzVkOUQzdEV4REtjbGtKTGtHUGZNRVpacVRXb01CQjlCWlUtdHhwdWs1OFk3QU9VUFBuODVmSlVyNENrcHR5UTlpdlpER3p2ZnFLaXBuR0owVDctNmNZN2txREVhQmxFTExqYWJfVFZmSnc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-08T16:43:00Z",
+      "dominio": "www.canalenergia.com.br",
+      "tema": "regulacao-institucional"
     },
     {
       "id": "politica-energetica_37186",
@@ -128,7 +188,7 @@
         "A Crítica de Campo Grande",
         "ativovirtual.com.br",
         "InfoMoney",
-        "n3news.com.br"
+        "UOL Economia"
       ],
       "tema": "consumidor-residencial"
     },
@@ -683,66 +743,6 @@
       "editoria": "transicao",
       "data": "2026-12-03T17:49:44Z",
       "dominio": "www.poder360.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_80222",
-      "titulo": "Leilão de baterias pressiona retornos no setor elétrico",
-      "lead": "Leilão de baterias pressiona retornos no setor elétrico",
-      "fonte": "Safra",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SNkdzR0t2NkYxWDc4S0VXdnI4YlFEZkxHQ19LNHkzMnlBamxxS0l0aHd5Uk9OQ0RybEd1WGN5NDlBWFVaejNyVjc2RUsxVkNOdGV1b1hLcnAycExZbFNIS2RmLTFpdHpBaWVKbjBGeFUtWFdGbUtyZ2g0RQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-03T17:29:47Z",
-      "dominio": "oespecialista.safra.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "mercado-livre_94523",
-      "titulo": "Thopen já preocupava CCEE um ano antes de pedir recuperação judicial",
-      "lead": "Thopen já preocupava CCEE um ano antes de pedir recuperação judicial",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTBFZE1Tb1lON1pIQlhBTmQ5MTlSc2w2MXFjRkt2OW56V3dHQ3RtRU4wQ3F6ZURqVDlUYjRaTV81N1M5aWp1QkFteDUtdkNzMXotQ2Q0VFhObUNlWGQ5SlN3SmI2clo5TXoxc1g1bU50cUdqSmlqcWdZLWRiRnk3SnBtZWtrU0ZtV0ZkR3RkX0lUQTY3TjJJd0FPN0VyWXNGN0FJNVgzMUJPXzZ0QUQ1bQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-03T16:48:24Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "mercado-livre_67670",
-      "titulo": "Baterias podem reduzir preço da energia na ponta, mas elevar PLD médio, aponta CCEE",
-      "lead": "Baterias podem reduzir preço da energia na ponta, mas elevar PLD médio, aponta CCEE",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2FFaGlHYXliazZzQTZWbU0ycE1wSWZ2dGFwcEdWbm9rdDZGamUzU2xEQzJ0NHVHbE9HN1BOaGVGSk5VSVA3RzY0Ukw4NjdpaEVDMjNXTVF5OXJ4aWFHbDFmU1d4emx1ck9MM1ZURjRkYl9aMXZ6SndJLVNud3JaZVpCRVNILUhyQmZTWFNNUHdNQ0gtS3FFTGtPMlNWWjhGMExDa1ZJLTFGYXBfMms0REk5VmJsa01mSHNyOHNSR1BjUQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-03T15:43:18Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "politica-energetica_6194",
-      "titulo": "Primeiro leilão de baterias do Brasil impulsiona a indústria nacional com R$ 14,9 bilhões em investimentos",
-      "lead": "Primeiro leilão de baterias do Brasil impulsiona a indústria nacional com R$ 14,9 bilhões em investimentos GOV.BR",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeERfSHN2RlJURmRXNlNwbXY0TkRlbVdIQ2hWSHhUSjdKalJibzkzZTBTcHZDMWZkZldNaDVqSjdwWGNabEk5NW9LZ1EyNnNrajdkNTdaczlwZ0lGcXdUbnhtanUzMXVUZ1Jja2EyM3MwUDVXT0FuZGZ3ZGJBYVpGWmdKd0xOYjFGR2VsMzc4VEl3OUF0UElIWElubkJIWjdmekExUi1RWjVHZ3pvaFVBeHowUTlLSm5NQks0ODJGVTlMT1dYbGxqRjhLUThmMGgxS2ZUaTBBMlFZWXdzc2QySXp6bC15T3VNZDRUMkljVlAtVTBaX2VB?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-03T15:42:07Z",
-      "dominio": "www.gov.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_46957",
-      "titulo": "Leilão escolhe 17 fabricantes de baterias para armazenar energia elétrica excedente",
-      "lead": "Leilão escolhe 17 fabricantes de baterias para armazenar energia elétrica excedente",
-      "fonte": "Agência Gov",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjE0SHZtd2VwSFNFLXoycTR4Ui03ZVA2czhSVVhkSU1vMHUtZFNkYk8zMmhFYS1SandBOGFjTmFmUGN0bXhYbkYwbzlmbTk2NC1OdVFMR1c1RmhGVEpNUlpCSFFLTERPdldOTnUtZ1Q2TmR6WEVsOHJESTNNQ1ZpdDJnZVFiMXRJUG1SWk1CVHNIakl5UmxUbXpub3NjWnJQUVZsR0EyWVhURWFfMDVWeEZiU3BTUXdUeUp5VV9WY3pfV3BoQTBCUFo0T3JZR3FYNzBhbkVDS0pyeEFOOHF0blU4LUdRZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-03T15:42:00Z",
-      "dominio": "agenciagov.ebc.com.br",
       "tema": "baterias-armazenamento"
     }
   ]

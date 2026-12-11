@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-11T04:56:37Z",
+  "updated": "2026-12-11T09:48:32Z",
   "total": 60,
   "itens": [
+    {
+      "id": "mercado-livre_19420",
+      "titulo": "Contratos de compra de energia tokenizados: o novo horizonte do setor elétrico",
+      "lead": "Contratos de compra de energia tokenizados: o novo horizonte do setor elétrico",
+      "fonte": "JOTA Info",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTU5ZaER6bUVSTjFGWTk3NTJhSEIzY1BxQVNhZE9qWGduNkdGOU91YXpIQVJOQXdhU0RuUHU1NTBtTkp5WGhtbGF3SzE4dXNEdHk4M2lvdmw5Y3hObTVGQkNGV0I1UXQ0alZEWEZJVFpONEJJa1p4Q0JnWUQ5Z3hoN2gzT05WZ3dudXpGU194UDJTbFFsZGZzY2dYS2ZyS20yaEIyUURxcWVyaC1ON3lLYWNKWmhuRHRWc0xJZkZVZlpQTDZ6X041N09PWQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-11T08:00:10Z",
+      "dominio": "www.jota.info",
+      "tema": "precos-mercado"
+    },
     {
       "id": "regulacao_21158",
       "titulo": "ANEEL abre consulta sobre monitoramento do mercado de energia elétrica",
@@ -23,7 +35,7 @@
       "lead": "Paraíba atrai R$ 1,365 bilhão com seleção de oito projetos de armazenamento de energia em baterias",
       "fonte": "Termômetro da Política",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQXVHeFQ2SjdEVS1YQmdDWW5HaHp4QkRWYkZ6TU9VREdBbmNGTnlIMnJ2aW8yQUdwZklReXQ3dkxSeXVoS2VQdVl2dUxEU3lYUHp2X1h4ZWtCRmR3ckZNZG8tQy0xY0tXMVdLNGtlMjR2cXJqVmZ6dVJINGlMVExKVHgyQ09oalFPZ1VPYWpHeUQ4NURQd21BbmJRM2lDYXZKLVk4bWpfaFpWbGNJNURPVDZRb3R4Wlo4S2d4Y2kzaHNZNFB4ZUgtcjZtSHdBTGZwbjdxOGl0LUZPclNNYWl2bVpOV0QxRHl6UGdXbUlTTkhzdVZH?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-10T21:33:00Z",
       "dominio": "www.termometrodapolitica.com.br",
@@ -497,11 +509,9 @@
       "dominio": "eixos.com.br",
       "tambem_em": [
         "GuairaNews",
-        "Engenharia é",
         "JBNEWS",
         "Poder360",
         "CNN Brasil",
-        "CONEXÃO MT",
         "A Crítica de Campo Grande",
         "InfoMoney"
       ],
@@ -734,18 +744,6 @@
       "data": "2026-12-07T18:01:00Z",
       "dominio": "agenciainfra.com",
       "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "mercado-livre_67468",
-      "titulo": "Mercado livre de energia avança para uma nova etapa de maturidade",
-      "lead": "Mercado livre de energia avança para uma nova etapa de maturidade",
-      "fonte": "Além da Energia",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDZCZWdER29BRGZ0THAwdTZSMWp6djdyMGpoeG1vdEZ0YzZJTjFEOHNSY1ZqQ2x2Yk5abVpydkdlMENhNlhoSlRwa2d2dnkyRzhhX0ZUWE5reENFR1lsWWJZM1N4VEMwVkE2bVJVLWJQUnY2b0JRZUtSZTh0c25kWGNKaW5GQS1NNXE2bmhmTU1HWmpNUmlmVmkxMHNKcE8zejNqQkZkTGw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-07T16:35:28Z",
-      "dominio": "www.alemdaenergia.engie.com.br",
-      "tema": "precos-mercado"
     }
   ]
 }

@@ -1,14 +1,128 @@
 {
-  "updated": "2026-12-10T08:26:31Z",
+  "updated": "2026-12-11T04:56:37Z",
   "total": 60,
   "itens": [
+    {
+      "id": "regulacao_21158",
+      "titulo": "ANEEL abre consulta sobre monitoramento do mercado de energia elétrica",
+      "lead": "ANEEL abre consulta sobre monitoramento do mercado de energia elétrica",
+      "fonte": "Agência iNFRA",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY196c0FleUVlSUR4cDhPdmVPY2hNcGhTak5ERWJ0YXlnazhIb1Y2U1BVWWhjZWJKM3NUQk1mY2NmV3RqVFU0TWNvZkVqbUpQb2dZV3k2eHZHS0dsZ183dGlZajIxUWx6OU55WGJnY2FtT0J1a2NRRmR3SUJKbVl2V1VYamVvZEY0azFBSjVneUdXUEgzbk9NN0RmM1FOaURPRzhr?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-10T23:02:22Z",
+      "dominio": "agenciainfra.com",
+      "tambem_em": [
+        "Cenário Energia"
+      ],
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "transicao_26",
+      "titulo": "Paraíba atrai R$ 1,365 bilhão com seleção de oito projetos de armazenamento de energia em baterias",
+      "lead": "Paraíba atrai R$ 1,365 bilhão com seleção de oito projetos de armazenamento de energia em baterias",
+      "fonte": "Termômetro da Política",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQXVHeFQ2SjdEVS1YQmdDWW5HaHp4QkRWYkZ6TU9VREdBbmNGTnlIMnJ2aW8yQUdwZklReXQ3dkxSeXVoS2VQdVl2dUxEU3lYUHp2X1h4ZWtCRmR3ckZNZG8tQy0xY0tXMVdLNGtlMjR2cXJqVmZ6dVJINGlMVExKVHgyQ09oalFPZ1VPYWpHeUQ4NURQd21BbmJRM2lDYXZKLVk4bWpfaFpWbGNJNURPVDZRb3R4Wlo4S2d4Y2kzaHNZNFB4ZUgtcjZtSHdBTGZwbjdxOGl0LUZPclNNYWl2bVpOV0QxRHl6UGdXbUlTTkhzdVZH?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-10T21:33:00Z",
+      "dominio": "www.termometrodapolitica.com.br",
+      "tambem_em": [
+        "Blog do Max Silva"
+      ],
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "transicao_11844",
+      "titulo": "TIMES | CNBC LAWINFRA: Baterias podem revolucionar setor elétrico brasileiro, diz Pedro Dante, do Lefosse",
+      "lead": "TIMES | CNBC LAWINFRA: Baterias podem revolucionar setor elétrico brasileiro, diz Pedro Dante, do Lefosse",
+      "fonte": "Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRnlFTEdtczNhM3J2RlNud0hYZzFCQVU0d3g2VHdrbWVHLWVDUXpCTTh6Q0EzZ1JjMFczUTZNVEFTVy1uZGc0N3FOSnVTUTBvVGZVQ3dMNzNOTWdnX3lCdU1janNtSGRJWDI3ckV3NVE3UlZFVUV3SG5mUzBwOHhXejgzcUxuMkdNd1J0SFZrbHl6VGJKQ2h6cThhakZ2UUpRR2p5VmY2Znl6eVJMOVE?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-10T20:02:00Z",
+      "dominio": "timesbrasil.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "transicao_46915",
+      "titulo": "Leilões de baterias: um avanço que não deve onerar o consumidor",
+      "lead": "Leilões de baterias: um avanço que não deve onerar o consumidor",
+      "fonte": "FecomercioSP",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZkF4V3d6WUl3cjV5dlgtRDRsZ2lHci1ZYWVPazdSd0NlRW9WNlZUb2dKNkFGZFgwTkJmZUUxb2U1VVJ0TGJBeVNzYWtUMnNxNVRxckZrRUJxWkt6ZlFyQ2xUUGxwS0l4aHFrZG9QV0VVdEJoeFVhWnhGUVkzekRvd3NpdE1sdkR4WlZjU2ZmMkRuN3YtQ0VlWE1jZGNHYjM3dU5PbDFod3JGUQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-10T18:00:40Z",
+      "dominio": "fecomercio.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "mercado-livre_50063",
+      "titulo": "Queda nos preços ampliou vantagem do mercado livre de energia em novembro",
+      "lead": "Queda nos preços ampliou vantagem do mercado livre de energia em novembro",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXIwNDdXeHMwelBXOHMwZUR3RlBxSU5UMzY1VmpsTXNXZ3pkaS1feUlMQ2p3V2h1ZkVHZGRHSlgzakhKMWVROG9pRDZqUXljTFFrc0hJaHJWOGU2bENnb2pXcDF5UU5PVk9hZmFESkR2bWFzXzlKdDQ2RHo3b3dwd0Zmb3AteUpXc1V6RHVWWnlCWG15cXc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1669399213378-2853e748f217?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-10T18:00:00Z",
+      "dominio": "megawhat.uol.com.br",
+      "tema": "precos-mercado"
+    },
+    {
+      "id": "transicao_66263",
+      "titulo": "APB Renováveis aponta armazenamento por baterias como grande frente de oportunidade para 2027",
+      "lead": "APB Renováveis aponta armazenamento por baterias como grande frente de oportunidade para 2027",
+      "fonte": "Paraíba Já",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeGNhQjZoYVlYSmNYRFBFNzhicjhqRF9pcXlZR0xyb2JoSDFoYnJGVWRXX3dZN2J1VWFxa2liSFFwVUlKQzQyNVc2M0lSd3kxdGswelpleTVHSTE5Ul9WREkzb1ZSYUU4NHFrQXVvdjQ3M0FSTk03WFBaM1NtOW9jZ2JlMzhieC04bHM0ZkhySHNQVVFPMFVEMEVMQXlVSjMweHJyZkdaV0U1OEY1TnprTll1TkpWSVlWZy1r?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-10T15:27:15Z",
+      "dominio": "paraibaja.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "transicao_53143",
+      "titulo": "Brasil prevê 7,2 GW em baterias e avanço de 41 GW na GD solar até 2036",
+      "lead": "Brasil prevê 7,2 GW em baterias e avanço de 41 GW na GD solar até 2036",
+      "fonte": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VNVRMcHZfeEFLNHRMTHYySC1MWk9TVTBQV013MzhmYkJsYWszVGFkLWRXQ09uaUU3WHlNM1poRExSTEpocGJ2MlRFNHFrNGpzNkhZNmtyWkg4LWZ2UWYta3ZIWnc3ektFWExtMzhiN1RkN0RR?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-10T14:23:32Z",
+      "dominio": "canalsolar.com.br",
+      "tema": "solar"
+    },
+    {
+      "id": "mercado-livre_66731",
+      "titulo": "CCEE reforça preparação do mercado regulado para mudanças da Reforma Tributária",
+      "lead": "CCEE reforça preparação do mercado regulado para mudanças da Reforma Tributária",
+      "fonte": "CCEE",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHVSYmRuNS1BYUJVRXVPRVA0Vm9PME83b3ljblhESy1mT3Z0SFFIWG5JS2JoS0diNENKRkxyNExqN3lRRXlJR19LX3QwMTdCME9aWjdvcGphazdWUUYxWGhfTWQ4MGNKRU1aY3c0ZEdqVnpnSnM1bXJxcFNvM2lGT20zVFpheUZOMjhQcjM1VVF4aHAtbGhPeUtoU09XeFYtQzdhejlxb0hWLVNZZHJvdzRPMkxBZw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-10T13:33:00Z",
+      "dominio": "www.ccee.org.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "politica-energetica_69390",
+      "titulo": "CMSE reforça medidas contra impacto do El Niño para garantir a segurança eletroenergética do país em 2027",
+      "lead": "CMSE reforça medidas contra impacto do El Niño para garantir a segurança eletroenergética do país em 2027 www.gov.br",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeGtZS0pENVhRNFNhZDdMdFJMc2o1N0hFZ3k2MUp2N1paUjNmOWQ1d2RFdmw1U29UamdpRk9BVWd4OXYtWFVET282VFF6OGd0UFhNbzlmNEdXcVVLZzFnMmhrMF9sVzdrUW1IYW9qODhHSHVxSUttZ1F0ZzBWUkJubXJTYkp3M0owS1pzZHctWjNoX19tZkNUel9nUVJqbFhjQl9GQUVHaTFpQ3BwdlBPd1ZkTXhfOFltQUw1djMyeU1YcExJajRyNmhXU0c1R1QzNW56d2VkQ0ZTekVCaGlSdzZUVXhtVW9YVkV1MnlMZm5WTENTVTJR?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-09T23:23:00Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
     {
       "id": "transicao_19591",
       "titulo": "ENERGIA | A BRG Geradores conquistou espaço no primeiro leilão de armazenamento de energia em baterias do Brasil. A empresa teve o único projeto localizado em Goiás selecionado durante as duas etapas da disputa, realizadas em dezembro. Batizado",
       "lead": "ENERGIA | A BRG Geradores conquistou espaço no primeiro leilão de armazenamento de energia em baterias do Brasil. A empresa teve o único projeto localizado em Goiás selecionado durante as duas etapas da disputa, realizadas em dezembro. Batizado",
       "fonte": "Instagram",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PTGxkN3BwcEFFVEY5cFdsLUszVzhabWw3YV9qQ3pERDZEWXYtMnRqeXpxN0p5dGdKUktiNE5xVFJSbEFLejJrUkhNbXN1UC1sMUE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-09T20:40:36Z",
       "dominio": "www.instagram.com",
@@ -20,7 +134,7 @@
       "lead": "A agência que regula o setor elétrico brasileiro viveu, na prática, o problema que fiscaliza. 👉🏻 Esse texto é uma prévia, para ter acesso ao conteúdo completo ACESSE WWW.EUIDEAL.COM e veja a matéria (link na bio ou stories) 📲 ✍️: Eu Ideal",
       "fonte": "Instagram",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iZGZTV0dmZ1NreFMyOERISW96UXJqYkhGYXhsNWFQTHIzOFhBRUFCalNad0EtRUZjWEJ1Q3B5QnM4TmJUb1pXZThkM3FGNlRxUWc?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
       "editoria": "regulacao",
       "data": "2026-12-09T20:14:24Z",
       "dominio": "www.instagram.com",
@@ -75,6 +189,18 @@
       "tema": "consumidor-residencial"
     },
     {
+      "id": "regulacao_32093",
+      "titulo": "Energias da Floresta: ANEEL promove sessão de cinema sobre os desafios do acesso à energia na Amazônia",
+      "lead": "Energias da Floresta: ANEEL promove sessão de cinema sobre os desafios do acesso à energia na Amazônia Governo Federal",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaTRCS3pUbk9haEVBYWxIOUh6enpqTGo1bk5KaGstRnplQXVuSVN4MVAyQmNreEhLSmtrT0JiS0hOZjFYT3oyb2xxNXNDWGExdEczQjliODBKTGpfVzZlSVVfaXh2Z1puY0NGMEVobGRSOVRHMHVseDl2Y3F5elZTblltOFJibjNDbVJzanBIQU9qdTZJZURqQzBPWm5CMFFqY2thR01fTVRGWGpVckktUU1Yam5BbUpGTkRETHJPdEluVllPbXBnaVFwZkQ1SGgxdURkbkRKaW9BZkE0REpYcHJueUlkWkpGNTUw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-09T14:40:00Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
       "id": "politica-energetica_44015",
       "titulo": "MME debate ampliação do Luz para Todos em unidades de conservação",
       "lead": "MME debate ampliação do Luz para Todos em unidades de conservação",
@@ -97,18 +223,6 @@
       "data": "2026-12-09T12:43:09Z",
       "dominio": "canalsolar.com.br",
       "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_65313",
-      "titulo": "Teto da CDE: Aneel aprova encargo que reduz subsídios da energia solar",
-      "lead": "Teto da CDE: Aneel aprova encargo que reduz subsídios da energia solar",
-      "fonte": "Engenharia é",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmQ0Yk9PTGdWYlRtSTdYOURKb2pEQTlCWWlVQ1VCdGM4QjBleGszVUxMQnZaS3B6SThiOERPM25zTUdTcWN0UG5oeUxwTUtEeHI1MGRIZzNka3MzMnVFUktQTjdDV1ROc2w4eHpQVS1pQVYycXdMZ2tkdjlUM1RybUlUZ282MWphVlZYNkxjekgyVFdVMDFiTlBsdUx2TzlTSjVVY2xZVQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-09T12:30:48Z",
-      "dominio": "engenhariae.com.br",
-      "tema": "solar"
     },
     {
       "id": "transicao_73808",
@@ -273,12 +387,12 @@
       "tema": "regulacao-institucional"
     },
     {
-      "id": "mercado-livre_55328",
+      "id": "mercado-livre_82265",
       "titulo": "Aneel aprova regras para monitoramento de riscos no mercado livre de energia pela CCEE",
-      "lead": "Aneel aprova regras para monitoramento de riscos no mercado livre de energia pela CCEE",
+      "lead": "Aneel aprova regras para monitoramento de riscos no mercado livre de energia pela CCEE | Empresas",
       "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVko5Q0JENUtRT1hBRmdTNVlTM2s2QklpQXhjVTVaa3oxVGJUdkFybjVCYk5BT090UWktN0dreHR1ZDFkRXhYTS0yYkdsV1RPZEM1QUNwc1JSajltQjU0alpYeWNDR3FoQ25rNWVwXzhTeWo5Ni1nei03ZWJZWW45dzUxNEx1YjhyYkQ2ckxMQWVQNjI1RktXbGdtSnV4RnFrQm9sSDZFaS1HbW5KVnBYdnRCQkFKWGljUzlDX1ZZZkpuWDV6UnM0cjRtY2t2SjY1NW8wZF9rbzdtbC1i0gHrAUFVX3lxTE1iam9VN3FTcEhOZS1wUHRWcGcyWWlmc1I2dDFmc2NLSUViclJ2dVlHNHA0NDA3UnhwRnYtbUVTRzZFR2tsOV80ckdrVGF5WXpLWkJaTWQxSUR3WFhjcHJtWXQ2cS1wSUgwLVhGYjMtaDVfOXJuQ3NYT3FVSlNuU1NoSUhjWVU1Um13b1k1UlJzbFIwVmxhanE0elEtTWc2Qi1Ob0VqRENXT0ZpTjlyeUpEV05FMllUT2NCM1Mtbm1QQldmX0dpQkpvbF8yLTNtdXdfdkFDVHBHNTYxcFRTTEhvbmJwWDNpN1ZfZjQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?w=600&q=70",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVko5Q0JENUtRT1hBRmdTNVlTM2s2QklpQXhjVTVaa3oxVGJUdkFybjVCYk5BT090UWktN0dreHR1ZDFkRXhYTS0yYkdsV1RPZEM1QUNwc1JSajltQjU0alpYeWNDR3FoQ25rNWVwXzhTeWo5Ni1nei03ZWJZWW45dzUxNEx1YjhyYkQ2ckxMQWVQNjI1RktXbGdtSnV4RnFrQm9sSDZFaS1HbW5KVnBYdnRCQkFKWGljUzlDX1ZZZkpuWDV6UnM0cjRtY2t2SjY1NW8wZF9rbzdtbC1i?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-08T19:13:00Z",
       "dominio": "valor.globo.com",
@@ -360,16 +474,16 @@
       "tema": "regulacao-institucional"
     },
     {
-      "id": "politica-energetica_37186",
-      "titulo": "MME fortalece proteção ao consumidor com teto de R$ 48,7 bilhões para subsídios na conta de luz",
-      "lead": "MME fortalece proteção ao consumidor com teto de R$ 48,7 bilhões para subsídios na conta de luz",
-      "fonte": "CONEXÃO MT",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUzFweU9FOWxkUzhPMVQycGFFLWhfRmYwaExTUVpjSTRfUmQ0YkpyeGt5bGtmdjFLaUw5NlQ5aG12SFBWM2oxZ21FcTRaOTJyaVBsX2NKRDhRem8wcnVQeHlUbERqc3BiLUdoM2c0VTZsUU9yM3ctNkRoNzZHMk9lTktscTJvamxYcmVMM2V6Wm4xdVJtREljbjI3SFFOVjJWQ2FGN2N6LVRYeHJDWGJ5Wm90NVc0LXpodElwM0FKWEw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-08T16:37:37Z",
-      "dominio": "conexaomt.com",
-      "tema": "consumidor-residencial"
+      "id": "regulacao_78541",
+      "titulo": "ANEEL aprova reajuste tarifário anual da Energisa Rondônia",
+      "lead": "ANEEL aprova reajuste tarifário anual da Energisa Rondônia Governo Federal",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeW4yZE9xNXhOOWE2ZmExOE44cWljbVptUjM3NlBKbDlCWWVrLVVYMGViQVA5NmhuVGdxVXlyWjMxQWNybUZoMjIzZWlpTUo0cWtKelBrR0pIUWdjN25mWG1oMTZZMjNoczFfdnA0SldNYndHM2xPT21IYzdabzFKQXRTc3dvb2xEeEJnM0YwU0VrMldoV0hUQjFyZ2tsbGZQcFR5WG4yYjZhbFhoOWFnVmJR?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-08T16:40:00Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
     },
     {
       "id": "regulacao_5331",
@@ -377,15 +491,18 @@
       "lead": "Aneel regulamenta teto da CDE e limita repasse de subsídios à conta de luz em R$ 48,7 bilhões para 2027",
       "fonte": "agência eixos",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb0FabUYzN1VTWWQ2YVJCd2pWSk9mYU1PeE1fWnZlNW9qN1M4Qm5oR0NqV0U2SkNVSzYxZ2lFMFVyOW1SMjZoeWpVekdINjdFMjJOdXVzMFdLV29ScHR3YWdIa0VhcGV3bmZPSDdZMmkzdVNqSW8yQXVuU094dVhrODFtajVYakJxU3VqMnVQNFNGbWY2M3F5RkZkVDZOb0Mzdm9ZR3hHSDJJbnRNcHU2MnEyZHhiZElZVERsRk9ORW9MclN0dVhpOG1nVGE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1555009784-ae7e7d1b97aa?w=600&q=70",
       "editoria": "regulacao",
       "data": "2026-12-08T16:37:25Z",
       "dominio": "eixos.com.br",
       "tambem_em": [
+        "GuairaNews",
+        "Engenharia é",
         "JBNEWS",
         "Poder360",
+        "CNN Brasil",
+        "CONEXÃO MT",
         "A Crítica de Campo Grande",
-        "ativovirtual.com.br",
         "InfoMoney"
       ],
       "tema": "consumidor-residencial"
@@ -629,117 +746,6 @@
       "data": "2026-12-07T16:35:28Z",
       "dominio": "www.alemdaenergia.engie.com.br",
       "tema": "precos-mercado"
-    },
-    {
-      "id": "transicao_87789",
-      "titulo": "Raio-X do LRCAP: a visão do mercado sobre o leilão de baterias",
-      "lead": "Raio-X do LRCAP: a visão do mercado sobre o leilão de baterias",
-      "fonte": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaFM5UXN1Y0VsSEkxZ0xMWUdPQVgzNFBicUNDWktlV2UzZmNaTW1UcS1zbWlvX0dJel9uMWxtWmI5XzdRTUpuMllLMEZPTlNhb241T0RRQUNKaG84WFV4S19jcWlKa21IdWpDVDdrd1lkamNuRE5vTGpYcG43cDJib2Ywc2o?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-07T16:06:53Z",
-      "dominio": "canalsolar.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_3668",
-      "titulo": "Brasil realiza primeiros leilões de baterias para armazenar energia elétrica",
-      "lead": "Brasil realiza primeiros leilões de baterias para armazenar energia elétrica",
-      "fonte": "Brasil Fora da Caverna",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcVRtSXBpVmhLR3ltYXVORXdRME9CYUZGN2dSYUxFVmdRWFFMaGlqLUJUTUtHa1NTb042RWZ4Nm8xQTJtWkRFSG5YTHE5Q2RHQlY3V3VTLUJjSXJnT3VRMUlpSzZXYjY3dWlNYnd5RzQ2SVRveHhINFJCcnhoSlJoOHE3X09MT3VjNHRUVk1EdUEwZW0zcjViSVk4NXVvelhHUUdVd1hTamRjS0JCeHNERlJR?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-07T15:00:16Z",
-      "dominio": "brasilforadacaverna.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_3601",
-      "titulo": "Assaí utiliza baterias BESS para armazenar energia",
-      "lead": "Assaí utiliza baterias BESS para armazenar energia",
-      "fonte": "CanalEnergia",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM29ocmF2WkdGLWhQX0JnOEF5V1pZdkR3NENjX19hU0lIQjF2WVgwQ21yd2xURnVCNDJZLW5pY3Bjc2dLNGxPWXBfTC1NMldLencxY1FUdjdaUGdYNjR2eDR2b2VZa094WkpQN3RfNlpVM2hadFNoUTZ1MnBralB2UHMxNEk2OXB0a1d4ZHpxQWNvT1hpLVVQYlR5cmZGR1ZPN3YzZ2E4eExnbWNKaDFScGlrdk5zdkwwcUE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-07T15:00:00Z",
-      "dominio": "www.canalenergia.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_49863",
-      "titulo": "Alupar vence leilão de armazenamento de energia com baterias",
-      "lead": "Alupar vence leilão de armazenamento de energia com baterias",
-      "fonte": "ADVFN",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUTlmZ1ZGQkxFdEFTOTUtRFNPdWlHMmtGUEJ6S29KV1pGaGJlMXFDeGpNZWE0cjhVbVdweWJFaThFb1VMTHdwZndlTTFfRHhZcy1YbUJPR0ZXREt4Y1hzYVdqUWNCVE9Wdlk4V2ZyQWJORUpLT3F3SmJZRnJHRnBhRVJYeVFxV2lfaF80QTE2QnNVcjI2azFSdDFUMk4?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-07T13:13:26Z",
-      "dominio": "br.advfn.com",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_82867",
-      "titulo": "Leilões de baterias contratam 3 mil MW e R$ 20,4 bilhões; MS tem projetos",
-      "lead": "Leilões de baterias contratam 3 mil MW e R$ 20,4 bilhões; MS tem projetos",
-      "fonte": "A Crítica de Campo Grande",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTTJSMVp1ZmVFLUhjQnJFLXVDQUlHTmk0NVM3cTdZS0RlLXRnekR5ZVdQenB1MGRLVFdlY0h0R2MwcVNqWGNUc0hVR2c0OW9yZmo3dy1mWFVfYWlvb2d0dnJHWElpMWJUUDBWNTNvd2FQd3EtVTk5bHoxTU5STDRBdXNOWEx1UnotMXhoemhheUJFLXBYRGczWHBHN3R6VDBsc0E?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-05T21:16:00Z",
-      "dominio": "acritica.net",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "mercado-livre_2710",
-      "titulo": "Câmara aprova urgência de projeto que leva subsídios da CDE ao orçamento da União",
-      "lead": "Câmara aprova urgência de projeto que leva subsídios da CDE ao orçamento da União",
-      "fonte": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84dGpVeFFreXRZXy1LQWdReUtaN1haWGs2X2xheTIzMEJVYTljbDNNd3d6UVJIZTFlY09xd1VwU1lkN1hrQTNNNGhpS2dHQ0JLeWR4WDk1WnI3cjJFcUFKSHVmdlVjenRnUlVKN1hXZXg5SG9KWnpiQm1NMmV5Zkk?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-05T20:00:33Z",
-      "dominio": "canalsolar.com.br",
-      "tambem_em": [
-        "Agência iNFRA"
-      ],
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "transicao_86180",
-      "titulo": "Leilões de baterias mudam a forma como o Brasil aproveita a energia renovável",
-      "lead": "Leilões de baterias mudam a forma como o Brasil aproveita a energia renovável",
-      "fonte": "Economic News Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1NHeERZNXVCd2ZXM1piVWJxZDUxWGh1X2JzNzRnWUtKdEZUQWd5TEVVMzJGWldYSU1UcHJ5WmhJZFp6Q0xyUVlrZW5OdkNuTXRZSXZEMTVGR1J2WE4yZ0NUN2tvaTRyVTF5LUV5RWZmQWFOWWVzZ05xX3Q3dHV3QVdPV1BfTUJYMTcw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-05T17:31:00Z",
-      "dominio": "economicnewsbrasil.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "mercado-livre_29120",
-      "titulo": "Mercado livre de energia no Rio Grande do Sul: o efeito dos reajustes adiados no orçamento das empresas",
-      "lead": "Mercado livre de energia no Rio Grande do Sul: o efeito dos reajustes adiados no orçamento das empresas",
-      "fonte": "Hora Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcTc1NFUydEZPeUhkSnM3ekJzV1Jlb25JT2NVbW9wQ3BKT1pHVTg4REdxTGZqRU5tSkhFSUtvUEs5eFc3azRteVlzVG9nZ25leE0xbW1HYUhPbmdIRWR4UEFvWEEwQUZucUVsbnZ4Tnc5WVJfT0swLXJycG93SXVNLTF6cjFkdWpya0lucHNiTEl6NVd1WXZkNkFGM1UzemFERG5EcE0xRTlOMHRKUHI5N2Fxa0ptZUl3QzNnRGZyQml6VldtN0VZb1duNTlqNHlNZjVPRkRSYUdaQ2RO?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1707762890671-52ef6d6f51e7?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-05T14:49:56Z",
-      "dominio": "www.horabrasil.com.br",
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "transicao_92357",
-      "titulo": "Infra em 1 minuto: solução para baterias está no mercado",
-      "lead": "Infra em 1 minuto: solução para baterias está no mercado",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbWRFc3l4RFRtNG1TdHZQV3RRQVFXT1VBZ1VhMkFZSGtzYjZDNlBBa2FiU2F1eVFlRnA5NTR2V0xMZnYwVWRmV1FtZjlMM1kxdjhURllpMHhYckhRY2VyOVRFZVdPLXN5cU4xUktldXdobkEteDlwNGlQdTlIY0pxUk53NFVKWEtzLUpiY3cyQTdWdXpka2dmR1RTb1lTMkE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-05T09:03:57Z",
-      "dominio": "www.poder360.com.br",
-      "tema": "baterias-armazenamento"
     }
   ]
 }

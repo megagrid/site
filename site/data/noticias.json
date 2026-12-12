@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-12T04:41:56Z",
+  "updated": "2026-12-12T10:12:48Z",
   "total": 60,
   "itens": [
+    {
+      "id": "transicao_97820",
+      "titulo": "Danilo Forte | O silêncio diante da energia suja e da transição energética",
+      "lead": "Danilo Forte | O silêncio diante da energia suja e da transição energética",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTW1acGppMzNIbG4tTmwwekw1VTFSOFc4ZmdLTjViYnRFMFpnbXVGNm1feFV2VXhRYndIZkUwMXhpdXU4dUs1LVZRbmtkVWxwbXIxYUgzM3ZlUGZKSXlHMWREYnFGR25oUmV5eC1kbzJvd1YzaXJGd2tyQldna3VEU1NhR0w2SzlteUlhTXlHZk95aXpfLTRsR0c5TnU?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1723133371535-1412bc2e412e?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-12T08:58:05Z",
+      "dominio": "www.poder360.com.br",
+      "tema": "solar"
+    },
     {
       "id": "transicao_59705",
       "titulo": "Baterias para armazenar energia economizam R$ 91 bi em relação a termelétricas",
@@ -13,6 +25,21 @@
       "data": "2026-12-11T22:47:06Z",
       "dominio": "aepet.org.br",
       "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "transicao_79751",
+      "titulo": "Paraíba terá R$ 1,3 bilhão em baterias para armazenar energia solar e eólica",
+      "lead": "Paraíba terá R$ 1,3 bilhão em baterias para armazenar energia solar e eólica",
+      "fonte": "Portal NE9",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTkJxcG5aWWplQ3llaHRsUGFCYW5HVUtDRF8wOEhrQmNScG04ZkxYZUFVMFdlTFp2NW5JLUxWOEJnVnBPQm8xcTBzckJRbU4xUkpyMDV2ZS12bnNYTl84TGxqc1ZZcHc2TzctV0FiWEFoaWE4cWRRZW5LbzVCT3NsWml5TDjSAYQBQVVfeXFMTU5CcXBuWllqZUN5ZWh0bFBhQmFuR1VLQ0RfMDhIa0JjUnBtOGZMWGVBVTBXZUxadjVuSS1MVjhCZ1ZwT0JvMXEwc3JCUW1OMVJKcjA1dmUtdm5zWE5fOExsanNWWXB3Nk83LVdBYlhBaGlhOHFkUWVuS281Qk9zbFppeUw4?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1509389928833-fe62aef36deb?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-11T22:33:45Z",
+      "dominio": "ne9.com.br",
+      "tambem_em": [
+        "Portal NE9"
+      ],
+      "tema": "solar"
     },
     {
       "id": "tarifas_56040",
@@ -126,6 +153,18 @@
       "tema": "transmissao-rede"
     },
     {
+      "id": "mercado-livre_71024",
+      "titulo": "Gerusa Côrtes, Diretora da CCEE, assume cadeira no Conselho da APEx, principal associação global de operadores de mercados de energia",
+      "lead": "Gerusa Côrtes, Diretora da CCEE, assume cadeira no Conselho da APEx, principal associação global de operadores de mercados de energia",
+      "fonte": "CCEE",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM1U3bGUxMDA0NkZXNDgzY1FSekpwak5NSjdvUEJkRzVHR1V4QnNCMGZSbWNYdFlMNE4wdExtREhMa3RVUV9UQ0hyMGR0NEFnWDVPNm5HNDZqMzdBSHlCMWxtampqSk1mOHhyb2pmVkZqWFBLWUJBSFNNSnNRRUs0X3VJNjZuLUpRbDZuZEZubS0tSS1lb2VXTDdNT1dnNjZadHBwQzAydmhzRGhRdnFBeS1iRUktQV9tQ01iMU5SOEVrYkVlZ3Q3cm1yeFhqUjhRaERsZk1fb3ZLTm9DUGgyWHYyeFloTGwxV2xidA?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-11T14:16:00Z",
+      "dominio": "www.ccee.org.br",
+      "tema": "regulacao-institucional"
+    },
+    {
       "id": "mercado-livre_2102",
       "titulo": "Panamá revisa leilões de energia e prevê necessidade de até 500MW",
       "lead": "Panamá revisa leilões de energia e prevê necessidade de até 500MW",
@@ -199,18 +238,6 @@
       "data": "2026-12-11T10:55:47Z",
       "dominio": "www.poder360.com.br",
       "tema": "regulacao-institucional"
-    },
-    {
-      "id": "transicao_76387",
-      "titulo": "Paraíba terá R$ 1,3 bilhão em baterias para armazenar energia solar e eólica",
-      "lead": "Paraíba terá R$ 1,3 bilhão em baterias para armazenar energia solar e eólica",
-      "fonte": "Portal NE9",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XaVpYdU5xeXBxb3Z0WjgwQjZYZ3dfdlJaQ0hVMmxUbzFzVmJzdGtRUi1sbzNvejBpUWt6U2dmR2ZkYjF2WkpEOTQ5YUNKRU5IVmV2c2dYWk1nTVhHQks2Y0JxTzlrZVNDMzNYcFNLcHMzVjJJZEE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-11T09:31:09Z",
-      "dominio": "ne9.com.br",
-      "tema": "solar"
     },
     {
       "id": "mercado-livre_19420",
@@ -308,7 +335,7 @@
       "lead": "Bahia testa sistema inédito de baterias para armazenar energia solar",
       "fonte": "Times Brasil | CNBC",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUEZxbzBscHhTM3U4X2VVUnBGWV9LWXdfSU5ycG1zQ3p0QmFUY2NpMlRKVnd0ZWJYYWd3M2JjQV95ak1mZXZYQlJLamZybVhQRGFPNGhLbUlYNkFvNUV4b04waE9BWllQU1I5SkdrallOYkI4SDYxXzRpT3J6ZnhKU21MU2NXLW5td2tiTHhQSzVTRzAta045bV8zTzRFSTdwV1dhUjNNellQQl9lYTRDVmZFZmFjTGYxclhjdi1xanFTUQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-10T17:24:20Z",
       "dominio": "timesbrasil.com.br",
@@ -537,22 +564,6 @@
       "tema": "regulacao-institucional"
     },
     {
-      "id": "regulacao_64123",
-      "titulo": "Aneel aprova teto de subsídios; solar e fontes incentivadas terão encargo",
-      "lead": "Aneel aprova teto de subsídios; solar e fontes incentivadas terão encargo",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdnNnOHR3cTM2a3k0b1lTTzBzeXpydEZtaHV4aXZiNC1yazdzdEo2LVZfYk51MEo5VG91RzBQdzJiWEY1dEdZT3R6MHdwM1d4RzUxWjVEZEI3c1dOLTUzeXlVbG5Jdi13b3VGSWdRaFM4aG9kWHM5MFZmel9RS1pHMjJSVlhERDB1MmMtNFp2TXJtaDkyVVY3SVNscUZha0xFN1hWeTNDSU5pM2Vj?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1509389928833-fe62aef36deb?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-08T20:38:54Z",
-      "dominio": "www.cnnbrasil.com.br",
-      "tambem_em": [
-        "A Crítica de Campo Grande",
-        "InfoMoney"
-      ],
-      "tema": "solar"
-    },
-    {
       "id": "mercado-livre_83415",
       "titulo": "ANEEL prepara novas consultas sobre manipulação do PLD e uso de informação privilegiada",
       "lead": "ANEEL prepara novas consultas sobre manipulação do PLD e uso de informação privilegiada",
@@ -737,26 +748,6 @@
       "data": "2026-12-08T16:40:00Z",
       "dominio": "www.gov.br",
       "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_5331",
-      "titulo": "Aneel regulamenta teto da CDE e limita repasse de subsídios à conta de luz em R$ 48,7 bilhões para 2027",
-      "lead": "Aneel regulamenta teto da CDE e limita repasse de subsídios à conta de luz em R$ 48,7 bilhões para 2027",
-      "fonte": "agência eixos",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb0FabUYzN1VTWWQ2YVJCd2pWSk9mYU1PeE1fWnZlNW9qN1M4Qm5oR0NqV0U2SkNVSzYxZ2lFMFVyOW1SMjZoeWpVekdINjdFMjJOdXVzMFdLV29ScHR3YWdIa0VhcGV3bmZPSDdZMmkzdVNqSW8yQXVuU094dVhrODFtajVYakJxU3VqMnVQNFNGbWY2M3F5RkZkVDZOb0Mzdm9ZR3hHSDJJbnRNcHU2MnEyZHhiZElZVERsRk9ORW9MclN0dVhpOG1nVGE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1555009784-ae7e7d1b97aa?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-08T16:37:25Z",
-      "dominio": "eixos.com.br",
-      "tambem_em": [
-        "GuairaNews",
-        "JBNEWS",
-        "Poder360",
-        "CNN Brasil",
-        "A Crítica de Campo Grande",
-        "InfoMoney"
-      ],
-      "tema": "consumidor-residencial"
     }
   ]
 }

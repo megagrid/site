@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:12:48Z",
+  "updated": "2026-12-13T03:27:30Z",
   "total": 60,
   "itens": [
     {
@@ -103,6 +103,30 @@
       "data": "2026-12-11T16:30:51Z",
       "dominio": "sobralemrevista.com.br",
       "tema": "regulacao-institucional"
+    },
+    {
+      "id": "regulacao_35114",
+      "titulo": "Entenda o que muda na sua conta de energia com a aprovação da Tarifa Hora Certa",
+      "lead": "Entenda o que muda na sua conta de energia com a aprovação da Tarifa Hora Certa GOV.BR",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRDVOb3h5dkJJR0FpbE9Mckx0T1pWalNLa0txbDhlQnR5R1Nodkg3dGdpMEhTMXRsSUdJRjFoVW1MbldSblpDdzZFTDRqOFJLZkdUMzhLRFJwSVVXUURkVWdtVVRKRHNzNF82aUJkUzJ6bmk4LXNvVHBSNTF4R0ZOMmQxNlJVdk52aE9sVWFyN2x0b1pLenItWXZldXYwbEMxUnpkcllQcnpuRWpCY3U3SlRLdUcxVWRzWnFJU1RGTHN4QnNCTkVETzI0R05Mdw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-11T16:18:00Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "regulacao_1825",
+      "titulo": "Como fica a Tarifa Hora Certa para quem tem geração própria",
+      "lead": "Como fica a Tarifa Hora Certa para quem tem geração própria GOV.BR",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbXFaRG9LaTZudWJ1Y2RMeDJOUjY3WXRWeW1TdTlTUUhKZGo3T0VqMjFUc3ptOTdZSmlSTV9SVGlMSTVzVXRvU0E3MVVxZERacUk5Z0phYk9GRUwzamhKeENjd0RHbXo4dFFtT0E0ckVfZVVObjdvYlJjMnU5MHNZZlI1clpMOG1EbkdLYm5XRnBidEdQLWY1TXh0eUx5Ynl2R1cwTkpjcDZ2cUdTT1RsZERZUQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1543304376-1ae7c2be5e59?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-11T16:09:00Z",
+      "dominio": "www.gov.br",
+      "tema": "industria-generica"
     },
     {
       "id": "regulacao_88688",
@@ -724,30 +748,6 @@
       "data": "2026-12-08T17:33:24Z",
       "dominio": "www.gov.br",
       "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "mercado-livre_41273",
-      "titulo": "Aneel institui Monitoramento Prudencial e sanções a agentes",
-      "lead": "Aneel institui Monitoramento Prudencial e sanções a agentes",
-      "fonte": "CanalEnergia",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUxYYkdrSDNlWkI5WWU4ekdzMVBYYXpoQ29IdFluaTlWcVA3MjBHeGt3SE1LM2FKTWJUM0VjNUFBYVVtRzVkOUQzdEV4REtjbGtKTGtHUGZNRVpacVRXb01CQjlCWlUtdHhwdWs1OFk3QU9VUFBuODVmSlVyNENrcHR5UTlpdlpER3p2ZnFLaXBuR0owVDctNmNZN2txREVhQmxFTExqYWJfVFZmSnc?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-08T16:43:00Z",
-      "dominio": "www.canalenergia.com.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_78541",
-      "titulo": "ANEEL aprova reajuste tarifário anual da Energisa Rondônia",
-      "lead": "ANEEL aprova reajuste tarifário anual da Energisa Rondônia Governo Federal",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeW4yZE9xNXhOOWE2ZmExOE44cWljbVptUjM3NlBKbDlCWWVrLVVYMGViQVA5NmhuVGdxVXlyWjMxQWNybUZoMjIzZWlpTUo0cWtKelBrR0pIUWdjN25mWG1oMTZZMjNoczFfdnA0SldNYndHM2xPT21IYzdabzFKQXRTc3dvb2xEeEJnM0YwU0VrMldoV0hUQjFyZ2tsbGZQcFR5WG4yYjZhbFhoOWFnVmJR?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-08T16:40:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
     }
   ]
 }

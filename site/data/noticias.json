@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-13T08:02:16Z",
+  "updated": "2026-12-14T02:49:20Z",
   "total": 60,
   "itens": [
+    {
+      "id": "transicao_47489",
+      "titulo": "O primeiro leilão de baterias e a reserva de capacidade no setor elétrico brasileiro",
+      "lead": "O primeiro leilão de baterias e a reserva de capacidade no setor elétrico brasileiro",
+      "fonte": "Exame",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdktwcmtoc2dmWmZaekhGM1J4YkJocndFbU5ncElYLXI0WjNJS2Z2MVRLbndaNzVtU1M0ZWpPcElCUkR6emMxYjZ1eUdRaFJ6bFFfc3NOMUZLUWFiYVRZd0RwWnJQMnJibzdicFhBRGktR2RWejNZOWplMkhjcXM2UV91MW1MY21tMkQtdDlWZEtrTzUyU1RMaEVlZTF2Wnk3cFVhWEhmU3hJLXVBRkNyeFlWTQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-13T12:40:15Z",
+      "dominio": "exame.com",
+      "tema": "baterias-armazenamento"
+    },
     {
       "id": "transicao_97820",
       "titulo": "Danilo Forte | O silêncio diante da energia suja e da transição energética",
@@ -20,7 +32,7 @@
       "lead": "Baterias para armazenar energia economizam R$ 91 bi em relação a termelétricas",
       "fonte": "AEPET",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNnZGTVN2U1l4ZURJRTdGMVNVV3FPenoxdlplZV9nWTJlX3ZqcjFHeTExcERFQXV3cFlGVkRMbm5LVDNUV0I0Rk00TFF0OUpPN05QQVJmMkVDUHJwZ2t3MzhZY3dISlRkR3FxUldDeWt2aEhVdlhvbkhJTHFvVDBxNlRmNmRTdS1vVFRrWTdKQUgwak5mUUhMZFI2M2thOVU0SEFQRWdjUWRHZ2M?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-11T22:47:06Z",
       "dominio": "aepet.org.br",
@@ -736,18 +748,6 @@
       "data": "2026-12-08T17:33:24Z",
       "dominio": "www.gov.br",
       "tema": "hidreletrica-reservatorio"
-    },
-    {
-      "id": "regulacao_31389",
-      "titulo": "Primeiro leilão com contratação de baterias na transmissão, marcado para 2027, tem edital enviado para o TCU",
-      "lead": "Primeiro leilão com contratação de baterias na transmissão, marcado para 2027, tem edital enviado para o TCU Governo Federal",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMkoxdFo0OW5ONlc0RG8tV1pOQy1xMVkxVnR3WGwxMWxEd3E1cjNNVFUwb1JaZE9nTjhTdnlHYnZ3Z1VvVmNuc3RPTWtyZGZYN1U5WWV5UmtJeXlrSzFPQU9JX3NrT1BCUFdJdWVHRFI4N0NBRUsxUDcyLURzaGxodmY5c0VJUG1RX2VxMmlyV3MwVWRfYXVsa2VZX21VSzVndkNRS3lyLUItQURrOXRkMk1ybnh2TGFvb0poQVE5c0E1UjE1aUd5TTNlUlhrZXdua1V4T241VlZtdHl6N0F1RzNrczJXYi1rdWdRUXN1b0YtZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-08T17:33:24Z",
-      "dominio": "www.gov.br",
-      "tema": "baterias-armazenamento"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-13T08:02:09Z",
+  "updated": "2026-12-14T02:49:13Z",
   "score": 30,
   "nivel": "normal",
   "nivel_desc": "Mercado em equilíbrio",
   "componentes": {
     "ear": {
       "peso": 35,
-      "valor": 61.3,
-      "score": 39
+      "valor": 61.5,
+      "score": 38
     },
     "ena": {
       "peso": 25,
@@ -17,11 +17,11 @@
     "pld_momentum": {
       "peso": 20,
       "valor": 57.31,
-      "score": 6
+      "score": 8
     },
     "carga": {
       "peso": 10,
-      "valor": 94958,
+      "valor": 89499,
       "score": 50
     },
     "bandeira": {

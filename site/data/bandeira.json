@@ -1,13 +1,18 @@
 {
-  "updated": "2026-12-14T02:49:12Z",
-  "mes": "novembro/2026",
-  "competencia": "2026-11",
+  "updated": "2026-12-14T08:39:48Z",
+  "mes": "dezembro/2026",
+  "competencia": "2026-12",
   "fonte": "ANEEL — Dados Abertos",
   "cor": "verde",
   "adicional_kwh": 0.0,
   "adicional_mwh": 0.0,
   "descricao": "Condições favoráveis de geração",
   "historico": [
+    {
+      "competencia": "2026-12",
+      "mes": "dezembro/2026",
+      "cor": "verde"
+    },
     {
       "competencia": "2026-11",
       "mes": "novembro/2026",
@@ -122,13 +127,6 @@
       "competencia": "2025-01",
       "mes": "janeiro/2025",
       "cor": "verde"
-    },
-    {
-      "competencia": "2024-12",
-      "mes": "dezembro/2024",
-      "cor": "verde"
     }
-  ],
-  "defasado": true,
-  "aviso": "Referência: novembro/2026. Não foi possível obter o registro de dezembro/2026."
+  ]
 }

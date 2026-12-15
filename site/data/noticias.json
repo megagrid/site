@@ -1,14 +1,65 @@
 {
-  "updated": "2026-12-15T09:03:11Z",
+  "updated": "2026-12-15T14:44:30Z",
   "total": 60,
   "itens": [
+    {
+      "id": "regulacao_35159",
+      "titulo": "Aneel delega competências de fiscalização de energia ao Piauí",
+      "lead": "Aneel delega competências de fiscalização de energia ao Piauí",
+      "fonte": "CidadeVerde.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeXc4YlEtakl3UndURkNDOFJ4WjU3ZzhCLXgxSVF6aTI5ekk2aEhjaFBRb1puNUpNX195ZDU4dXZUb1FLSjZ1ejB2eWxkVkJMRDRBOTlNYzZnTk1XOWVNOXFRV1gxRGs5Vko4bkRuSzlPTFE2eEVrVmF5V0I3d1AtN0RRQTdxYVlOSk9RUkY1bEFXRnk5Mk11VnVmQjZoMmZLbHZj?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-15T13:26:00Z",
+      "dominio": "cidadeverde.com",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "mercado-livre_96316",
+      "titulo": "CCEE lança série sobre mercado livre de energia",
+      "lead": "CCEE lança série sobre mercado livre de energia",
+      "fonte": "CanalEnergia",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQzB6UjBqd3R5TUFxcEhNb0ROb19uY3M1QlJaZHl6anJqMzFzd2NHTWZYMkl0Ni1tczY5UDlDazNfbUZCeFhiWXpqcDJ3dmJBT1diUmlCM3lhMlUwVkNRZ1FuMjBrWGFqSUxKdGRyMS12TURJSjRMM2hrU3paNk55RkxMOWpubzFVZHlONGhjcWE2aWFRRGZsRFhSREVzQQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-15T12:02:51Z",
+      "dominio": "www.canalenergia.com.br",
+      "tambem_em": [
+        "CCEE"
+      ],
+      "tema": "precos-mercado"
+    },
+    {
+      "id": "mercado-livre_71312",
+      "titulo": "Mercado livre mira migração em massa, mas pode frustrar economia na conta",
+      "lead": "Mercado livre mira migração em massa, mas pode frustrar economia na conta",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYWM4RFNKczZOS0NHSjhzcHJjSUdGUEN0UXB3YXB3eGpOY3UxQm5wdS1aa2c2RmdQbFp2WTgxZTJDaHB4SjdyWjl5YTF6THdRZ2lWYVJicWxjZVIwLTI2Z252SmFtRnhLOVVRcTlrV0pFNl9GRHU4cW1zMVB6eDh6eEhZTF91STlaanN3TG4zVzEtczVRMzVwZVYtbWpVUlQ5a2NJMGZQZlYxVEg1?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-15T09:00:31Z",
+      "dominio": "www.cnnbrasil.com.br",
+      "tema": "precos-mercado"
+    },
+    {
+      "id": "regulacao_94980",
+      "titulo": "OS 30 ANOS DA ANEEL NA VISÃO DE SEU DIRIGENTE MÁXIMO",
+      "lead": "OS 30 ANOS DA ANEEL NA VISÃO DE SEU DIRIGENTE MÁXIMO",
+      "fonte": "Estado de Minas",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ1NJZHFqZlVDb29XQzVfbkh2Z1hkTXRtYVNuNU9ydHhNcmlOVVljT1lDbXhCSWp2bDdxYzBjOWExM2t5MTdkSDZ4VXNrNV9KZFFiSTltMWNWYkZnNUxXQXFGMkdVbW9FaUJ5TmwxU0JBbVF5dl9ILVkzR3RrVWJraVJSX1h4M3hkaTdaWWlMN0hhWXBQckRpXzVDbmF4UzVja0ltQnVYakotVlZuUHpvZ1BXRnBUTnM0S1Jj0gHAAUFVX3lxTFBBMEU3ZlQ1R0dIVjFVd3VoUm5qTkNEQnBNbUx2ekswdXF6Q1FjQ2JlaHplQl9YTnVZa28zaFlfYzFIWmMzMlRmTGIzV1JnWUpqa3VjTlgtYnU0dEhGUVctNGpOX1kwdXQyMFRCbTlBR1hWTnA4SXN2UjgzcXVwbExrLTJUQzhST3l5V3RKRDRRbGRWUWNZWF9wQms3aUN5WlhLMUpGbnppbEhmLTJQMWk0U1Nyck9JRkpKTGUtaGFueA?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-15T05:00:00Z",
+      "dominio": "www.em.com.br",
+      "tema": "regulacao-institucional"
+    },
     {
       "id": "transicao_94165",
       "titulo": "Disputa sobre custo de baterias de energia pode aumentar conta de luz",
       "lead": "Disputa sobre custo de baterias de energia pode aumentar conta de luz",
       "fonte": "Gazeta do Povo",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1BxYVJUQjlWZVpxUFZKek11YXhaZkktRldFcE50THgxR2xZQ0N0OVNNVXpsMnhId2ttYVpyNk1ERkllQ3RWU2lya2tnRXBlM1NSNXM2NHh5Z0VSSmdqYk5Hb1N5OG1DN3FuVTNRRGZCSjVYaWlfLURBU0tqRUVFZnZYRTRMZC1aR3BOaGFCSng4ZHdkRFBuVDBHRXpvYnFObl9odW41UmJEdGZ5QTQ2UmtLaHpUZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-15T03:31:00Z",
       "dominio": "www.gazetadopovo.com.br",
@@ -23,23 +74,23 @@
       "lead": "Brasil realiza primeiros leilões de baterias para armazenar energia elétrica",
       "fonte": "Brasil Fora da Caverna",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcVRtSXBpVmhLR3ltYXVORXdRME9CYUZGN2dSYUxFVmdRWFFMaGlqLUJUTUtHa1NTb042RWZ4Nm8xQTJtWkRFSG5YTHE5Q2RHQlY3V3VTLUJjSXJnT3VRMUlpSzZXYjY3dWlNYnd5RzQ2SVRveHhINFJCcnhoSlJoOHE3X09MT3VjNHRUVk1EdUEwZW0zcjViSVk4NXVvelhHUUdVd1hTamRjS0JCeHNERlJR?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-14T22:20:03Z",
       "dominio": "brasilforadacaverna.com.br",
       "tema": "baterias-armazenamento"
     },
     {
-      "id": "mercado-livre_20886",
-      "titulo": "Você sabe o que é o mercado livre de energia? CCEE lança websérie para explicar as mudanças no setor",
-      "lead": "Você sabe o que é o mercado livre de energia? CCEE lança websérie para explicar as mudanças no setor",
-      "fonte": "CCEE",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdnl3UmFVcjItNlBUSnlobDVUQU1WbGZ4QnRtMmlaWFlvR0ZVM0VkRmFpblhyQXpDbzBGbjNYVWZhTHFxc2ZBR19PbzBEbnlJZExBcnB1TVlGanlNbEtYWmRqUkE0ekl5SlZFclQ5MFBqY0xfWVRjemswN3R5aUhKZVVWRHpjSmVqZ080RWU5bU43VU5ucEpzNm5Wa1dUOWU5Sk01cVBGUWhyekc0d0tVYmR2cEZIa1B1c0VGSzhhVW9oV09YYkpia2lmQzJiY2Ru?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1669399213378-2853e748f217?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-14T17:09:00Z",
-      "dominio": "www.ccee.org.br",
-      "tema": "precos-mercado"
+      "id": "regulacao_49939",
+      "titulo": "Tarifa Hora Certa: associações destacam mudanças para GD I, mas apontam desafios",
+      "lead": "Tarifa Hora Certa: associações destacam mudanças para GD I, mas apontam desafios",
+      "fonte": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JeFNQRXZVajRsSzRHWnNJQ05iMllXdWpld2JEdWU2cklTOEVyT2daX2VWR195YWwxNjUtMUZya0tDS0gxVGlkUFhaazB3d3hEVXIwTkViV05KX3Q5OUNUaWw4Zk1tXzY4UHVZUE9qajZZTmhHbEtueg?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-14T12:05:05Z",
+      "dominio": "canalsolar.com.br",
+      "tema": "regulacao-institucional"
     },
     {
       "id": "transicao_42239",
@@ -697,57 +748,6 @@
       "data": "2026-12-08T19:50:59Z",
       "dominio": "canalsolar.com.br",
       "tema": "transmissao-rede"
-    },
-    {
-      "id": "mercado-livre_34845",
-      "titulo": "Beneficiários pagarão R$ 6,3 bilhões em subsídios de energia em 2027",
-      "lead": "Beneficiários pagarão R$ 6,3 bilhões em subsídios de energia em 2027",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTkhKSGJZcGhOYllONnpUYVdySk9JaUZrQ2VZbUlHeTJtRVk2VDFfVzRNR3JvX2ZCbi0weVFaZUNOX3FEam9iVVkxMmFXZTBvMFN0UHR5VXNGYlpKaFI2Mzczd18tb0hYNm11RDY5OTRXYjE5bUtkOWZTZWdwcXZ4cWtlLUZqVXVkRU1JdERrRGJtWTBOVXdWcEtHVTYxOVVDRnBjTTlHbFlWdVMxMXdkRG9TQ0xRYmJ2aDV5T0JGZndnMmRWV2c?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-08T19:36:20Z",
-      "dominio": "economia.uol.com.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_53743",
-      "titulo": "Mobilidade elétrica abre caminho para conexão flexível à rede das distribuidoras",
-      "lead": "Mobilidade elétrica abre caminho para conexão flexível à rede das distribuidoras",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa2ZrQWxjZ3pjdFJ5LTBxbjM2Snk5Z2lYVzRjLUl5QXdHMTd3bTFpd216YV83SXFiYzNJRWt4V3BBZHRiNTZXSFNPeEM1QXNoNmx2V016Y3pNbFptVmxFb2dIZnhBTzZhWG16TkVVdlgyeDVHbks0ZlBXaS16U1U1c0VlTnViQTJNOHAyOXlyenE0UkJ4Nk1pVi0xUUUtZUl6VDVGdHUzMEJqRkF0QUt1cHhjTkJDeURFbEpj?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-08T19:35:56Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "transicao_22527",
-      "titulo": "Qair aposta em autoprodução e data centers em estratégia de expansão no Brasil",
-      "lead": "Qair aposta em autoprodução e data centers em estratégia de expansão no Brasil",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWk10RXZHOGlpeldtcTlIOEtQRzVoUDRQVkdiTkE2Qmo4SGliWmk5bXIxaG00T2N6QXo1SnRPZlpDSTFLU2FFTnVTdWhRUlhtS1kzUGFrWHdfNm01N3B2MlRrc0tQcEo3QUNHWTV3RUZETEQ4MTZvaC1JQzhxUnRVX0Fwb2czZmdVTEVUamNyQ2kyLWlKZ2kyQVpXanctcU1lVDBnUGZud2t6R2pZTE5ERHB3TFg?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1723133371535-1412bc2e412e?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-08T19:30:00Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "solar"
-    },
-    {
-      "id": "mercado-livre_64718",
-      "titulo": "Leilão prevê R$ 2,9 bilhões para ligar sistemas de energia de MS e Bolívia",
-      "lead": "Leilão prevê R$ 2,9 bilhões para ligar sistemas de energia de MS e Bolívia",
-      "fonte": "Campo Grande News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNFdRN0tQN3JBYzVUVzk1cmN1ckZKTnZxZGh6Y2szVmVxeUlTRWFYRksyay04b0ZLZmZ5aU9kb0Ytc0hLUFFjOERnZXo4c2x4T3RVdWZKdUVKMWlhX3JLR2FqZ0hKVVVESU9KT3hoV2dVeWFoYmx0UVZrZzNJN3k1cTNhVlNyQjBmMUVjUVdHNGt1U3pJSThuSXNxcHNDY3h2djBMVmdRQzRoOGx5UzB2N0MwUDFDbExK?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-08T19:28:00Z",
-      "dominio": "www.campograndenews.com.br",
-      "tambem_em": [
-        "O Estado Online"
-      ],
-      "tema": "regulacao-institucional"
     }
   ]
 }

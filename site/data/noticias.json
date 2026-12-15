@@ -1,14 +1,77 @@
 {
-  "updated": "2026-12-14T08:39:56Z",
+  "updated": "2026-12-15T09:03:11Z",
   "total": 60,
   "itens": [
+    {
+      "id": "transicao_94165",
+      "titulo": "Disputa sobre custo de baterias de energia pode aumentar conta de luz",
+      "lead": "Disputa sobre custo de baterias de energia pode aumentar conta de luz",
+      "fonte": "Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1BxYVJUQjlWZVpxUFZKek11YXhaZkktRldFcE50THgxR2xZQ0N0OVNNVXpsMnhId2ttYVpyNk1ERkllQ3RWU2lya2tnRXBlM1NSNXM2NHh5Z0VSSmdqYk5Hb1N5OG1DN3FuVTNRRGZCSjVYaWlfLURBU0tqRUVFZnZYRTRMZC1aR3BOaGFCSng4ZHdkRFBuVDBHRXpvYnFObl9odW41UmJEdGZ5QTQ2UmtLaHpUZw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-15T03:31:00Z",
+      "dominio": "www.gazetadopovo.com.br",
+      "tambem_em": [
+        "Gazeta do Povo"
+      ],
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "transicao_98263",
+      "titulo": "Brasil realiza primeiros leilões de baterias para armazenar energia elétrica",
+      "lead": "Brasil realiza primeiros leilões de baterias para armazenar energia elétrica",
+      "fonte": "Brasil Fora da Caverna",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcVRtSXBpVmhLR3ltYXVORXdRME9CYUZGN2dSYUxFVmdRWFFMaGlqLUJUTUtHa1NTb042RWZ4Nm8xQTJtWkRFSG5YTHE5Q2RHQlY3V3VTLUJjSXJnT3VRMUlpSzZXYjY3dWlNYnd5RzQ2SVRveHhINFJCcnhoSlJoOHE3X09MT3VjNHRUVk1EdUEwZW0zcjViSVk4NXVvelhHUUdVd1hTamRjS0JCeHNERlJR?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-14T22:20:03Z",
+      "dominio": "brasilforadacaverna.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "mercado-livre_20886",
+      "titulo": "Você sabe o que é o mercado livre de energia? CCEE lança websérie para explicar as mudanças no setor",
+      "lead": "Você sabe o que é o mercado livre de energia? CCEE lança websérie para explicar as mudanças no setor",
+      "fonte": "CCEE",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdnl3UmFVcjItNlBUSnlobDVUQU1WbGZ4QnRtMmlaWFlvR0ZVM0VkRmFpblhyQXpDbzBGbjNYVWZhTHFxc2ZBR19PbzBEbnlJZExBcnB1TVlGanlNbEtYWmRqUkE0ekl5SlZFclQ5MFBqY0xfWVRjemswN3R5aUhKZVVWRHpjSmVqZ080RWU5bU43VU5ucEpzNm5Wa1dUOWU5Sk01cVBGUWhyekc0d0tVYmR2cEZIa1B1c0VGSzhhVW9oV09YYkpia2lmQzJiY2Ru?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1669399213378-2853e748f217?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-14T17:09:00Z",
+      "dominio": "www.ccee.org.br",
+      "tema": "precos-mercado"
+    },
+    {
+      "id": "transicao_42239",
+      "titulo": "Cemig, SENAI/SC e Itaipu Parquetec desenvolvem solução para armazenamento de energia",
+      "lead": "Cemig, SENAI/SC e Itaipu Parquetec desenvolvem solução para armazenamento de energia",
+      "fonte": "FIESC",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ0lrc1cxUnlzYjd1clZ0NTdhT3AzTnd6bXZodkdWUExwN3dpVHM0aVdTOG8yS3VFcWNrbHNFZzNhc0ZST3ZLQmY3c2RxSkdXSk1LbWE1VzhHNF92LVY3NnBFdVpUc0VNTkxkNWNUUVZsbVFmeEJlWVBzckFvLTQ5dFl2N2VfdERZcmktcjlObW5zWXc3Tlp0VTJZVjVTZl9JaE1TNG9EbmhlMDNSLXJhdHF4ZGo3S0hZUHc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-14T09:59:47Z",
+      "dominio": "fiesc.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "empresas_84699",
+      "titulo": "Leilão: Bahia está entre os 13 estados que poderão receber investimentos em linhas de transmissão de energia elétrica",
+      "lead": "Leilão: Bahia está entre os 13 estados que poderão receber investimentos em linhas de transmissão de energia elétrica",
+      "fonte": "INFOSAJ",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTUxVaTQzTC1wajJDMnJCRXg2RWlDM2RtUWE5MjYyNWhPODVGWFkyQno3aTJIeWFRNndGNmpPRldDSGR2T1N0MXBwWkt2OWxjaHBrNVNUNUp1SU5TS29qd0Z5SFB2elRvVG9wc01SMWxUNkNnWG5rUEZNVVhQbHB0ejkwaTdPZmxpSV84akk1TnQ3ZGNuM09Sak1jbTFOTFg0OHdpWTlKZFpkd2JnRFdqeDVhekptVUhQY25TaGlNRXNGdHNGMExoVWNESjJLdw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1606901900840-f3dba75bcd47?w=600&q=70",
+      "editoria": "empresas",
+      "data": "2026-12-14T03:12:28Z",
+      "dominio": "infosaj.com.br",
+      "tema": "transmissao-rede"
+    },
     {
       "id": "transicao_47489",
       "titulo": "O primeiro leilão de baterias e a reserva de capacidade no setor elétrico brasileiro",
       "lead": "O primeiro leilão de baterias e a reserva de capacidade no setor elétrico brasileiro",
       "fonte": "Exame",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdktwcmtoc2dmWmZaekhGM1J4YkJocndFbU5ncElYLXI0WjNJS2Z2MVRLbndaNzVtU1M0ZWpPcElCUkR6emMxYjZ1eUdRaFJ6bFFfc3NOMUZLUWFiYVRZd0RwWnJQMnJibzdicFhBRGktR2RWejNZOWplMkhjcXM2UV91MW1MY21tMkQtdDlWZEtrTzUyU1RMaEVlZTF2Wnk3cFVhWEhmU3hJLXVBRkNyeFlWTQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-13T12:40:15Z",
       "dominio": "exame.com",
@@ -20,7 +83,7 @@
       "lead": "Danilo Forte | O silêncio diante da energia suja e da transição energética",
       "fonte": "Poder360",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTW1acGppMzNIbG4tTmwwekw1VTFSOFc4ZmdLTjViYnRFMFpnbXVGNm1feFV2VXhRYndIZkUwMXhpdXU4dUs1LVZRbmtkVWxwbXIxYUgzM3ZlUGZKSXlHMWREYnFGR25oUmV5eC1kbzJvd1YzaXJGd2tyQldna3VEU1NhR0w2SzlteUlhTXlHZk95aXpfLTRsR0c5TnU?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1723133371535-1412bc2e412e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-12T08:58:05Z",
       "dominio": "www.poder360.com.br",
@@ -390,12 +453,12 @@
       "tema": "solar"
     },
     {
-      "id": "mercado-livre_4744",
+      "id": "mercado-livre_50671",
       "titulo": "CCEE reforça preparação do mercado regulado para mudanças da Reforma Tributária",
       "lead": "CCEE reforça preparação do mercado regulado para mudanças da Reforma Tributária",
       "fonte": "CCEE",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUjVRc0ZhWWUwR0ZWbDQ2NUdkZ0RmTXdZd1h3R2JfVmMzRlA4NHp2WDI4ckRmc191WFFvaW5BRWh2dS1jdFhjbHYwWTNuOUpHdjhxTDd2bWRHUXdOV3U4dFRyUzUySF9laWpYaWN2UHU1Z0Y1X3VQNEdzM2N2SWRfLTA3Q3hkWlZ5bmprQ0RXV3ZBSFFiZm0xcmZ5NURoaW95R3BIMHJ6eVI?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHVSYmRuNS1BYUJVRXVPRVA0Vm9PME83b3ljblhESy1mT3Z0SFFIWG5JS2JoS0diNENKRkxyNExqN3lRRXlJR19LX3QwMTdCME9aWjdvcGphazdWUUYxWGhfTWQ4MGNKRU1aY3c0ZEdqVnpnSnM1bXJxcFNvM2lGT20zVFpheUZOMjhQcjM1VVF4aHAtbGhPeUtoU09XeFYtQzdhejlxb0hWLVNZZHJvdzRPMkxBZw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-10T13:33:00Z",
       "dominio": "www.ccee.org.br",
@@ -685,69 +748,6 @@
         "O Estado Online"
       ],
       "tema": "regulacao-institucional"
-    },
-    {
-      "id": "mercado-livre_31302",
-      "titulo": "Aneel aprova regras para monitoramento de riscos no mercado livre de energia pela CCEE",
-      "lead": "Aneel aprova regras para monitoramento de riscos no mercado livre de energia pela CCEE",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVko5Q0JENUtRT1hBRmdTNVlTM2s2QklpQXhjVTVaa3oxVGJUdkFybjVCYk5BT090UWktN0dreHR1ZDFkRXhYTS0yYkdsV1RPZEM1QUNwc1JSajltQjU0alpYeWNDR3FoQ25rNWVwXzhTeWo5Ni1nei03ZWJZWW45dzUxNEx1YjhyYkQ2ckxMQWVQNjI1RktXbGdtSnV4RnFrQm9sSDZFaS1HbW5KVnBYdnRCQkFKWGljUzlDX1ZZZkpuWDV6UnM0cjRtY2t2SjY1NW8wZF9rbzdtbC1i0gHrAUFVX3lxTE1iam9VN3FTcEhOZS1wUHRWcGcyWWlmc1I2dDFmc2NLSUViclJ2dVlHNHA0NDA3UnhwRnYtbUVTRzZFR2tsOV80ckdrVGF5WXpLWkJaTWQxSUR3WFhjcHJtWXQ2cS1wSUgwLVhGYjMtaDVfOXJuQ3NYT3FVSlNuU1NoSUhjWVU1Um13b1k1UlJzbFIwVmxhanE0elEtTWc2Qi1Ob0VqRENXT0ZpTjlyeUpEV05FMllUT2NCM1Mtbm1QQldmX0dpQkpvbF8yLTNtdXdfdkFDVHBHNTYxcFRTTEhvbmJwWDNpN1ZfZjQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1669399213378-2853e748f217?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-08T19:13:00Z",
-      "dominio": "valor.globo.com",
-      "tambem_em": [
-        "Valor Econômico"
-      ],
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "transicao_49543",
-      "titulo": "Leilão de baterias inaugura nova etapa para a segurança elétrica do Brasil",
-      "lead": "Leilão de baterias inaugura nova etapa para a segurança elétrica do Brasil",
-      "fonte": "Campo Grande Notícias",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3dUbmdBU3oyN0JPcjlHLXlDV1JTcU5kdnM4N0VrZnFkSWloeFF2VkJwUjJmWnBUdWpUeUpMenNtUl91UjdET2RwaFZpbkdRVTNtWXhRNVRub0ZBWUhiZnJQdXd1cHdVQWpCUThCeFJTVXdySXp5VVZXS0dzX0hoSnp1ek91S0ExRkpwUWdwQWFzV0VLQjhHM00xZmpDMlV5QVBiTEZYWG00NXI4eGpKWXExenY?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-08T18:42:36Z",
-      "dominio": "www.campograndenoticias.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "regulacao_14288",
-      "titulo": "Consumidor com ‘gato solar’ terá até junho de 2027 para regularizar instalação",
-      "lead": "Consumidor com ‘gato solar’ terá até junho de 2027 para regularizar instalação",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU3Q4Z1djcTJpd1lkUUtYMmFsek9DdGlKWmU0MktiRHJzTGpqSGFpNVFFZmw3MzhEWS1zZk1jbkRCZ19pYmlzeUdva3cyd2wxd1FWUW1JQ3IwSmNlZHFscVE3OFZJX254RmxPSzdSUl9kQTBxbExTRnJUU1hiMWIzTllCeW9EYlJEWE52TzExMEJURGJibUVXWTRvaEVsWDRsWEZpSHhGT0oxXzctcTBOQjZncGpKQQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1521618755572-156ae0cdd74d?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-08T18:36:50Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "solar"
-    },
-    {
-      "id": "empresas_38545",
-      "titulo": "Piauí receberá R$ 1,73 bilhão em investimentos viabilizados por leilões de baterias",
-      "lead": "Piauí receberá R$ 1,73 bilhão em investimentos viabilizados por leilões de baterias",
-      "fonte": "Portal Piauí Hoje",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNWhocnZvTEhBZExicnlLSlg4dXBhYUhyVUlxX1JaV1FRYm1ZSHdwSEdlUE11RTZpRDltQnVnblVfMkR5dVRLOWVOM1pXOWtHTmUwdVV1LU1YMENrVlBRVzFZZE1pUjdoY1NDOHZhSmpwTVlEOVFQaDFrREsyU1FmSEFfa040OVZ3MXpHbVhsZFhTQkRUdjcxbUJPdDBNcjBsbWE4d0lFTkUtcVNxNkVuS3BvQmZlaXExX3N1dDN5X2tLMUR2TFVMaU930gHPAUFVX3lxTE52a0x0Zml2eWtrZ0F2RXdBYzlncThQWFQwTmpNeGFDWmFDbldfeVZ3Y1hKa1dDTnZIWGRRem5Bc0pxaHZDYm1ZVzQxQVF4XzByVklEN2tIci1uWGJkLVk3MGU0WHhyNW5Renducnh5X1dQX2x5aEdTeS1fTFl4Mzd6T2lwMzE2NGNfWEZETXNxMElsMk1uaTE5Z05MSTJVdjBtSHoyWVBtdEdhWFd6dUt3U2NzcUY3OUZUc3luRExuelpUMDFUa05JdU41ZVFlbw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
-      "editoria": "empresas",
-      "data": "2026-12-08T18:01:30Z",
-      "dominio": "piauihoje.com",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "regulacao_92729",
-      "titulo": "ANEEL aprova metodologia para prorrogação de outorgas hidrelétricas",
-      "lead": "ANEEL aprova metodologia para prorrogação de outorgas hidrelétricas www.gov.br",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUxjT3c5ZjRfcFFRTDBRRkhjOWd2UmNrbEppNG9kSXpLMUxOTWVtU3VYdjc5UmVkNWN6T09Yek1rWklncUxycm5xUnEwNXBNYWxRQlFyUmRmektGZ2lCcE8xdjN0Mlg1RUtPYTZzZXNMNWN6aDlXWTRzZEVWd3RIOWdDUVJGcXFVcjlHLXUxdkxKYTdzblh1a0R0enA2RFVGVS10bTJXV1NScDFPdGZPejdESUtkcl84WlVNSTV3?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1509390874189-d75fd22f19f7?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-08T17:33:24Z",
-      "dominio": "www.gov.br",
-      "tema": "hidreletrica-reservatorio"
     }
   ]
 }

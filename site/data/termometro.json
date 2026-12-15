@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T08:39:48Z",
+  "updated": "2026-12-15T09:03:05Z",
   "score": 30,
   "nivel": "normal",
   "nivel_desc": "Mercado em equilíbrio",
   "componentes": {
     "ear": {
       "peso": 35,
-      "valor": 61.5,
+      "valor": 61.6,
       "score": 38
     },
     "ena": {
@@ -21,7 +21,7 @@
     },
     "carga": {
       "peso": 10,
-      "valor": 89499,
+      "valor": 87959,
       "score": 50
     },
     "bandeira": {

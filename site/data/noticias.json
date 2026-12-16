@@ -1,18 +1,69 @@
 {
-  "updated": "2026-12-15T14:44:30Z",
+  "updated": "2026-12-16T05:21:02Z",
   "total": 60,
   "itens": [
+    {
+      "id": "regulacao_55401",
+      "titulo": "Aneel dá até junho de 2027 para regularizar ampliações de geração distribuída",
+      "lead": "Aneel dá até junho de 2027 para regularizar ampliações de geração distribuída",
+      "fonte": "Tribuna do Sertão",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNblBHd3JYa3dadGd6MVRrRGlPaEN3aDZlMU83V2h6d3hwQmlWdTNsdVIzMkowWFpVOGpWejVIRWFiSGlYejVuSGtST0NlQ2pYSHBzakFVU1VZdmMtQTktX1FOeDBZeFBjNEhpTHhrbl9hVlR5UVhkaGMxOVVRTE1TVE0zRjhNTVhrSE50dXZKVFo5ZG9MX0FWcmt3ck5TX2NtLUVCTlUwRUVHZV8tdEFhRHNnZmZzUDlJOHFEVWtKVWtnWmlDOV9WbExlRDk5cno1UkVES3ptTQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-16T03:03:28Z",
+      "dominio": "www.tribunadosertao.com.br",
+      "tema": "solar"
+    },
+    {
+      "id": "regulacao_57180",
+      "titulo": "ANEEL dá prazo para consumidores regularizarem sistemas à revelia",
+      "lead": "ANEEL dá prazo para consumidores regularizarem sistemas à revelia",
+      "fonte": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WTVFFa2ZLaHBqX2NwWE5qYTl3NWJvY2gweGt6RElUVHFtVW1qVDhkeGd3YWx4UDBwMmpIdUZnYXdvQ2tiUmdUR2RQZEdibUxzOXJNZHdMeVp4NmlYNExia0FSb2xkN0RnUDZ1c0MyU0hVM2c?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-15T20:23:12Z",
+      "dominio": "canalsolar.com.br",
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "transicao_9761",
+      "titulo": "Leilões de baterias exigirão nova onda de qualificação no país, diz TTS Energia",
+      "lead": "Leilões de baterias exigirão nova onda de qualificação no país, diz TTS Energia",
+      "fonte": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNzFtNjJMMTdxRV9YVjlEVktpd1g0VF90UndxaEVPOEhiSmRRMDZLSENXQ29IamZrbGVQVkVKUnVKYjhQLUl2QWZKLXE4bVpyWTA2Y2R5ZDNjdjVfYlVqRFI0Tmg1WXd0aXhiekZZclBIek0xQlVENldUMm9OcVdyLWJn?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-15T15:09:24Z",
+      "dominio": "canalsolar.com.br",
+      "tema": "baterias-armazenamento"
+    },
     {
       "id": "regulacao_35159",
       "titulo": "Aneel delega competências de fiscalização de energia ao Piauí",
       "lead": "Aneel delega competências de fiscalização de energia ao Piauí",
       "fonte": "CidadeVerde.com",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeXc4YlEtakl3UndURkNDOFJ4WjU3ZzhCLXgxSVF6aTI5ekk2aEhjaFBRb1puNUpNX195ZDU4dXZUb1FLSjZ1ejB2eWxkVkJMRDRBOTlNYzZnTk1XOWVNOXFRV1gxRGs5Vko4bkRuSzlPTFE2eEVrVmF5V0I3d1AtN0RRQTdxYVlOSk9RUkY1bEFXRnk5Mk11VnVmQjZoMmZLbHZj?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
       "editoria": "regulacao",
       "data": "2026-12-15T13:26:00Z",
       "dominio": "cidadeverde.com",
       "tema": "regulacao-institucional"
+    },
+    {
+      "id": "mercado-livre_64185",
+      "titulo": "Mercado livre mira migração em massa, mas pode frustrar economia na conta – Edição do dia",
+      "lead": "Mercado livre mira migração em massa, mas pode frustrar economia na conta",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM3YtMHdEMGdYNWZrYkRkRXdiUUlZWDdYVmFIQW9uN3o3RUd6LVdOMmV1ZFE4R1NPdTdhUmJPVnp6aTFfOFZieEJfUEJrRWNYc0J5c01TdzBTbjBPRmt0cGw0ZlhsSmxpdFlROHptZGxJc1N2a2I0bFBubWFBcndPaHhMRVlBc0FNdGN1clA1NWRmUXRhdkJPUnhOek9OMjVnYUJISEliUXdyeW1zQWxqSWI4SGk2SEtPMEI1blpoWm9yWkg3X1JJ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-15T12:10:41Z",
+      "dominio": "megawhat.uol.com.br",
+      "tambem_em": [
+        "CNN Brasil"
+      ],
+      "tema": "precos-mercado"
     },
     {
       "id": "mercado-livre_96316",
@@ -20,7 +71,7 @@
       "lead": "CCEE lança série sobre mercado livre de energia",
       "fonte": "CanalEnergia",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQzB6UjBqd3R5TUFxcEhNb0ROb19uY3M1QlJaZHl6anJqMzFzd2NHTWZYMkl0Ni1tczY5UDlDazNfbUZCeFhiWXpqcDJ3dmJBT1diUmlCM3lhMlUwVkNRZ1FuMjBrWGFqSUxKdGRyMS12TURJSjRMM2hrU3paNk55RkxMOWpubzFVZHlONGhjcWE2aWFRRGZsRFhSREVzQQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-15T12:02:51Z",
       "dominio": "www.canalenergia.com.br",
@@ -30,16 +81,16 @@
       "tema": "precos-mercado"
     },
     {
-      "id": "mercado-livre_71312",
-      "titulo": "Mercado livre mira migração em massa, mas pode frustrar economia na conta",
-      "lead": "Mercado livre mira migração em massa, mas pode frustrar economia na conta",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYWM4RFNKczZOS0NHSjhzcHJjSUdGUEN0UXB3YXB3eGpOY3UxQm5wdS1aa2c2RmdQbFp2WTgxZTJDaHB4SjdyWjl5YTF6THdRZ2lWYVJicWxjZVIwLTI2Z252SmFtRnhLOVVRcTlrV0pFNl9GRHU4cW1zMVB6eDh6eEhZTF91STlaanN3TG4zVzEtczVRMzVwZVYtbWpVUlQ5a2NJMGZQZlYxVEg1?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-15T09:00:31Z",
-      "dominio": "www.cnnbrasil.com.br",
-      "tema": "precos-mercado"
+      "id": "transicao_71218",
+      "titulo": "Estudo analisa a viabilidade do BESS colocalizado além do leilão de capacidade",
+      "lead": "Estudo analisa a viabilidade do BESS colocalizado além do leilão de capacidade",
+      "fonte": "Além da Energia",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR0RibWtJYUt0U24tcjBOV3JKQWxSNEs0ZmpHNlFGemZ0cDdhVVd0b0lHRHROT1RMTFZXcHhSWWczQnZmM0tpeHBhUkd6X2NTVnpVTUJpRElZS0djU3VFd1JsbkoxZDRZMkVncTZxdnJIRjdTcnRDblhIV3FJMjJ1N0ltWHJOMFp0bnVjMjZNQmI4VEk?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-15T10:00:23Z",
+      "dominio": "www.alemdaenergia.engie.com.br",
+      "tema": "baterias-armazenamento"
     },
     {
       "id": "regulacao_94980",
@@ -79,6 +130,18 @@
       "data": "2026-12-14T22:20:03Z",
       "dominio": "brasilforadacaverna.com.br",
       "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "politica-energetica_54958",
+      "titulo": "Brasil emite primeiro certificado de origem de biometano e inaugura novo mercado de ativos ambientais",
+      "lead": "Brasil emite primeiro certificado de origem de biometano e inaugura novo mercado de ativos ambientais www.gov.br",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNVo3RlBxSFNrMXBjNkhuTXNiNl8tVG05MDRUdUlCLS1ZNkVrOW13VHZnakZpb3NXOEhaWkNSNHRaN0ZkUWJtdU45akUzMVRoOFhBU084YUZnWWIzeGFKOGotbmMtcXduOFkwOUFLOUY5VlVXd3hLR0RuTm15U2NLdEZzZEFqcTdGRm16bWdqaG9mbGZha0gxSTU5T2w5MlFtVW1HaEVwMUswd0xKR2ZIRGpMTFR0cGptZDRXQUtTcjBiV2JlZl9YbHVmWHdnbXVxSGRDSXM2UG5odE4zdExKbmRTbW92R3NNcEJjekszWk9NZw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-14T18:27:18Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
     },
     {
       "id": "regulacao_49939",
@@ -688,66 +751,6 @@
       "data": "2026-12-08T22:52:58Z",
       "dominio": "www.gov.br",
       "tema": "consumidor-residencial"
-    },
-    {
-      "id": "mercado-livre_77313",
-      "titulo": "CCEE, ONS e EPE divulgam a previsão da carga para o planejamento da operação energética de 2027-2031",
-      "lead": "CCEE, ONS e EPE divulgam a previsão da carga para o planejamento da operação energética de 2027-2031",
-      "fonte": "CCEE",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTGk1a09rcDBBazl3Wk56X3B2UGIxa0luaHFqOUZocmxCTWVpWElNZG9IMEYxQWpleXZ0VUNCVG1EZWFMWlp6eFFUNk1PTUN4YVNIdDl4cEpsSWpYN2diZS00bFQzSzV0TmJiYWdvTzBxWFY4aklIeVhseWJ0UFc1NElnX1FIZWoxYlAxUU40M1Fha2Fqd18wRWJlS0lMWDlvTmxuWXF0OWpyLXpaWnRwaUpzSEpORXBjY3JpQWxoMndEZkk3TmpSekNfUjVMQnRT?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-08T21:02:00Z",
-      "dominio": "www.ccee.org.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "mercado-livre_7734",
-      "titulo": "Aneel abre CP para discutir concorrência no mercado",
-      "lead": "Aneel abre CP para discutir concorrência no mercado",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVm1GOTE1RXRabEZRQllDT21NSEVwdGdTU2FxQjBicmFURDVaNldfbmNyN19faHJuQTRFSlJhSTNQSU9odjdRY2lmWjlMN0FMUkpHOEY4VlVzOXpiTFN5Q3IwOTNCY2FNenk1dzQzT1dOU2wzemhyN1JiRFdpRTIyZ3I4M3NWMXBzMjZqX09Rd3h5SFI1Ni05ZWxfZnBqd1VJ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-08T20:46:03Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "mercado-livre_83415",
-      "titulo": "ANEEL prepara novas consultas sobre manipulação do PLD e uso de informação privilegiada",
-      "lead": "ANEEL prepara novas consultas sobre manipulação do PLD e uso de informação privilegiada",
-      "fonte": "Cenário Energia",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNXy01YWJiODVnZ0x4aE44YnpXa3lsQW9uMURBWkdTbGg5Sl9QbWRwUGtKTTRNOUJjWGY4YkFIdEJFVUFIQ0pmdElxYUd4bkJlcTU1MlNFempWNUpMNms1MzNPN2FJLUZqSlNTTDFEb3dkZ0ZLTE5qQ3IyN0ZEVWNCQU5Tc28yNVM1Yldlako4VUNWNGhyZjE0MUF1ODMxcDdaWUM2V2RuZ0dDeFBZQ19DM21ZQnB4T0FsOWFPRXM2ejlacHlTYWhLTA?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-08T20:24:05Z",
-      "dominio": "cenarioenergia.com.br",
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "mercado-livre_45387",
-      "titulo": "Segurança na comercialização de energia inclui risco de crédito de agentes",
-      "lead": "Segurança na comercialização de energia inclui risco de crédito de agentes",
-      "fonte": "Agência iNFRA",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSXRzTXJYQ3pqNlJNMjY1c0diS3c4Mk41dklSZkpOZFNqQjgzN0QzVjRxQWc0aVFOYlpMVHl0SzYzX2s0MjFkZzk0NTRYaFVDNkFWMGo2SUlVOHhyUlVZYTdtYnJCc3BtOFFZU3NPTXpRNWt4ZVdYeHdzM2NTR1dBMnkzZ2h3ZVVmaWNzY0lmc0JhYUZRNS0zYXJJV2ZhcXRPV1ZTdGwxNC0?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-08T20:03:45Z",
-      "dominio": "agenciainfra.com",
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "regulacao_17779",
-      "titulo": "Apagão deixa reunião da ANEEL às escuras e interrompe transmissão",
-      "lead": "Apagão deixa reunião da ANEEL às escuras e interrompe transmissão",
-      "fonte": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95MDNxUlduRkkyTjRVNTh6cWhZUkQ4YW44bVRvNV9WYjFhZmVFeXEwdnRVd1hvck1qZ1VkRmhZME1UTk9qN09keWxtcXZ2anAxYnRUR1k5SWJXcXoxSVkyc19RZjhRYjZQLVRxQg?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1543489816-c87b0f5f7dd4?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-08T19:50:59Z",
-      "dominio": "canalsolar.com.br",
-      "tema": "transmissao-rede"
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
-  "verificado_em": "2026-12-15T14:44:32Z",
-  "status": "pulado-sem-novidade",
-  "motivo": "sem novidade material desde o post de 5.7h atrás (janela de 20h) — iguais: PLD (SE/CO 57,31 · Sul 57,31 · NE 57,31 · Norte 289,25); bandeira verde/dezembro/2026; EAR 62%; termômetro em 'normal'",
+  "verificado_em": "2026-12-16T05:21:04Z",
+  "status": "publicado",
+  "motivo": "id 2133069880727376257",
   "fingerprints": {
     "X_API_KEY": "71f1882d",
     "X_API_SECRET": "962872f8",
     "X_ACCESS_TOKEN": "ffc2943f",
     "X_ACCESS_SECRET": "37faeb93"
   },
-  "postado_em": "2026-12-15T09:03:14Z",
-  "hash": "0be44d7d03890a227a04b25f277fd11921ce7e13b1e8f91dd2b569868b4de16d",
+  "postado_em": "2026-12-16T05:21:04Z",
+  "hash": "59b071c13f8c257eff09d8558d5c720f57470737bedd70f0ffeacc428ab7291c",
   "chars": 187,
-  "texto": "⚡ Mercado agora — 15/12 · edição da manhã\n\nPLD (R$/MWh): SE/CO 57,31 · Sul 57,31 · NE 57,31 · Norte 289,25\nBandeira: verde (dezembro/2026) · Reservatórios: 61,6%\nTermômetro do MWh: 30/100",
+  "texto": "⚡ Mercado agora — 16/12 · edição da manhã\n\nPLD (R$/MWh): SE/CO 57,31 · Sul 57,31 · NE 57,31 · Norte 289,25\nBandeira: verde (dezembro/2026) · Reservatórios: 61,7%\nTermômetro do MWh: 30/100",
   "material": {
     "pld": {
       "SE/CO": 57.31,

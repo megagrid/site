@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T17:25:05Z",
+  "updated": "2026-12-17T22:56:46Z",
   "data_ref": "2026-12-16",
   "fonte": "ONS — Dados Abertos (dados.ons.org.br)",
   "ear_percentual": 61.9,
   "metodo": "ponderada por capacidade (soma ear_verif / soma ear_max)",
-  "ear_verif_mwmes": 177839.5,
+  "ear_verif_mwmes": 177840.0,
   "ear_max_mwmes": 287459.5,
   "subsistemas": {
     "NE": 59.5,

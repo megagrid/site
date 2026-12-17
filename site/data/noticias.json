@@ -1,14 +1,50 @@
 {
-  "updated": "2026-12-17T17:25:15Z",
+  "updated": "2026-12-17T22:56:55Z",
   "total": 60,
   "itens": [
+    {
+      "id": "tarifas_27813",
+      "titulo": "CDE de R$ 56,4 bi pesa 0,67% a mais na conta de luz do Norte e Nordeste",
+      "lead": "CDE de R$ 56,4 bi pesa 0,67% a mais na conta de luz do Norte e Nordeste",
+      "fonte": "O Cafezinho",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZk10UlJfQXZnNnljTjR1c01ibWpndTV0VXRuNHVXZnpWb2I1OXRIUmJwYWlQb1B2XzMxX1J6Qm9IcjlLWmh6MzNjYUhMTVRyRXgzZGk4eE92Ynp1RUJCVUFjbElPSjJiak9obDB3ZDNaWUFNR05uTlhQQ1pISzZRMVh5TG84cDZJSEpEVVNZMjY1V0lUbHk2T1Nfbzc5eDdfYTEwVWM2NTJ6QdIBrwFBVV95cUxQak1oYkFLR2NmWWpnOHY4ZnVfUy0zZzVxdU4xR2lvQ19Od2VDOHlGWVBONGVLZjJRd3ZvY3R0eHhzWnZia3dINXYta3JtYTl1UGlIVHQ1TnQ2UDRMY2d6dFRCQkZ6eHNEYzlpcmdoSWRuMG1vb1gyazhlN3NDN3FDNnR4aTk0bHdqbXFuSXNCbnJqZTN3SzM1MDZ2WEFDbWotWjV1WWttOWotNk1HWkNz?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-17T21:25:00Z",
+      "dominio": "www.ocafezinho.com",
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "regulacao_69701",
+      "titulo": "ANEEL aprova estudos para ampliação de UHE no Paraná",
+      "lead": "ANEEL aprova estudos para ampliação de UHE no Paraná www.gov.br",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaWpMQ2wxem1ZQkhHTFFwTjd3Y1d1NkJ2dE1hTjN3MTZHQjAzeFRHcUlQakxIc1BnRjJUOFlfSGoyOUc2U3RrS1FaWWJqVWw1QUlLSGo4LVh6bS1mQzBzQUxSQldPZnQ0TndfNl91R1JmQkI5RXktdUVGSW5laVFQWTBJMVJ6WGp3Ty1DcXlDNEZoQk5lRTlGeW9uMXYySGVhTTY5UXcxbGxzZw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1705747894609-6a7d17a8cfb7?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-17T18:53:21Z",
+      "dominio": "www.gov.br",
+      "tema": "hidreletrica-reservatorio"
+    },
+    {
+      "id": "transicao_67205",
+      "titulo": "O setor privado pede a aprovação de uma lei fundamental para financiar 3 GW de sistemas de armazenamento de energia em baterias (BESS) no Brasil antes do recesso.",
+      "lead": "O setor privado pede a aprovação de uma lei fundamental para financiar 3 GW de sistemas de armazenamento de energia em baterias (BESS) no Brasil antes do recesso.",
+      "fonte": "Energía Estratégica",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSEltNG9aYklwY3pkZ3V3Wnoyc3ZnSlNXZEQ5SjRtd2hIOW9GNndiUDFiVDhuVEFlcld0cGxXc0hjTEUzQk4zMEVyUUk0R3RrM0xKY0pKbWdlSTBhNEhZYnM0Ym9odE9YUHZOMkJmV0steHZ6WFMwcldWdVZfRTFaVjBKeG0tdGZHOU1MaTdnc1duN2ctaVZ0MU5TdFhkODEyaVUxVU9CcGNCa25pb3NjN3Z5YVJWRWtpRzljS0wtcGY3UExzNWtlWEpwZ1A?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-17T16:45:51Z",
+      "dominio": "www.energiaestrategica.com",
+      "tema": "baterias-armazenamento"
+    },
     {
       "id": "transicao_32425",
       "titulo": "Colômbia facilita instalação de baterias em ...",
       "lead": "Colômbia facilita instalação de baterias em ...",
       "fonte": "BNamericas",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObDIweHFOMEplUWdsQnM0WlV2OHNOa0tUd193TWM2YUNUQldndUZ0MlJKSW91WW5TTk9wYS1zNG5XVUNtUHczQmdBZ2M1OXZLSmNMc0tDLVl6ZUM4cFlrcWRaanNfd3Z1ejFhdzc2enZncVhOQUh0cjI2ZnoxTlNvTTJxTU9jZ0k4cUEtaHBrbVdEY2Yxa0o1eXJJcFU5eC1WZ1ZPQmxMYm90WEJoTlVoa0lXbTEwblllQ0lILTUyWWo3S29lLWxuWUlqREhveHBtMUEzeWpRRmtPaHlsS1B6Qm45WWxvOXlEZHpPTUZlQ1U?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-17T13:07:30Z",
       "dominio": "www.bnamericas.com",
@@ -30,6 +66,30 @@
         "Portal da Câmara dos Deputados"
       ],
       "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "regulacao_37844",
+      "titulo": "Agência prorroga projeto experimental do Programa Resposta da Demanda",
+      "lead": "Agência prorroga projeto experimental do Programa Resposta da Demanda Governo Federal",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZDh3N25iYnlBTVJ0LTRXMUVCOTBVdHdGTm92ZHpaSVBhTlE1SkJuYTBGRGtqM2pNeGhINUZVTGlJRndrb1lmUTlQcjU4YlhMQXNjTzROdUItbkNISDVRSVVnTmdfNWVOX3hWYjBkdVowYlppRVItZ3M1SkxqbThReVpWZEtJSkxSM3NZNms1R0NNRzZ5a0Q5T3NrVWFHUVMyemljRE9WUUFXXy15S2U4NGRpYndGLXJTcnNCalozQ28?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-17T11:41:00Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "transicao_18489",
+      "titulo": "Setor elétrico está 'muito perto do colapso', diz CEO da Engie",
+      "lead": "Setor elétrico está 'muito perto do colapso', diz CEO da Engie",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTjlUMHpGeU9nSFQ2aVQxemVFSzQ2Y0dmSTZGOU95amdiZVE3UGU5VkhTUXJHWDFDcjNlamxMQUc1Wk8teW9FNkJZaEw0aU1lbnhjUWd2Q3JmT3R0NlI4em92c1U0TV9zVnNUWWplS0M4alpGQWRqUnY5Mjk2aFFBLXl6RDRpWVlvOGdlTzY5ZzMxTVhja2tRTDNUVQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-17T11:30:00Z",
+      "dominio": "megawhat.uol.com.br",
+      "tema": "solar"
     },
     {
       "id": "mercado-livre_96454",
@@ -96,12 +156,24 @@
       "tema": "baterias-armazenamento"
     },
     {
+      "id": "transicao_70486",
+      "titulo": "Câmara aprova projeto que muda regras de custeio das baterias",
+      "lead": "Câmara aprova projeto que muda regras de custeio das baterias",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUE5wX1VVMWk2cGZSQnpsLURLWXNLSUtkbTNKb1l0VXJzYm5GdF9RY25qQ1RnUWJjUWpSOGZZOXVFUG44UlEyWkxEemdVeWNNbjlwekQ4NGNYVGVvQU9YSlpYZmgyOGxJbUV2M2o5MDNrOWk5SE5sQzlNRU9KM2RfamIxSUxsdldMY2tqd1A1SDFQN3huVkFxNDRfZE16d0hORlRYS2cwdTlGUQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-17T01:55:20Z",
+      "dominio": "www.poder360.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
       "id": "transicao_13632",
       "titulo": "Câmara aprova projeto que faz consumidor pagar por energia de baterias e pode encarecer conta de luz",
       "lead": "Câmara aprova projeto que faz consumidor pagar por energia de baterias e pode encarecer conta de luz",
       "fonte": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRnJ3aThhTmU5d1FMVjJoa0JjVlN5a3Z4bjV0QnBKWjFzc1FoaVhCTmpFam9SMnZoNkdrZUw4eFoxQTJhb0FsUVlMcThQa1YxUUpldktlNVVyWnVyb0ltNkY4dTlGSzMwaU9pY29pTVc4cFdPbGlUeTZLLUtCeEZnRHhUMzlUZGtOZmUxWnJ0OGFiYTNBdGxMdVVqNm02VzJqaFljNW1RTEVEMml2YnR3dVRZNVExSlZfTGhxS2QzUFpOM2dManNNSTdPUdIB0AFBVV95cUxPdWtReVJNUjd0TnZ5UG1QZVAxdzNyTHBXenk0YjNEVGNGbHBFZmpuUmJWZmZtZEhCTUxfNEZxUmRqTVZ0N3N5M0RaSFM5aWc2UnlnYWlHUExxMlA0SmdodVZ0YzktVHE1X3pEdXZFeURoeFVaSS04YXdzUVdaYnFrbVY5VHd1Z013dU9kNDR1S0xQUU5NWjItQjNaWmV4UGZZWTUtWGVDNEx4T1JJSWxpbHZZdjdiYk9yalBuRmJ6NmVSemVUR3hpWERFVmlONkxI?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-17T01:31:41Z",
       "dominio": "www.estadao.com.br",
@@ -159,6 +231,18 @@
       "tema": "precos-mercado"
     },
     {
+      "id": "regulacao_73147",
+      "titulo": "Aneel permite novos produtos e agregação de cargas na resposta da demanda",
+      "lead": "Aneel permite novos produtos e agregação de cargas na resposta da demanda",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGlvVXZBMXJ3NGtSQnNrUFhGUGN6SW5xNUpkSnFUb1V0TWFZdHJnT1VzdnhvaG9sQnJpZ0NncGZJUFNGQzVLa3dCbnAtQ0tIaDRfbXVra1h1YmU2a0I3TzNJc1lmbVQtV1BaWVBtQTllcjc0cFZGdU41UnpkclJsVkJSUTlzci1JNjNkdWRtaldHOVlyVFlIekpidzM4czJOTVc3ZkJ4MUJDOFpvVjJnR1BEWGc0a0xEQWkwVV9ZMU4xOHdQZ2Ztag?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-16T21:25:11Z",
+      "dominio": "megawhat.uol.com.br",
+      "tema": "regulacao-institucional"
+    },
+    {
       "id": "mercado-livre_96033",
       "titulo": "Thopen segue em operação balanceada sem flexibilização de restrições",
       "lead": "Thopen segue em operação balanceada sem flexibilização de restrições",
@@ -195,6 +279,18 @@
       "tema": "regulacao-institucional"
     },
     {
+      "id": "regulacao_11140",
+      "titulo": "Orçamento da CDE 2027, de R$ 56,4 bilhões, é aprovado pela ANEEL",
+      "lead": "Orçamento da CDE 2027, de R$ 56,4 bilhões, é aprovado pela ANEEL Governo Federal",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWc0LWxMU3dVeGNSR2JMU0xVQlUwUVdQVmJPWnRNd0pNc2wtRFRmR0E3YlBDQ2VzS0dYTjF3Wms3OVVPRnJxeWZPZlotWm1ZZW5YNHNjVzdqczRYMXI1M0dhMGlrWWdta25NS0NEaXpwOEl3QTJfdFlEZXlZV012VGdEUjM4N1NJRmlDRzhOQWg1Tng5cFg5SnlPVi1WZklpTXJyaDJQNHlwMl82V210Q213clctUQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-16T16:17:00Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
       "id": "mercado-livre_43955",
       "titulo": "Honduras acelera leilão de 600MW com seca pressionando oferta de energia",
       "lead": "Honduras acelera leilão de 600MW com seca pressionando oferta de energia",
@@ -224,7 +320,7 @@
       "lead": "Vale do Jequitinhonha atrai R$ 1,5 bilhão em projetos de armazenamento de energia em baterias",
       "fonte": "Estadão Blue Studio",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeXlJWk9vdU9hMjNaZHdPUmpHSlJEWFFEQ3RBU2h5YWtBeWVmU0FFZ18xMVQ4amFLbEFQdXplTUZ2M1NwdF9KUmVTaG9OaDFaLW9ybndkNFJCUFZSZXdJVUZYcV9uY0lpXzBuX25wcTU1ODdGaGdJQmFEajBpSDBRZGVXdi1hTXl4NURwN1RxeXFJVzR5Tjk4UmdhcklHUjVWeTlYakI1WldJVXdHTmpaelNIbUlRX2NLVVowTnQ4QmpwNnV3bkpERmUtcFJ6enZCdFA2cUE0WTIycks4ZEVwVFpFRW1McnhzZ29ZdXhvQjBNYjZGN1o2cnhJSXlvMlh0?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-16T12:39:24Z",
       "dominio": "bluestudio.estadao.com.br",
@@ -272,7 +368,7 @@
       "lead": "Bahia amplia protagonismo em projetos de armazenamento de energia",
       "fonte": "Folha do Estado da Bahia",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEZpX1dyZWdRUkRkU2dRTDRFQmtnLTVhTFUxdjBURnl3YzFtTUN0dXJkV2JvS1lxWXdsSExuNmlYVzFBNG9wLTY0SENJMlVpbndSTmR3MmhMMi0yZG5FUVZhQ0FrQ3d1cUttanVKTDlhVWtTeVZaWjh2V1ZwRmV3WW1Jdzl5YkdRSnFoTC1xTk5XaXRXSnh1bmItanNSeDJ1TWloOVVuRGZMd1F5ZFB3SS1HZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-16T06:40:46Z",
       "dominio": "www.jornalfolhadoestado.com",
@@ -652,105 +748,6 @@
       "data": "2026-12-11T15:39:00Z",
       "dominio": "eixos.com.br",
       "tema": "precos-mercado"
-    },
-    {
-      "id": "mercado-livre_69471",
-      "titulo": "Bahia está entre 13 estados que terão leilão de transmissão de energia em 2027",
-      "lead": "Bahia está entre 13 estados que terão leilão de transmissão de energia em 2027",
-      "fonte": "Jornal Correio",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHNfR0h6NFFfUkthSzZNYjQ2OTdMd2tJZ2N4ekItcDZJMGM0WXVTWDNHUW9MdTB5SkFuUUNxNlU2N2hMeHVqMG9nRVRWMmY0dzA1S3BRYlhlQU5KTjRiTGdpdHRaeE5mb0JEeFZzeDByQWlmOUczRUFhOHhGRHdmYjJhNUpXdEM4ZWhwaWllNnB0RlJLMUdEUF9pLWdTM3NTLTJmOU5HRGxKeHVVS1VPRDk1SDAyTVc3eDYtaDEwWVRIa2trQXFCTQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1413882353314-73389f63b6fd?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-11T14:56:09Z",
-      "dominio": "www.correio24horas.com.br",
-      "tema": "transmissao-rede"
-    },
-    {
-      "id": "mercado-livre_71024",
-      "titulo": "Gerusa Côrtes, Diretora da CCEE, assume cadeira no Conselho da APEx, principal associação global de operadores de mercados de energia",
-      "lead": "Gerusa Côrtes, Diretora da CCEE, assume cadeira no Conselho da APEx, principal associação global de operadores de mercados de energia",
-      "fonte": "CCEE",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM1U3bGUxMDA0NkZXNDgzY1FSekpwak5NSjdvUEJkRzVHR1V4QnNCMGZSbWNYdFlMNE4wdExtREhMa3RVUV9UQ0hyMGR0NEFnWDVPNm5HNDZqMzdBSHlCMWxtampqSk1mOHhyb2pmVkZqWFBLWUJBSFNNSnNRRUs0X3VJNjZuLUpRbDZuZEZubS0tSS1lb2VXTDdNT1dnNjZadHBwQzAydmhzRGhRdnFBeS1iRUktQV9tQ01iMU5SOEVrYkVlZ3Q3cm1yeFhqUjhRaERsZk1fb3ZLTm9DUGgyWHYyeFloTGwxV2xidA?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-11T14:16:00Z",
-      "dominio": "www.ccee.org.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "mercado-livre_2102",
-      "titulo": "Panamá revisa leilões de energia e prevê necessidade de até 500MW",
-      "lead": "Panamá revisa leilões de energia e prevê necessidade de até 500MW",
-      "fonte": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdEpMa00wbHZuTzY1dXRmMkhoTlViSXM3ZFBLWExsZzZTZkFfcEJzWjItc0NEUzRIMXVVRlk0bS1hM05JZVkxRVk0bWF5RGxHLVhoQ283QjBBTkpTQnpjTHBHbHFHOEt4SEgtdGFodTR2ZlN4YkMzbWxZS2gyV19DV05iNXhJZEM2ejd1eWdmdzRlSnpTVVAwa0hXTFBwZUpaZXVESUlxdw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1767424196045-030bbde122a4?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-11T14:13:42Z",
-      "dominio": "www.bnamericas.com",
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "politica-energetica_59634",
-      "titulo": "MME firma sete novos contratos e formaliza aditivos no Luz para Todos para atender cerca de 80 mil famílias em 15 estados",
-      "lead": "MME firma sete novos contratos e formaliza aditivos no Luz para Todos para atender cerca de 80 mil famílias em 15 estados",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWVJRbjVHRk9qbjA1M3RRV3UyVHJUcHp4NHdDVkNGNjRrRGdrVlZRMTdrSEpvR0lFdVRBbUxTUUowSnNEbUtKZThzdDRicnlOZUFPSTdSSE0yenFuelpuazA2R0xPbHY1dWJrSm12dzBvRG8tanVhY2ZLNTd4cXMwUEMzN1kwd0p4RE1CMm1iSEFLSzBRa2dqaEF2RjhjTE14bFpaVTBEbzQtOG5wTm82S3JwOUxYX0NDY0ZpdHFpTlBpQzZzVVdweTFZYTRuTTJoZndTVGt1bHJ0WnpjSm4tN0xDM2xPaHFtdmRrR29HNUdPYXRzV0REcUdDUUk?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-11T14:08:00Z",
-      "dominio": "www.gov.br",
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "transicao_21953",
-      "titulo": "APB Renováveis aponta armazenamento por baterias como grande frente de oportunidade para 2027",
-      "lead": "APB Renováveis aponta armazenamento por baterias como grande frente de oportunidade para 2027",
-      "fonte": "Paraíba Total",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdXA0ay1UNDJib1VkTHhaaG5lZjFZLVdOYmltRHM3T2JQbldRS1NDVWxZb0o4cDJvSlhzOHhvcnNvWFdYcjAtODIwamZqanR6OFpUNVQ1SDEzX01OLWpsU2JLekx2TkNseFEyMlVHeFNUMkpGeFNSV3hmWWlsS1RhTHFFMzhuX0w2V28za1FxaXRBb000a0pEa1dhUTNXNzFkYkJJckdYeXlocUVrUDhlcWFlU1dOdlRyVWZ3Sjc4blBubzdzVzZycWNFYktGQQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-11T14:05:05Z",
-      "dominio": "paraibatotal.com.br",
-      "tambem_em": [
-        "Paraíba Já"
-      ],
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "regulacao_75045",
-      "titulo": "Aneel limita subsídios e impede que conta de luz banque excessos",
-      "lead": "Aneel limita subsídios e impede que conta de luz banque excessos",
-      "fonte": "VG Notícias",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTlduaHNRRVM4RjFUbFZyNFQyeXBNTU5OdDBtaEhrbEN2U18tQklnM1hpV19KaGRWNl9odW1iYXdsU2ZiLW1PN05rSmxIV1hsRVhWZWlweUpNUDBWWHRiMzhhQVhVQWJ2S3FWTGFjWjd3T3VIWUxNUjNldGZoWnNqek4zMC1YTGktcUhTXzIwZ214b0pVY182LTVud1RhakVReEgyQkZyLW1oN0x6dnB3?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-11T13:16:00Z",
-      "dominio": "www.vgnoticias.com.br",
-      "tema": "consumidor-residencial"
-    },
-    {
-      "id": "regulacao_48692",
-      "titulo": "Aneel publica norma que estabelece limite para subsídios na conta de luz",
-      "lead": "Aneel publica norma que estabelece limite para subsídios na conta de luz",
-      "fonte": "Jornal Metropolitan",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JLVZ1d3NPeFQwN0FNZUs0UkJaY20zZnpHS19TZEYtY3ZSNUlJUmVmd1lHMk9mNE82eGkwUUlNYXluMTFlaWt0aHRyNk15aUNJWVZUSEdxT0hfd0JiS3lSSENTYm5KYmltNW41b1I5bi1aUk1EMlYxWU9n?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-11T11:05:09Z",
-      "dominio": "jornalmetropolitan.com.br",
-      "tema": "consumidor-residencial"
-    },
-    {
-      "id": "regulacao_60008",
-      "titulo": "Aneel limita subsídios e cobra excesso dos beneficiários",
-      "lead": "Aneel limita subsídios e cobra excesso dos beneficiários",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU0k4VTR1NzZ1YVZlMkU2SzdIQkMxOWdaeWZSRGpocEE0aFl2Wm8tcW1fSXc5ZE9YWTFPVDZteFYzR1ZvR3dCbm5DTExqMW1qbVI0QjV1TEN3TXVzQVU1MUNRRnU1Szc2UVhET0NKeWpzQ3lQdXNCTHpJR3A4NGJWcm5RZG4zbC1iX2UtMklrVkRhVU85Y1FzS1l0UTFaSm9P?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-11T10:55:47Z",
-      "dominio": "www.poder360.com.br",
-      "tema": "regulacao-institucional"
     }
   ]
 }

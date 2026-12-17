@@ -1,14 +1,77 @@
 {
-  "updated": "2026-12-16T20:31:18Z",
+  "updated": "2026-12-17T00:59:15Z",
   "total": 60,
   "itens": [
+    {
+      "id": "transicao_31468",
+      "titulo": "Agência confirma multas no total de R$ 20 milhões a 62 usinas eólicas e solares",
+      "lead": "Agência confirma multas no total de R$ 20 milhões a 62 usinas eólicas e solares Governo Federal",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOWdTQVd3aE1SUlJvZ1pDakdQRERJSmlKdE5kaEx4NUZDR0ZFV2ZDWDFRMGRSX1hKaE5jRURRd3JPWnhUS3lSWGJialBVanIyZXRMeE5iTlluc3U2aG1UWGhUWkJ1cGdZRm1ucGtCTi1TdDZWYnI2a2hFMEFEMk9YRVFWTk9oa0pidTRyTWJMMVhoUkJoa3h3enhxUV9XQzVOcEdrVWF1WHlQdU1jLUI1RUNScjNNY21KNlRwVzBrYU5wTFozc1pPdzFLRVk?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1723133371535-1412bc2e412e?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-16T23:31:24Z",
+      "dominio": "www.gov.br",
+      "tema": "solar"
+    },
+    {
+      "id": "politica-energetica_88770",
+      "titulo": "CMSE aprova metodologia e orientações sobre aversão ao risco dos modelos computacionais do setor elétrico",
+      "lead": "CMSE aprova metodologia e orientações sobre aversão ao risco dos modelos computacionais do setor elétrico www.gov.br",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMzFiOWcyNHBNZHZIaUxxZ1R6aEJFYWJnTm9xWE03ZXVPS1QxMlRrUzZnS1RMRi1Nak5zRkY2eGFndFpHdklhanNhR0FYNjNmTXFYTkYxeHZxbzhRREdwWkpwNUlZRU4zVFd4c095QWhHZXh4bzVOODhyWlRVX2QxLWY3VmQzQjFOWC03VGlhTDhHSm5fTkdxYVNMSUc4VGZLb2RSZ01zMFJXT3d6QVo0b19vVnZXbjkyTTJjaHJwUjFsdkFyZG9XY0ZBMzBUck14aHBYZDdnYWQxX0Z3MTZlNGdGU2VNVnM?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-16T23:25:28Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "tarifas_46628",
+      "titulo": "Principal encargo na conta de luz irá a R$ 56,4 bi em 2027, mas terá teto",
+      "lead": "Principal encargo na conta de luz irá a R$ 56,4 bi em 2027, mas terá teto",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYkVSazBoXzhxZ3dRUVJBNDFMcXdaNU5xLUJ5SWNLMkNCcXgxN05LVmZQLWMtdkFya2RKeVBIcnBORTQ3dWg3YjJocUU1NUNOcm9NczROUUl4S05KNG1VRFhYeGliQU9ZWG1TcmpXWHVVTnFMUm5aWVhUdk1lVzFlLUlnd1RtSlB2T3ExX3I5M1M0azYtMUd4QWVtLW9aQVpVWUw0SjFtaGlHejctZWlDQkY0em9HUWVN?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1652715648725-c84d5035e9a2?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-16T22:29:11Z",
+      "dominio": "economia.uol.com.br",
+      "tambem_em": [
+        "Portal do Holanda"
+      ],
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "regulacao_50602",
+      "titulo": "Aneel aprova R$ 56,4 bilhões para subsídios à energia elétrica em 2027",
+      "lead": "Aneel aprova R$ 56,4 bilhões para subsídios à energia elétrica em 2027",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdzVMT1dYTXhvRkVYOEpudWk4Z2Y4WjUtQ2IzdUMxMmZvMmFqS2NVVzhlSzZOQ21ZaFhFcl8yb2RBUWZYdVQtSTVlQzlpU2JvWE9vcGd4S0VSWnhaY055SWVGNURyY3RBVzFpU01OQzlGZ05aam5SX3Q4N18xRXo3LVFEejl3WWstbzZrQTc1ckNVaWRIek9nZTVKdw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-16T21:50:41Z",
+      "dominio": "www.cnnbrasil.com.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "mercado-livre_96033",
+      "titulo": "Thopen segue em operação balanceada sem flexibilização de restrições",
+      "lead": "Thopen segue em operação balanceada sem flexibilização de restrições",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV3pqMGF4Yk9Va2tPNGNNSTNDZ3NjMDF4cXdvVHNKVkRUMFRzdjVjWmVLRUZtYVNLcVlsYVNoSm5NRElWX2RKOXM4SEVzNWR3WXFxeUQ3dHA4OUxLY3VudjhSazI4czBDT1VZdEo5WF9iNjV5alhUYUs4NkVIM1JMSl9CaHFJb3JBajBWMDhVSUU0eTZ2VzF5RGdEUy1MZWRHdW56d2g1NEdWbDJvTkdUR2tjeHd5YU0?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-16T21:18:03Z",
+      "dominio": "megawhat.uol.com.br",
+      "tema": "precos-mercado"
+    },
     {
       "id": "politica-energetica_84688",
       "titulo": "Brasil avança na estruturação do mercado de combustível sustentável para a aviação",
       "lead": "Brasil avança na estruturação do mercado de combustível sustentável para a aviação",
       "fonte": "MME",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSFNPZ0ZOTWxPc01yb0JQLUpPaHBsNmZxbmw0eHBCcHZvNm1xcXdJekxBUnR3MlZoTFNKY200bDNhUmdyenVQUkR0TjhCLUtUemQwSVdqZ01uUmRYUmFVUms0UHZ6dDduNWFPdzRVYUI2Qm55WjJBV1g5Z1RobzVMUG5qMU5FNzNiNFRqS1J1THhra0NWOWEwMUxZR19NRnloSVhiZnB3bkMyZWxwYThyVzhDTmktaDQ2eWNBdEdndW5TU1pDb1R3eEhtd1NKREdvak5RYXdkb2g?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1509390288171-ce2088f7d08e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1516937941344-00b4e0337589?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-12-16T18:40:30Z",
       "dominio": "www.gov.br",
@@ -75,12 +138,24 @@
       "tema": "regulacao-institucional"
     },
     {
+      "id": "transicao_30576",
+      "titulo": "Bahia amplia protagonismo em projetos de armazenamento de energia",
+      "lead": "Bahia amplia protagonismo em projetos de armazenamento de energia",
+      "fonte": "Folha do Estado da Bahia",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEZpX1dyZWdRUkRkU2dRTDRFQmtnLTVhTFUxdjBURnl3YzFtTUN0dXJkV2JvS1lxWXdsSExuNmlYVzFBNG9wLTY0SENJMlVpbndSTmR3MmhMMi0yZG5FUVZhQ0FrQ3d1cUttanVKTDlhVWtTeVZaWjh2V1ZwRmV3WW1Jdzl5YkdRSnFoTC1xTk5XaXRXSnh1bmItanNSeDJ1TWloOVVuRGZMd1F5ZFB3SS1HZw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-16T06:40:46Z",
+      "dominio": "www.jornalfolhadoestado.com",
+      "tema": "baterias-armazenamento"
+    },
+    {
       "id": "regulacao_55401",
       "titulo": "Aneel dá até junho de 2027 para regularizar ampliações de geração distribuída",
       "lead": "Aneel dá até junho de 2027 para regularizar ampliações de geração distribuída",
       "fonte": "Tribuna do Sertão",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNblBHd3JYa3dadGd6MVRrRGlPaEN3aDZlMU83V2h6d3hwQmlWdTNsdVIzMkowWFpVOGpWejVIRWFiSGlYejVuSGtST0NlQ2pYSHBzakFVU1VZdmMtQTktX1FOeDBZeFBjNEhpTHhrbl9hVlR5UVhkaGMxOVVRTE1TVE0zRjhNTVhrSE50dXZKVFo5ZG9MX0FWcmt3ck5TX2NtLUVCTlUwRUVHZV8tdEFhRHNnZmZzUDlJOHFEVWtKVWtnWmlDOV9WbExlRDk5cno1UkVES3ptTQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1723133371535-1412bc2e412e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1629726797843-618688139f5a?w=600&q=70",
       "editoria": "regulacao",
       "data": "2026-12-16T03:03:28Z",
       "dominio": "www.tribunadosertao.com.br",
@@ -97,6 +172,18 @@
       "data": "2026-12-15T20:23:12Z",
       "dominio": "canalsolar.com.br",
       "tema": "consumidor-residencial"
+    },
+    {
+      "id": "regulacao_29162",
+      "titulo": "ANEEL abre inscrições para seleção de projetos de inovação e eficiência energética para o Citeenel 2027",
+      "lead": "ANEEL abre inscrições para seleção de projetos de inovação e eficiência energética para o Citeenel 2027 Governo Federal",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUWlkNTMxWnZYblJxTmt0ZWJGaE1PWHM1MXNLMjFXcml3OVFwaFBhS1BfbkUyQ0NhYXpaOERtVnB5LUdPZnpNNWdZRy1HbXJnWnEzZUFXazgxbWNnMm94ZnRaQ1VOZ2tnYm5vMG5YamtEcVRRZzFueENyRndzZUxDdTl6SmV0TG5FVFAxb1RIa2xGYlpwcFZyTHZyR2lSbjVkSUZMVFdyV2l1YnVjYkZDenZyRldmRk9KWmtadnBTSEJvSmpNMkdFSVZZUlI3TUhqZW9BdWUxV2JEVkRaNlMxMS0wbjhVMDhvNnJSZGhn?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-15T19:50:00Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
     },
     {
       "id": "transicao_9761",
@@ -116,7 +203,7 @@
       "lead": "Aneel delega competências de fiscalização de energia ao Piauí",
       "fonte": "CidadeVerde.com",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeXc4YlEtakl3UndURkNDOFJ4WjU3ZzhCLXgxSVF6aTI5ekk2aEhjaFBRb1puNUpNX195ZDU4dXZUb1FLSjZ1ejB2eWxkVkJMRDRBOTlNYzZnTk1XOWVNOXFRV1gxRGs5Vko4bkRuSzlPTFE2eEVrVmF5V0I3d1AtN0RRQTdxYVlOSk9RUkY1bEFXRnk5Mk11VnVmQjZoMmZLbHZj?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
       "editoria": "regulacao",
       "data": "2026-12-15T13:26:00Z",
       "dominio": "cidadeverde.com",
@@ -128,7 +215,7 @@
       "lead": "Mercado livre mira migração em massa, mas pode frustrar economia na conta",
       "fonte": "MegaWhat",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM3YtMHdEMGdYNWZrYkRkRXdiUUlZWDdYVmFIQW9uN3o3RUd6LVdOMmV1ZFE4R1NPdTdhUmJPVnp6aTFfOFZieEJfUEJrRWNYc0J5c01TdzBTbjBPRmt0cGw0ZlhsSmxpdFlROHptZGxJc1N2a2I0bFBubWFBcndPaHhMRVlBc0FNdGN1clA1NWRmUXRhdkJPUnhOek9OMjVnYUJISEliUXdyeW1zQWxqSWI4SGk2SEtPMEI1blpoWm9yWkg3X1JJ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1669399213378-2853e748f217?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-15T12:10:41Z",
       "dominio": "megawhat.uol.com.br",
@@ -664,90 +751,6 @@
         "CCEE"
       ],
       "tema": "regulacao-institucional"
-    },
-    {
-      "id": "politica-energetica_69390",
-      "titulo": "CMSE reforça medidas contra impacto do El Niño para garantir a segurança eletroenergética do país em 2027",
-      "lead": "CMSE reforça medidas contra impacto do El Niño para garantir a segurança eletroenergética do país em 2027 www.gov.br",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeGtZS0pENVhRNFNhZDdMdFJMc2o1N0hFZ3k2MUp2N1paUjNmOWQ1d2RFdmw1U29UamdpRk9BVWd4OXYtWFVET282VFF6OGd0UFhNbzlmNEdXcVVLZzFnMmhrMF9sVzdrUW1IYW9qODhHSHVxSUttZ1F0ZzBWUkJubXJTYkp3M0owS1pzZHctWjNoX19tZkNUel9nUVJqbFhjQl9GQUVHaTFpQ3BwdlBPd1ZkTXhfOFltQUw1djMyeU1YcExJajRyNmhXU0c1R1QzNW56d2VkQ0ZTekVCaGlSdzZUVXhtVW9YVkV1MnlMZm5WTENTVTJR?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-09T23:23:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "transicao_19591",
-      "titulo": "ENERGIA | A BRG Geradores conquistou espaço no primeiro leilão de armazenamento de energia em baterias do Brasil. A empresa teve o único projeto localizado em Goiás selecionado durante as duas etapas da disputa, realizadas em dezembro. Batizado",
-      "lead": "ENERGIA | A BRG Geradores conquistou espaço no primeiro leilão de armazenamento de energia em baterias do Brasil. A empresa teve o único projeto localizado em Goiás selecionado durante as duas etapas da disputa, realizadas em dezembro. Batizado",
-      "fonte": "Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PTGxkN3BwcEFFVEY5cFdsLUszVzhabWw3YV9qQ3pERDZEWXYtMnRqeXpxN0p5dGdKUktiNE5xVFJSbEFLejJrUkhNbXN1UC1sMUE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-09T20:40:36Z",
-      "dominio": "www.instagram.com",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "regulacao_73774",
-      "titulo": "A agência que regula o setor elétrico brasileiro viveu, na prática, o problema que fiscaliza. 👉🏻 Esse texto é uma prévia, para ter acesso ao conteúdo completo ACESSE WWW.EUIDEAL.COM e veja a matéria (link na bio ou stories) 📲 ✍️: Eu Ideal",
-      "lead": "A agência que regula o setor elétrico brasileiro viveu, na prática, o problema que fiscaliza. 👉🏻 Esse texto é uma prévia, para ter acesso ao conteúdo completo ACESSE WWW.EUIDEAL.COM e veja a matéria (link na bio ou stories) 📲 ✍️: Eu Ideal",
-      "fonte": "Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iZGZTV0dmZ1NreFMyOERISW96UXJqYkhGYXhsNWFQTHIzOFhBRUFCalNad0EtRUZjWEJ1Q3B5QnM4TmJUb1pXZThkM3FGNlRxUWc?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-09T20:14:24Z",
-      "dominio": "www.instagram.com",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_57577",
-      "titulo": "AGERGS mantém multa de R$ 29 milhões à CEEE Equatorial por falhas no atendimento durante temporal de 2024",
-      "lead": "AGERGS mantém multa de R$ 29 milhões à CEEE Equatorial por falhas no atendimento durante temporal de 2024",
-      "fonte": "Agora RS",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd2lWSGFkM1NwYVZPMVQyZnEwR1Z1X3V4dmZGT1oxaEJCZGhBMjdhSTRoa241YzNQN0Y2aGhmYkhaelVBZm9ySHhLOGVGNGJqNWZUdEhvTDQwTmJYYTJRYUdPYm9ZWkZmOVBUWWNOTTRzQmQ3TW9pcW5HekRSN3AyTFhGYWJENVVKUVRhS203QzJqQjRBS2g3eWp0NkdETU0tTmpRUnRZS2VxQUhfX2RyVXVlRVlxTHYwNlNabkxPTFNRVzJmM0x1bE5HdUxiRm11dXkxTlFhWQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-09T18:33:13Z",
-      "dominio": "agorars.com",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "transicao_94408",
-      "titulo": "Armazenamento em bateria ganha espaço no polo de energia abastecido por Camisea no Peru",
-      "lead": "Armazenamento em bateria ganha espaço no polo de energia abastecido por Camisea no Peru",
-      "fonte": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRDdjd1dJcHRNZF9GR0VfLXkweFZZcUpLTW9SVTBJRGk4NzI3eWpsNTJsaUY1RjFjM0hrc3pzNVVnS25MeExUVjNxMUlNaTBnOHBqWmhCRl9iTC1ESmtZcmRIN29obHpLODdiN2JUR2FzTTB5TERjYzZCWFhKN0t0aWY2Q0N2OUNLNDZ0ZlFkNXJsSnA5SWpRVnJ0akx5YmVobnlqT05EbHlTMjgxcFhLQkVQQXdKWXlEYTFwUk1qZFRVRnc?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-09T18:24:27Z",
-      "dominio": "www.bnamericas.com",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "mercado-livre_34384",
-      "titulo": "Demanda de energia por data centers no Brasil deve crescer 15 vezes até 2030",
-      "lead": "Demanda de energia por data centers no Brasil deve crescer 15 vezes até 2030",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnk1VnlfcWJnT28wdTYzeGpZUGdRZFNhdlVmcm1Qa0pkQTdWV1UzUS1aWmF0LThxU2pzVldiNUlYUm5BTGtma0FoREhkck0xbFh2Y2ZVaFBNSFhZVEY1RzM1XzhaTjFmMVRYMUdwLU1ZelBJSWRGT0RPWjduYlN2VlV6cHdLVE1CZTFlYUFtZE1nVk1Eczl5SzRYMHdPNEhOZmp1OWowWG5yWEl5T28zQmlqTUFaUdIBuwFBVV95cUxOckhVMVd3YVB1RERQMEl1Yzg5dDdZLUk3YnB5MmpBR1pIbDY3ZjU2TEJfZFpCZXpDVV85N3ZUZXJOZjZoOGRIWnBiT05CX1ItZ1A0RG5HQnVlUkRuOEd5V0JXZ3NFakJyck5EYXVmTmtmZjNQZm9GM3RpQjNjSzV1UUp1YkJVSERHSTBJYXlHM1lkVlBBWnpiZUxmSVZyclNBM1FRbElrQzFpVktpeVVzT1paZzNDRGV2eVpv?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-09T17:29:56Z",
-      "dominio": "www.infomoney.com.br",
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "regulacao_70567",
-      "titulo": "Com a regulamentação do ECR, o que muda para o consumidor na prática?",
-      "lead": "Com a regulamentação do ECR, o que muda para o consumidor na prática?",
-      "fonte": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sZFQtdFRWQ2pia2VTZDR1SE1OYldvT2VPWXNZSE4yV2VETVhMbmxmNndmd0xQUVRHWjZVNnZuQmVnZm5ReWhJTHlSdE5kY3k2VjhYZXh6WjdaZXo4Y1VZWjRxWFlKRGU3d3Vr?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-09T15:51:05Z",
-      "dominio": "canalsolar.com.br",
-      "tema": "consumidor-residencial"
     }
   ]
 }

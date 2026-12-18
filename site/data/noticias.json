@@ -1,14 +1,58 @@
 {
-  "updated": "2026-12-17T22:56:55Z",
+  "updated": "2026-12-18T17:01:48Z",
   "total": 60,
   "itens": [
+    {
+      "id": "tarifas_91929",
+      "titulo": "Conta de luz deve ter quase R$ 48 bilhões em subsídios em 2027, além de impostos e taxas",
+      "lead": "Conta de luz deve ter quase R$ 48 bilhões em subsídios em 2027, além de impostos e taxas",
+      "fonte": "R7",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUmJoRnpyV0U0dFphYnRMQk1ZdG5rUk1UWlFJbWRadWROOHM2bVhNeG9OLThfbTEtQzd1M3M3eXFQd3lNSEJzTlhLa0hUSExBYzZwODdwU0prSDE1a1V0em9DVjlGUExtaTNuOENVNnFSMmIyRjdESWdQbEFMSXJZVWVRRDRBZElsdW5aMGF0LVFHNWpOdGJUcHhYcGp0MkQ0bXZkZXRDdnFVZTIwRzdMSjVSOWltUlBvQ0V0QXQxb3BBUmVoNzMwWTlvTEJaYzMy?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-18T04:32:31Z",
+      "dominio": "noticias.r7.com",
+      "tambem_em": [
+        "Expressão Rondônia",
+        "G1",
+        "CNN Brasil"
+      ],
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "transicao_8436",
+      "titulo": "Câmara aprova projeto que faz consumidor pagar por energia de baterias e pode encarecer conta de luz",
+      "lead": "Câmara aprova projeto que faz consumidor pagar por energia de baterias e pode encarecer conta de luz",
+      "fonte": "Tribuna da Bahia",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY19QMWVFRjdfNTdhU2xOUzJnMW9CMnNNQ3pDVFBscG9adWhIN1BGN2g4ZVhZY0xBWkkwaVFQS2NWQ05EdktNZF9RcnpsU0thNDVEcG1YM3h0bDRGVkpsZHR5a1dBd1hNMk4tSmYyWjdfVk4zTVNPZlhSd2RiaDFKQnZDMUtZeXZOdlZCZUVJOUc2T0pGZXpRWnAwXy1HelM5aklRSXdIekY1VUNaYWtyUUtZSlkxUm1rZEg2eEF1RVY2YThsYUgwc0xPU0NXQVRZV3NGY3dCWQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-18T04:00:00Z",
+      "dominio": "www.trbn.com.br",
+      "tambem_em": [
+        "Estadão"
+      ],
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "regulacao_90921",
+      "titulo": "Atuação da Agrespi reduz impacto do reajuste da energia elétrica no Piauí",
+      "lead": "Atuação da Agrespi reduz impacto do reajuste da energia elétrica no Piauí",
+      "fonte": "Portal Chapada Grande",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMmhNY1ZraEowUHVZRWpCVDFhaW5pMnRpSnVtbTdfTFE5ak5Ea29lcTZWNUFPb1JCTjNHaFo2Mkhwc0lfUmlCbmQwZG15Q0htdGE3WndCdFduTVMtTG5CdnhfNV94MDEtNV9YR2RkN3c1R1Rza0lUbnJyRzF5NHVhS2NCQk9ma3E5M3IzYXVDZXRvQ2lLb09rbnM5UkxZdUdrZGswd2k5ZWFiY3RYSTZFZDBHR1dKOFhZd3c?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-18T00:16:20Z",
+      "dominio": "www.chapadagrande.com",
+      "tema": "regulacao-institucional"
+    },
     {
       "id": "tarifas_27813",
       "titulo": "CDE de R$ 56,4 bi pesa 0,67% a mais na conta de luz do Norte e Nordeste",
       "lead": "CDE de R$ 56,4 bi pesa 0,67% a mais na conta de luz do Norte e Nordeste",
       "fonte": "O Cafezinho",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZk10UlJfQXZnNnljTjR1c01ibWpndTV0VXRuNHVXZnpWb2I1OXRIUmJwYWlQb1B2XzMxX1J6Qm9IcjlLWmh6MzNjYUhMTVRyRXgzZGk4eE92Ynp1RUJCVUFjbElPSjJiak9obDB3ZDNaWUFNR05uTlhQQ1pISzZRMVh5TG84cDZJSEpEVVNZMjY1V0lUbHk2T1Nfbzc5eDdfYTEwVWM2NTJ6QdIBrwFBVV95cUxQak1oYkFLR2NmWWpnOHY4ZnVfUy0zZzVxdU4xR2lvQ19Od2VDOHlGWVBONGVLZjJRd3ZvY3R0eHhzWnZia3dINXYta3JtYTl1UGlIVHQ1TnQ2UDRMY2d6dFRCQkZ6eHNEYzlpcmdoSWRuMG1vb1gyazhlN3NDN3FDNnR4aTk0bHdqbXFuSXNCbnJqZTN3SzM1MDZ2WEFDbWotWjV1WWttOWotNk1HWkNz?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1555009784-ae7e7d1b97aa?w=600&q=70",
       "editoria": "tarifas",
       "data": "2026-12-17T21:25:00Z",
       "dominio": "www.ocafezinho.com",
@@ -20,7 +64,7 @@
       "lead": "ANEEL aprova estudos para ampliação de UHE no Paraná www.gov.br",
       "fonte": "ANEEL",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaWpMQ2wxem1ZQkhHTFFwTjd3Y1d1NkJ2dE1hTjN3MTZHQjAzeFRHcUlQakxIc1BnRjJUOFlfSGoyOUc2U3RrS1FaWWJqVWw1QUlLSGo4LVh6bS1mQzBzQUxSQldPZnQ0TndfNl91R1JmQkI5RXktdUVGSW5laVFQWTBJMVJ6WGp3Ty1DcXlDNEZoQk5lRTlGeW9uMXYySGVhTTY5UXcxbGxzZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1705747894609-6a7d17a8cfb7?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1569918190173-6a5792908184?w=600&q=70",
       "editoria": "regulacao",
       "data": "2026-12-17T18:53:21Z",
       "dominio": "www.gov.br",
@@ -36,6 +80,18 @@
       "editoria": "transicao",
       "data": "2026-12-17T16:45:51Z",
       "dominio": "www.energiaestrategica.com",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "mercado-livre_72863",
+      "titulo": "CCEE recebe homenagem da ABSAE pelo leilão de armazenamento",
+      "lead": "CCEE recebe homenagem da ABSAE pelo leilão de armazenamento",
+      "fonte": "CCEE",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX0E2djYzNjRkVWhjbEZwTjBac2ZrclZwc0tWTGR5Z000X2gyWkZQMndiWFlybWQzVV9sblhSVENEMl9xMEJ0ZXpTdV9LeDE1NWp5VXZTbE9GcHdXTWxZeEc5b2hiX1FVY2pWeGVjeTFYQ2tUbGFCbHpPXzVMQ0ozaW0tUjJnRm5yRDJlMk04MUV0T0U0ZWV2Rk9IWQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-17T14:04:00Z",
+      "dominio": "www.ccee.org.br",
       "tema": "baterias-armazenamento"
     },
     {
@@ -128,22 +184,6 @@
       "tema": "precos-mercado"
     },
     {
-      "id": "tarifas_52016",
-      "titulo": "Conta de luz 2027: Subsídios devem somar R$ 47,8 bilhões",
-      "lead": "Conta de luz 2027: Subsídios devem somar R$ 47,8 bilhões",
-      "fonte": "Expressão Rondônia",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTNMUUVwLTJCWDFxdjBuNzd4emxmVG5yVUJpUEpJaW1QS3VLVklvLTdtb0Q5RUVHV1p5M2lxcjFGdXM3dC1URjJhWmNNQk9hX0Q1NjNrMXlleVFpdmpsTUphRllLNHRDUnhOSDVJdllYYnl0cE9tbU5fVHJDUTdYUHA2VjJhYXgwOEpFRUdRWWE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1555009784-ae7e7d1b97aa?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-17T05:17:07Z",
-      "dominio": "expressaorondonia.com.br",
-      "tambem_em": [
-        "G1",
-        "CNN Brasil"
-      ],
-      "tema": "consumidor-residencial"
-    },
-    {
       "id": "transicao_59603",
       "titulo": "Câmara aprova rateio de baterias na conta de luz e barra mudanças no setor elétrico",
       "lead": "Câmara aprova rateio de baterias na conta de luz e barra mudanças no setor elétrico",
@@ -165,18 +205,6 @@
       "editoria": "transicao",
       "data": "2026-12-17T01:55:20Z",
       "dominio": "www.poder360.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_13632",
-      "titulo": "Câmara aprova projeto que faz consumidor pagar por energia de baterias e pode encarecer conta de luz",
-      "lead": "Câmara aprova projeto que faz consumidor pagar por energia de baterias e pode encarecer conta de luz",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRnJ3aThhTmU5d1FMVjJoa0JjVlN5a3Z4bjV0QnBKWjFzc1FoaVhCTmpFam9SMnZoNkdrZUw4eFoxQTJhb0FsUVlMcThQa1YxUUpldktlNVVyWnVyb0ltNkY4dTlGSzMwaU9pY29pTVc4cFdPbGlUeTZLLUtCeEZnRHhUMzlUZGtOZmUxWnJ0OGFiYTNBdGxMdVVqNm02VzJqaFljNW1RTEVEMml2YnR3dVRZNVExSlZfTGhxS2QzUFpOM2dManNNSTdPUdIB0AFBVV95cUxPdWtReVJNUjd0TnZ5UG1QZVAxdzNyTHBXenk0YjNEVGNGbHBFZmpuUmJWZmZtZEhCTUxfNEZxUmRqTVZ0N3N5M0RaSFM5aWc2UnlnYWlHUExxMlA0SmdodVZ0YzktVHE1X3pEdXZFeURoeFVaSS04YXdzUVdaYnFrbVY5VHd1Z013dU9kNDR1S0xQUU5NWjItQjNaWmV4UGZZWTUtWGVDNEx4T1JJSWxpbHZZdjdiYk9yalBuRmJ6NmVSemVUR3hpWERFVmlONkxI?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-17T01:31:41Z",
-      "dominio": "www.estadao.com.br",
       "tema": "baterias-armazenamento"
     },
     {
@@ -320,7 +348,7 @@
       "lead": "Vale do Jequitinhonha atrai R$ 1,5 bilhão em projetos de armazenamento de energia em baterias",
       "fonte": "Estadão Blue Studio",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeXlJWk9vdU9hMjNaZHdPUmpHSlJEWFFEQ3RBU2h5YWtBeWVmU0FFZ18xMVQ4amFLbEFQdXplTUZ2M1NwdF9KUmVTaG9OaDFaLW9ybndkNFJCUFZSZXdJVUZYcV9uY0lpXzBuX25wcTU1ODdGaGdJQmFEajBpSDBRZGVXdi1hTXl4NURwN1RxeXFJVzR5Tjk4UmdhcklHUjVWeTlYakI1WldJVXdHTmpaelNIbUlRX2NLVVowTnQ4QmpwNnV3bkpERmUtcFJ6enZCdFA2cUE0WTIycks4ZEVwVFpFRW1McnhzZ29ZdXhvQjBNYjZGN1o2cnhJSXlvMlh0?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-16T12:39:24Z",
       "dominio": "bluestudio.estadao.com.br",
@@ -368,7 +396,7 @@
       "lead": "Bahia amplia protagonismo em projetos de armazenamento de energia",
       "fonte": "Folha do Estado da Bahia",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEZpX1dyZWdRUkRkU2dRTDRFQmtnLTVhTFUxdjBURnl3YzFtTUN0dXJkV2JvS1lxWXdsSExuNmlYVzFBNG9wLTY0SENJMlVpbndSTmR3MmhMMi0yZG5FUVZhQ0FrQ3d1cUttanVKTDlhVWtTeVZaWjh2V1ZwRmV3WW1Jdzl5YkdRSnFoTC1xTk5XaXRXSnh1bmItanNSeDJ1TWloOVVuRGZMd1F5ZFB3SS1HZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-16T06:40:46Z",
       "dominio": "www.jornalfolhadoestado.com",
@@ -475,6 +503,18 @@
       "data": "2026-12-15T10:00:23Z",
       "dominio": "www.alemdaenergia.engie.com.br",
       "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "mercado-livre_16142",
+      "titulo": "Mercado Livre de Energia: entenda como funciona e veja o passo a passo para migrar",
+      "lead": "Mercado Livre de Energia: entenda como funciona e veja o passo a passo para migrar",
+      "fonte": "Além da Energia",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUXhoNHhsM3M2TFl4S2VrMHRjdDZCd3ZNUmdJNUZxTGpwaElfZFRIeGJvd0xJSDNGTGpNTVVKWWFjZTItdTFPRS12dndIak9ld2hGRUoyWVlZSlJ5aEVCLXl5ZFZ0N1NnWXB3WkxYN284V1l3TU5GS3Z0V3czeTBCWmNxWUVzQWxVbTRDZ2xENnZyNlRmQzBzZlYyajc3Zw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1767424196045-030bbde122a4?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-15T08:00:00Z",
+      "dominio": "www.alemdaenergia.engie.com.br",
+      "tema": "precos-mercado"
     },
     {
       "id": "regulacao_94980",
@@ -712,42 +752,6 @@
       "data": "2026-12-11T16:09:00Z",
       "dominio": "www.gov.br",
       "tema": "industria-generica"
-    },
-    {
-      "id": "regulacao_88688",
-      "titulo": "Concurso ANEEL é SOLICITADO; 165 vagas!",
-      "lead": "Concurso ANEEL é SOLICITADO; 165 vagas!",
-      "fonte": "Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04eVRnaUlnWmVBMWhxV3BBamIyMENQUU51ZDZsSllOZUxYV01fajM0ZXhWLXdEdm40a2NUMnptaDZkVzdweF9vdngxcVlmWk1rV3N1eDRyY2RfcE5maU44cDZleC0tUWdaTkl5Yzgta2hZYjZqSGJUNnJBQjU?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-11T15:57:55Z",
-      "dominio": "blog.grancursosonline.com.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "politica-energetica_29763",
-      "titulo": "Plano Edifica prevê R$ 559,4 milhões para ampliar eficiência energética em edificações no Brasil",
-      "lead": "Plano Edifica prevê R$ 559,4 milhões para ampliar eficiência energética em edificações no Brasil www.gov.br",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR3c4QWlLOTRLU0xYMGZ3UVRtdndOaWg5c1VaVmdQbWFOeEhoMDc3M29iOXRHQlZQU2hDRU1vWWl3eFlVcGk2WnJJZUxPSXJEVXI1bEtDSzNSb3NzaFZDRWZJOUYtMzFRVXJRTGlXLXVrbWtnS0lKX2hZSmdsTVAzOGVBY2E2VHVFVGl5N0pjSkRBZ0FJNEtwQWlCV1BURnVYM2l4NlhGMVlRVWpibXI4S21pX0dxSFNxVVZYYXRnNkFic2pxOFYxU28xQVJfVjh0OGJzalJYM3lLVEV2U0FPeTlPYUM2WVdEMlE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-11T15:40:54Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "politica-energetica_45792",
-      "titulo": "MME formaliza contratos de R$ 315,8 milhões para ampliar programa Luz para Todos",
-      "lead": "MME formaliza contratos de R$ 315,8 milhões para ampliar programa Luz para Todos",
-      "fonte": "agência eixos",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcGVEaWFZaERpcnZvSldoUmw3VWNHclIyemFsM2NPZVd0N1gtblB2d0M0X3hLUVozdlhiUVYyRlNDZzhjWFdoS1JiYmZac1FRMEZiVlFQdkJ5dVZ0T0FMZ3Jpc2lKcWgzc3N6RnVwcE1UdnFZdzMxSFpSZXhzUzVYTjYzTGRueGllUjdNbTZqT0J5M25YSUJIOHZhajBpZUQwaHNxT2Z6dUVUS3duc1E?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-11T15:39:00Z",
-      "dominio": "eixos.com.br",
-      "tema": "precos-mercado"
     }
   ]
 }

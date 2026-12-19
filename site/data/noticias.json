@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:11:48Z",
+  "updated": "2026-12-19T22:25:02Z",
   "total": 60,
   "itens": [
     {
@@ -199,6 +199,18 @@
       "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-12-17T13:32:50Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "politica-energetica_37809",
+      "titulo": "Gás para Empregar: cenário internacional reforça importância do fortalecimento do mercado brasileiro",
+      "lead": "Gás para Empregar: cenário internacional reforça importância do fortalecimento do mercado brasileiro www.gov.br",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMW96Z01FN0pCRkJFb3NHS1BVQ2tnNG1pMHNuQl9rb01SVk43T1h5ekVoVmY0cFFmYXVobnFfemxvVjVBdWNUeFFibWowLTNva05lSW4yNEJmdm8zOGxjWWlXUDk4X1Q5RFZqLXZnQ1dCYzEzNHRIeFN6ZkNlUzBUUHI4ZFpxYUdvOGdJeFJrS3JZM1QwSmZqNXVtMHhUTTdjc25yZkdjOWxPUGFTMGVYU0pQZlpJZ2g1cUswM2JET1V0bW83dzJaa1BvclRuenJpT0E2cGZVTVI3YUN5Y2VRc2FxRUtxdk5hZ04ycXQyZw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-17T13:15:15Z",
       "dominio": "www.gov.br",
       "tema": "regulacao-institucional"
     },
@@ -740,18 +752,6 @@
       "data": "2026-12-14T12:05:05Z",
       "dominio": "canalsolar.com.br",
       "tema": "regulacao-institucional"
-    },
-    {
-      "id": "transicao_42239",
-      "titulo": "Cemig, SENAI/SC e Itaipu Parquetec desenvolvem solução para armazenamento de energia",
-      "lead": "Cemig, SENAI/SC e Itaipu Parquetec desenvolvem solução para armazenamento de energia",
-      "fonte": "FIESC",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ0lrc1cxUnlzYjd1clZ0NTdhT3AzTnd6bXZodkdWUExwN3dpVHM0aVdTOG8yS3VFcWNrbHNFZzNhc0ZST3ZLQmY3c2RxSkdXSk1LbWE1VzhHNF92LVY3NnBFdVpUc0VNTkxkNWNUUVZsbVFmeEJlWVBzckFvLTQ5dFl2N2VfdERZcmktcjlObW5zWXc3Tlp0VTJZVjVTZl9JaE1TNG9EbmhlMDNSLXJhdHF4ZGo3S0hZUHc?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-14T09:59:47Z",
-      "dominio": "fiesc.com.br",
-      "tema": "baterias-armazenamento"
     }
   ]
 }

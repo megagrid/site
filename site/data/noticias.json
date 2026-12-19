@@ -1,14 +1,38 @@
 {
-  "updated": "2026-12-18T22:57:16Z",
+  "updated": "2026-12-19T16:11:48Z",
   "total": 60,
   "itens": [
+    {
+      "id": "mercado-livre_41594",
+      "titulo": "ANEEL estima 2 mil migrações para o Mercado Livre de Energia até maio de 2027",
+      "lead": "ANEEL estima 2 mil migrações para o Mercado Livre de Energia até maio de 2027",
+      "fonte": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0LUFTTTNwWVFhd2Q4alIxVU5aa25zQzFCZExUMUliRHlib0k3Ymc0YUc1S2RtUE1LTW5hZlRkQXlHbGtZLTZFREJzeVJEQnliUHlDci1IMl9lNERPT0pYOWdwZ0szYlFBSFMzZnN1VG9TU1dJR3g4?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-19T13:00:46Z",
+      "dominio": "canalsolar.com.br",
+      "tema": "precos-mercado"
+    },
+    {
+      "id": "transicao_72509",
+      "titulo": "Parlamentares brasileiros aprovam o compartilhamento dos custos de sistemas de armazenamento de energia em baterias (BESS) entre os consumidores e encaminham o projeto de lei ao Senado.",
+      "lead": "Parlamentares brasileiros aprovam o compartilhamento dos custos de sistemas de armazenamento de energia em baterias (BESS) entre os consumidores e encaminham o projeto de lei ao Senado.",
+      "fonte": "Energía Estratégica",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVzhiZXktMldQTW5ScUY1aW5nV3BPTXc2Zi05T1JEMVM5SGx2a3NyRTJQRFp6Y0kzLVpOeTlwZUVuZ1JxTW5tdFhVbGtKMXEtOG16OUk5aG9GWHdOeWUyZFp5eng0RWxZUDltM1NYbV9reE9keF9fRTdxRVRGb3NBNVM2TjRLQjR6TXNYQk0xMVR4MFlJc19wcFEzRmlBQms2OUhUZmluSnZEenFPQzI3R2x4aVd5eHJ1WGI4WGdPTFhmd2Q0XzBFOXNRcTBxLTAwaUFKZnRQMXMtTGxwTGoyVVoyNndVLXpGOG1RanhlSzk5YUN4b0VjMTd5MjY2czMzRWFEWGNSVnU?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-18T21:56:15Z",
+      "dominio": "www.energiaestrategica.com",
+      "tema": "baterias-armazenamento"
+    },
     {
       "id": "transicao_72794",
       "titulo": "Leilões de baterias evidenciam papel estratégico de Itaipu no sistema elétrico brasileiro",
       "lead": "Leilões de baterias evidenciam papel estratégico de Itaipu no sistema elétrico brasileiro",
       "fonte": "Brasil Fora da Caverna",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTkpLeE55UDB6em5FOVRfNkhaNnhDWHBYZGZsWHJFYTJPcnBERGRUWm5GUzdOaGp4YjN1YzUzbmtMQVJ5alJZM1JsSUFSbXNiTGpwYUZLNmdsY0lEUURndUdPRjk0OUZiNWZvUmh3cUE0cEhYbWtzc211M2pQMWljT01RSHo2Skx2REV4TkF6UTJvNk9WdGlLeWNNYTdEdllxellpSTJUdUlpMFN5ZkZTSDdJUE9HOGpQQkYwWExvR1dhb1k?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-18T21:00:07Z",
       "dominio": "brasilforadacaverna.com.br",
@@ -20,7 +44,7 @@
       "lead": "Mercado livre de energia: os 5 movimentos de 2026 que gestores precisam acompanhar em 2027",
       "fonte": "Administradores",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ3hhQ05nVGFGaGlFNTdXVjZVX0Nna0tCV0ppcHozZEhjQmp4empHbkJNbms3Z3VXVWpRYTdSTkJUUjBHcXhpR1dXYlAweWxMU0dsM1lPWGtFMFJ2TFd4NXZySVhxV2lvT1phOWdDdDhzX0JNSjdjXzFVcDZCdk5LZzJ3WjBINzdpV0tob3U4cjlVbXpNeUJLS1pkOHdpVDB4UXU0aTBWcHFnMW5YN0NzTVYtN19jaTRFSkxrU2lyOEdxVTdacWxwazQ5NjZQQQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1669399213378-2853e748f217?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-18T20:12:30Z",
       "dominio": "www.administradores.com.br",
@@ -167,6 +191,18 @@
       "tema": "baterias-armazenamento"
     },
     {
+      "id": "politica-energetica_23812",
+      "titulo": "Setor de distribuição de energia elétrica gera quase 10 mil empregos formais nos últimos 4 anos e prepara novo ciclo de contratações",
+      "lead": "Setor de distribuição de energia elétrica gera quase 10 mil empregos formais nos últimos 4 anos e prepara novo ciclo de contratações",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWDBBSU5PNldaNHowOTdZcWplNWxRR2ZFaFN4d2d5SkxibTRvdUtpSDZCOWNPZWEtX19OcGFzOU1oby1sQXV1VHktQ2lOM2JERHhLeVJCM1hOcWNZcVZ5c3oxOXplcFFfUnRDeUVtUXlrWHV5WTZJYURGTmVWbk84UThLcWNIM1VBZlFBVDJZaVFidmNPTW9GQ0xKc2lvNUZPZzdjRThwMzVGMXpvS18wUjRFZHE0dEQzeDlGZnN5SGRnRkN0VzVRb1FIRTVhczhIcVdTejl2NDdTdkM1NXJJem1Yei1uRUU4d0szMkU3M2pMbGpubzc4S21mX1hGVkhEWXEtNEJuQVpScUlmTDJ6UUctWXd5ajRkSUtz?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-17T13:32:50Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
       "id": "transicao_32425",
       "titulo": "Colômbia facilita instalação de baterias em ...",
       "lead": "Colômbia facilita instalação de baterias em ...",
@@ -304,18 +340,6 @@
       "editoria": "transicao",
       "data": "2026-12-17T01:55:20Z",
       "dominio": "www.poder360.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_24062",
-      "titulo": "Câmara aprova regras sobre cobrança por custos de armazenamento de energia em baterias",
-      "lead": "Câmara aprova regras sobre cobrança por custos de armazenamento de energia em baterias",
-      "fonte": "Portal da Câmara dos Deputados",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS2NtWU16eWVCMm84azlSLWI1Wi1IVW9JOEhYQ3VCVHZHWHdMUTA4aXRnc05aUjFiYlBBSTEtSzQ5cHRyemJ4RURsVnRoTHVNQTk4OGdfb3VjaU9Wdi15dDdNWmRQTzJsVHlwNnJmUkk2ZC1mUUplUi1PM1RQY2VkTEMxWXRGZXpmWkJyRXU0T1RCWFd1VkctcUE5NzNDcHJnVTBvcXVYbXdsd1VDVHVkaDlieGVfNS1OT2cxRk0xMktOc3RiWE4xUQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-17T01:28:00Z",
-      "dominio": "www.camara.leg.br",
       "tema": "baterias-armazenamento"
     },
     {
@@ -511,7 +535,10 @@
       "editoria": "regulacao",
       "data": "2026-12-16T10:20:00Z",
       "dominio": "degraucultural.com.br",
-      "tema": "regulacao-institucional"
+      "tema": "regulacao-institucional",
+      "tambem_em": [
+        "Estratégia Concursos"
+      ]
     },
     {
       "id": "transicao_30576",
@@ -724,30 +751,6 @@
       "editoria": "transicao",
       "data": "2026-12-14T09:59:47Z",
       "dominio": "fiesc.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "empresas_84699",
-      "titulo": "Leilão: Bahia está entre os 13 estados que poderão receber investimentos em linhas de transmissão de energia elétrica",
-      "lead": "Leilão: Bahia está entre os 13 estados que poderão receber investimentos em linhas de transmissão de energia elétrica",
-      "fonte": "INFOSAJ",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTUxVaTQzTC1wajJDMnJCRXg2RWlDM2RtUWE5MjYyNWhPODVGWFkyQno3aTJIeWFRNndGNmpPRldDSGR2T1N0MXBwWkt2OWxjaHBrNVNUNUp1SU5TS29qd0Z5SFB2elRvVG9wc01SMWxUNkNnWG5rUEZNVVhQbHB0ejkwaTdPZmxpSV84akk1TnQ3ZGNuM09Sak1jbTFOTFg0OHdpWTlKZFpkd2JnRFdqeDVhekptVUhQY25TaGlNRXNGdHNGMExoVWNESjJLdw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1606901900840-f3dba75bcd47?w=600&q=70",
-      "editoria": "empresas",
-      "data": "2026-12-14T03:12:28Z",
-      "dominio": "infosaj.com.br",
-      "tema": "transmissao-rede"
-    },
-    {
-      "id": "transicao_47489",
-      "titulo": "O primeiro leilão de baterias e a reserva de capacidade no setor elétrico brasileiro",
-      "lead": "O primeiro leilão de baterias e a reserva de capacidade no setor elétrico brasileiro",
-      "fonte": "Exame",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdktwcmtoc2dmWmZaekhGM1J4YkJocndFbU5ncElYLXI0WjNJS2Z2MVRLbndaNzVtU1M0ZWpPcElCUkR6emMxYjZ1eUdRaFJ6bFFfc3NOMUZLUWFiYVRZd0RwWnJQMnJibzdicFhBRGktR2RWejNZOWplMkhjcXM2UV91MW1MY21tMkQtdDlWZEtrTzUyU1RMaEVlZTF2Wnk3cFVhWEhmU3hJLXVBRkNyeFlWTQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-13T12:40:15Z",
-      "dominio": "exame.com",
       "tema": "baterias-armazenamento"
     }
   ]

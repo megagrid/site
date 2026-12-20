@@ -1,17 +1,18 @@
 {
-  "updated": "2026-12-20T16:27:58Z",
+  "updated": "2026-12-20T22:38:47Z",
   "total": 60,
   "itens": [
     {
-      "id": "dado-2026-12-20",
-      "titulo": "Reservatórios do SIN em 61,8% e PLD estável a R$ 57,31 no Sudeste/CO",
-      "lead": "PLD SE/CO a R$ 57,31/MWh · reservatórios em 61,8% · bandeira verde. Leitura diária do Megagrid sobre os dados abertos de CCEE, ONS e ANEEL.",
-      "fonte": "Megagrid Dados",
-      "url": "https://megagrid.com.br/#precos",
-      "imagem": "https://images.unsplash.com/photo-1569918190173-6a5792908184?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-20T16:27:58Z",
-      "tema": "hidreletrica-reservatorio"
+      "id": "transicao_30833",
+      "titulo": "Leilões de baterias ampliam alternativas para o sistema elétrico, mas exigem planejamento integrado",
+      "lead": "Leilões de baterias ampliam alternativas para o sistema elétrico, mas exigem planejamento integrado",
+      "fonte": "Exame",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZXRtaDNBSzdoNDY2dVIzMTFCbzFpVlo3U3NraTZndG8tc0FFdkhlNlBkWmJzbXZvZlZackZ6VEZPQ1NZai1oRDhnQ1laelFkWTkwTERGeFVmZUtKRzVBMHZiR1BrOE5pbUlJLTQ0aUpMYU1xWFRHWE1uR1NEZXlNc2VqM3NvNGpZSWpTQ3FtaEwzb1huWlZyT0QwRW1yTHVsTVFuX2l6bDNJdTZndndYeXFiUjA4dVlSd3dyV293?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-20T17:02:22Z",
+      "dominio": "exame.com",
+      "tema": "baterias-armazenamento"
     },
     {
       "id": "mercado-livre_41594",
@@ -171,7 +172,7 @@
       "lead": "ANEEL aprova estudos para ampliação de UHE no Paraná www.gov.br",
       "fonte": "ANEEL",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaWpMQ2wxem1ZQkhHTFFwTjd3Y1d1NkJ2dE1hTjN3MTZHQjAzeFRHcUlQakxIc1BnRjJUOFlfSGoyOUc2U3RrS1FaWWJqVWw1QUlLSGo4LVh6bS1mQzBzQUxSQldPZnQ0TndfNl91R1JmQkI5RXktdUVGSW5laVFQWTBJMVJ6WGp3Ty1DcXlDNEZoQk5lRTlGeW9uMXYySGVhTTY5UXcxbGxzZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1509390874189-d75fd22f19f7?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1569918190173-6a5792908184?w=600&q=70",
       "editoria": "regulacao",
       "data": "2026-12-17T18:53:21Z",
       "dominio": "www.gov.br",

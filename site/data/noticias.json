@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-19T22:25:02Z",
+  "updated": "2026-12-20T16:27:58Z",
   "total": 60,
   "itens": [
+    {
+      "id": "dado-2026-12-20",
+      "titulo": "Reservatórios do SIN em 61,8% e PLD estável a R$ 57,31 no Sudeste/CO",
+      "lead": "PLD SE/CO a R$ 57,31/MWh · reservatórios em 61,8% · bandeira verde. Leitura diária do Megagrid sobre os dados abertos de CCEE, ONS e ANEEL.",
+      "fonte": "Megagrid Dados",
+      "url": "https://megagrid.com.br/#precos",
+      "imagem": "https://images.unsplash.com/photo-1569918190173-6a5792908184?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-20T16:27:58Z",
+      "tema": "hidreletrica-reservatorio"
+    },
     {
       "id": "mercado-livre_41594",
       "titulo": "ANEEL estima 2 mil migrações para o Mercado Livre de Energia até maio de 2027",
@@ -20,7 +31,7 @@
       "lead": "Parlamentares brasileiros aprovam o compartilhamento dos custos de sistemas de armazenamento de energia em baterias (BESS) entre os consumidores e encaminham o projeto de lei ao Senado.",
       "fonte": "Energía Estratégica",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVzhiZXktMldQTW5ScUY1aW5nV3BPTXc2Zi05T1JEMVM5SGx2a3NyRTJQRFp6Y0kzLVpOeTlwZUVuZ1JxTW5tdFhVbGtKMXEtOG16OUk5aG9GWHdOeWUyZFp5eng0RWxZUDltM1NYbV9reE9keF9fRTdxRVRGb3NBNVM2TjRLQjR6TXNYQk0xMVR4MFlJc19wcFEzRmlBQms2OUhUZmluSnZEenFPQzI3R2x4aVd5eHJ1WGI4WGdPTFhmd2Q0XzBFOXNRcTBxLTAwaUFKZnRQMXMtTGxwTGoyVVoyNndVLXpGOG1RanhlSzk5YUN4b0VjMTd5MjY2czMzRWFEWGNSVnU?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-18T21:56:15Z",
       "dominio": "www.energiaestrategica.com",
@@ -160,7 +171,7 @@
       "lead": "ANEEL aprova estudos para ampliação de UHE no Paraná www.gov.br",
       "fonte": "ANEEL",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaWpMQ2wxem1ZQkhHTFFwTjd3Y1d1NkJ2dE1hTjN3MTZHQjAzeFRHcUlQakxIc1BnRjJUOFlfSGoyOUc2U3RrS1FaWWJqVWw1QUlLSGo4LVh6bS1mQzBzQUxSQldPZnQ0TndfNl91R1JmQkI5RXktdUVGSW5laVFQWTBJMVJ6WGp3Ty1DcXlDNEZoQk5lRTlGeW9uMXYySGVhTTY5UXcxbGxzZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1569918190173-6a5792908184?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1509390874189-d75fd22f19f7?w=600&q=70",
       "editoria": "regulacao",
       "data": "2026-12-17T18:53:21Z",
       "dominio": "www.gov.br",
@@ -177,6 +188,18 @@
       "data": "2026-12-17T16:45:51Z",
       "dominio": "www.energiaestrategica.com",
       "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "mercado-livre_5117",
+      "titulo": "Bipolo de R$26,5bi e novos LRCAPs marcam agenda de leilões do setor elétrico em 2027",
+      "lead": "Bipolo de R$26,5bi e novos LRCAPs marcam agenda de leilões do setor elétrico em 2027",
+      "fonte": "BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVGdVTm91QnFuLWtOS0xCTHhfYU1KbTI2YzRBNEhJbHlWdTVXazhFV3RDdFhrOFRWSzZrU3hXN0RIWnkta1V0Q0o2NXZsTUJObHZZWEIwdVc0aWNBWS1hRGlSZ3N5cmhYaWNEOXJnLTNPUExrQ3lXbU9mVWw3cmZlamJILXhScjVVU1pRLWthbVFhZ2xZWFNqNUZtX19Qc3V5RmlNUFBGYXVpZnh3a1RsSDlINk8xMzBmWm8tVg?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1707762890671-52ef6d6f51e7?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-17T14:17:54Z",
+      "dominio": "www.bnamericas.com",
+      "tema": "precos-mercado"
     },
     {
       "id": "mercado-livre_72863",
@@ -601,6 +624,18 @@
       "tema": "regulacao-institucional"
     },
     {
+      "id": "regulacao_69462",
+      "titulo": "Aneel dá aval para ONS iniciar cortes automáticos na GD",
+      "lead": "Aneel dá aval para ONS iniciar cortes automáticos na GD",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQem1rWHh1RlUyZ0tjaFNCWDF2dkxtQkw3WXdHbUZqa2ZILWo2Y3k4UXNZQlc5amRocDBmeXlIYkkzcmkwSDRqeEJYaXpSV0FMSTVhdzNmazlaOEdDRkRkZ1ExOGNfUVZDeEVjbHhPR2o1OU9obl9KYkh6NTR0bjNSMU9kWnEtaTJ4YXhrRGRDankyLWtXYXJqZkRWMGlJOF80dDVQbk95QUpoYlVMSkM3cGlKSXQwOFBVTThONnZvZ1hUdw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-15T19:37:57Z",
+      "dominio": "megawhat.uol.com.br",
+      "tema": "regulacao-institucional"
+    },
+    {
       "id": "transicao_9761",
       "titulo": "Leilões de baterias exigirão nova onda de qualificação no país, diz TTS Energia",
       "lead": "Leilões de baterias exigirão nova onda de qualificação no país, diz TTS Energia",
@@ -716,42 +751,6 @@
       "data": "2026-12-14T22:20:03Z",
       "dominio": "brasilforadacaverna.com.br",
       "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "politica-energetica_54958",
-      "titulo": "Brasil emite primeiro certificado de origem de biometano e inaugura novo mercado de ativos ambientais",
-      "lead": "Brasil emite primeiro certificado de origem de biometano e inaugura novo mercado de ativos ambientais www.gov.br",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNVo3RlBxSFNrMXBjNkhuTXNiNl8tVG05MDRUdUlCLS1ZNkVrOW13VHZnakZpb3NXOEhaWkNSNHRaN0ZkUWJtdU45akUzMVRoOFhBU084YUZnWWIzeGFKOGotbmMtcXduOFkwOUFLOUY5VlVXd3hLR0RuTm15U2NLdEZzZEFqcTdGRm16bWdqaG9mbGZha0gxSTU5T2w5MlFtVW1HaEVwMUswd0xKR2ZIRGpMTFR0cGptZDRXQUtTcjBiV2JlZl9YbHVmWHdnbXVxSGRDSXM2UG5odE4zdExKbmRTbW92R3NNcEJjekszWk9NZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-14T18:27:18Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "politica-energetica_28532",
-      "titulo": "MME assume coordenação de instâncias estratégicas do CIMCE",
-      "lead": "MME assume coordenação de instâncias estratégicas do CIMCE",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUGhQS3M3eGRNTHJQMW5RdjhOLUJVaVM1UUVGSFdfT2t0ZndKZ2lXSGZHS09KVTlJT0dUNjhjS29UbzZGeURxZjlJd29WejRUYV9Bd1VYUDI3QnRuZmxIX3k5WE5CVURaeG1POG9nT2tfQ3ZETTJVTi1CMGdDUm4zaDNmU3JSZzJiZ3BEazhDVFVRNDRpWVZaNE96MUxQQU1nQ0RKSDB6ajM?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-14T16:16:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_49939",
-      "titulo": "Tarifa Hora Certa: associações destacam mudanças para GD I, mas apontam desafios",
-      "lead": "Tarifa Hora Certa: associações destacam mudanças para GD I, mas apontam desafios",
-      "fonte": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JeFNQRXZVajRsSzRHWnNJQ05iMllXdWpld2JEdWU2cklTOEVyT2daX2VWR195YWwxNjUtMUZya0tDS0gxVGlkUFhaazB3d3hEVXIwTkViV05KX3Q5OUNUaWw4Zk1tXzY4UHVZUE9qajZZTmhHbEtueg?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-14T12:05:05Z",
-      "dominio": "canalsolar.com.br",
-      "tema": "regulacao-institucional"
     }
   ]
 }

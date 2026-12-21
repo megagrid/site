@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-20T22:38:47Z",
+  "updated": "2026-12-21T20:31:26Z",
   "total": 60,
   "itens": [
+    {
+      "id": "politica-energetica_68396",
+      "titulo": "MME encaminha decreto que regulamenta o marco legal das eólicas offshore e destrava primeiras rodadas de cessão no Brasil",
+      "lead": "MME encaminha decreto que regulamenta o marco legal das eólicas offshore e destrava primeiras rodadas de cessão no Brasil",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQnF5c2M4aHVobGxlNGNtTHFOVUYzTnZZalpzU2dxdDJtRzdfZWt5OHJ5WkJwMklENFhWR2owOGVmM0twbV9TZGVZRzRHT2VJT1h5MWRMa3dKRTRidDlHemhKd2RIOFJ3T2U0Vm50S1FMZVF3RDhOUm01bE01MkxwQnRlbi1wMHJnT2N4YWJkcVpnUm01UDNoS1RSYnBEbWNXVFh1YjIwbE5jTjFLZlUtdmljWFAta2VZeFFRQWJyVnRhN0Z1ZHRzaG5mOVpWSThjM2RtY3VrOWJ2MzdDaThLY2oxLVc1Q19YT0hzYW1xeG1ESHlWSEU1YUpIbnNmV3RwbDJzekVzOG9BZXly?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1508791290064-c27cc1ef7a9a?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-21T18:30:19Z",
+      "dominio": "www.gov.br",
+      "tema": "eolica"
+    },
+    {
+      "id": "transicao_71270",
+      "titulo": "Por que os projetos de baterias de energia no Ceará estão entre os mais baratos?",
+      "lead": "Por que os projetos de baterias de energia no Ceará estão entre os mais baratos?",
+      "fonte": "Diário do Nordeste",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSlpuMHVaQi0yZWY1UXp3VkhkM043eHcwYUUtRnB1R2VYX083cXpZcVV3OGgzdUZCdk5Cd2ZYUXpsMzBya0d3WUdtUy1McWtjSE5IZllCV04zeERETW4tUEJ0bHlqSmFMSzhPTnpxem5keUxXSkxWTkhtYU9Ba182WHV6RTR4aFQzLU1JQUU2V0R4TUlQaFhVNTMwcDF1RGhHQnQtQnFKLTlWclZxVHR3eE9rYzY1dHllYVYxWWR5QmtiQlh2ZzZjMUh6eThndENHZS1vVnV4RXZhWHlNNEJKN0VmdzNfc3VUWkxhRTJKVzhoUVRabzkxeGlB?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-21T17:00:00Z",
+      "dominio": "diariodonordeste.verdesmares.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "transicao_78309",
+      "titulo": "Licenciamento ambiental é desafio para projetos de baterias, aponta EPE",
+      "lead": "Licenciamento ambiental é desafio para projetos de baterias, aponta EPE",
+      "fonte": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MdnJOaDFIMGRCS2pDa3RjdnpTbkNZMXJtWlVJSi1WYkMyeHhiY2pGWExPWnJOZWNjWjM4cXJnTlJadDNKeUFaX2FIOHJ3aWU5T2ZIX1R1eWZ5T3ZENzRKLWxNV1RtWnJFc1JKR01wcEFCX2VfanFOR2o0SE4?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-20T20:00:50Z",
+      "dominio": "canalsolar.com.br",
+      "tema": "baterias-armazenamento"
+    },
     {
       "id": "transicao_30833",
       "titulo": "Leilões de baterias ampliam alternativas para o sistema elétrico, mas exigem planejamento integrado",
@@ -20,7 +56,7 @@
       "lead": "ANEEL estima 2 mil migrações para o Mercado Livre de Energia até maio de 2027",
       "fonte": "Canal Solar",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0LUFTTTNwWVFhd2Q4alIxVU5aa25zQzFCZExUMUliRHlib0k3Ymc0YUc1S2RtUE1LTW5hZlRkQXlHbGtZLTZFREJzeVJEQnliUHlDci1IMl9lNERPT0pYOWdwZ0szYlFBSFMzZnN1VG9TU1dJR3g4?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-19T13:00:46Z",
       "dominio": "canalsolar.com.br",
@@ -391,15 +427,18 @@
       "tema": "solar"
     },
     {
-      "id": "politica-energetica_88770",
+      "id": "politica-energetica_42482",
       "titulo": "CMSE aprova metodologia e orientações sobre aversão ao risco dos modelos computacionais do setor elétrico",
-      "lead": "CMSE aprova metodologia e orientações sobre aversão ao risco dos modelos computacionais do setor elétrico www.gov.br",
+      "lead": "CMSE aprova metodologia e orientações sobre aversão ao risco dos modelos computacionais do setor elétrico GOV.BR",
       "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMzFiOWcyNHBNZHZIaUxxZ1R6aEJFYWJnTm9xWE03ZXVPS1QxMlRrUzZnS1RMRi1Nak5zRkY2eGFndFpHdklhanNhR0FYNjNmTXFYTkYxeHZxbzhRREdwWkpwNUlZRU4zVFd4c095QWhHZXh4bzVOODhyWlRVX2QxLWY3VmQzQjFOWC03VGlhTDhHSm5fTkdxYVNMSUc4VGZLb2RSZ01zMFJXT3d6QVo0b19vVnZXbjkyTTJjaHJwUjFsdkFyZG9XY0ZBMzBUck14aHBYZDdnYWQxX0Z3MTZlNGdGU2VNVnM?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRjAwMGN1cTRWZ3BNNjY3a1JpS3Mxakl4cXVFVUxLOG9VRU1zdFdvcGQtNEZIWGhVQTFMc21ZemxzTXN0dVdTSlJKRVBENDFjRzJmbUltNnlZbEJyLWFFQkN2VXlfT0VZdm5pbkIxaUdyZnBvSlljSnI2U3ZqcDNVdWZkTlFNX25sczRiUDY5Vy0zVTExRzBxWndnTWh2bDl2WXF1dlJNRURRczZjeE9UcWhsN2VtQkplTUlRNFRuX1ZDUjI3YkhqRTVjVGxLZTA5TG14MGJBZ3pCRDRKOG05aUg3YUh2djYzaWtsX2oxVHJKcl9lbjBB?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-12-16T23:25:28Z",
       "dominio": "www.gov.br",
+      "tambem_em": [
+        "MME"
+      ],
       "tema": "regulacao-institucional"
     },
     {
@@ -713,45 +752,6 @@
       "data": "2026-12-15T08:00:00Z",
       "dominio": "www.alemdaenergia.engie.com.br",
       "tema": "precos-mercado"
-    },
-    {
-      "id": "regulacao_94980",
-      "titulo": "OS 30 ANOS DA ANEEL NA VISÃO DE SEU DIRIGENTE MÁXIMO",
-      "lead": "OS 30 ANOS DA ANEEL NA VISÃO DE SEU DIRIGENTE MÁXIMO",
-      "fonte": "Estado de Minas",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ1NJZHFqZlVDb29XQzVfbkh2Z1hkTXRtYVNuNU9ydHhNcmlOVVljT1lDbXhCSWp2bDdxYzBjOWExM2t5MTdkSDZ4VXNrNV9KZFFiSTltMWNWYkZnNUxXQXFGMkdVbW9FaUJ5TmwxU0JBbVF5dl9ILVkzR3RrVWJraVJSX1h4M3hkaTdaWWlMN0hhWXBQckRpXzVDbmF4UzVja0ltQnVYakotVlZuUHpvZ1BXRnBUTnM0S1Jj0gHAAUFVX3lxTFBBMEU3ZlQ1R0dIVjFVd3VoUm5qTkNEQnBNbUx2ekswdXF6Q1FjQ2JlaHplQl9YTnVZa28zaFlfYzFIWmMzMlRmTGIzV1JnWUpqa3VjTlgtYnU0dEhGUVctNGpOX1kwdXQyMFRCbTlBR1hWTnA4SXN2UjgzcXVwbExrLTJUQzhST3l5V3RKRDRRbGRWUWNZWF9wQms3aUN5WlhLMUpGbnppbEhmLTJQMWk0U1Nyck9JRkpKTGUtaGFueA?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-15T05:00:00Z",
-      "dominio": "www.em.com.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "transicao_94165",
-      "titulo": "Disputa sobre custo de baterias de energia pode aumentar conta de luz",
-      "lead": "Disputa sobre custo de baterias de energia pode aumentar conta de luz",
-      "fonte": "Gazeta do Povo",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1BxYVJUQjlWZVpxUFZKek11YXhaZkktRldFcE50THgxR2xZQ0N0OVNNVXpsMnhId2ttYVpyNk1ERkllQ3RWU2lya2tnRXBlM1NSNXM2NHh5Z0VSSmdqYk5Hb1N5OG1DN3FuVTNRRGZCSjVYaWlfLURBU0tqRUVFZnZYRTRMZC1aR3BOaGFCSng4ZHdkRFBuVDBHRXpvYnFObl9odW41UmJEdGZ5QTQ2UmtLaHpUZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-15T03:31:00Z",
-      "dominio": "www.gazetadopovo.com.br",
-      "tambem_em": [
-        "Gazeta do Povo"
-      ],
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_98263",
-      "titulo": "Brasil realiza primeiros leilões de baterias para armazenar energia elétrica",
-      "lead": "Brasil realiza primeiros leilões de baterias para armazenar energia elétrica",
-      "fonte": "Brasil Fora da Caverna",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcVRtSXBpVmhLR3ltYXVORXdRME9CYUZGN2dSYUxFVmdRWFFMaGlqLUJUTUtHa1NTb042RWZ4Nm8xQTJtWkRFSG5YTHE5Q2RHQlY3V3VTLUJjSXJnT3VRMUlpSzZXYjY3dWlNYnd5RzQ2SVRveHhINFJCcnhoSlJoOHE3X09MT3VjNHRUVk1EdUEwZW0zcjViSVk4NXVvelhHUUdVd1hTamRjS0JCeHNERlJR?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-14T22:20:03Z",
-      "dominio": "brasilforadacaverna.com.br",
-      "tema": "baterias-armazenamento"
     }
   ]
 }

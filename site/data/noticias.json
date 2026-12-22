@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:31:26Z",
+  "updated": "2026-12-22T01:41:46Z",
   "total": 60,
   "itens": [
     {
@@ -676,6 +676,18 @@
       "tema": "regulacao-institucional"
     },
     {
+      "id": "transicao_28947",
+      "titulo": "Brasil realiza primeiros leilões de baterias para armazenar energia elétrica",
+      "lead": "Brasil realiza primeiros leilões de baterias para armazenar energia elétrica",
+      "fonte": "Brasil Fora da Caverna",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcVRtSXBpVmhLR3ltYXVORXdRME9CYUZGN2dSYUxFVmdRWFFMaGlqLUJUTUtHa1NTb042RWZ4Nm8xQTJtWkRFSG5YTHE5Q2RHQlY3V3VTLUJjSXJnT3VRMUlpSzZXYjY3dWlNYnd5RzQ2SVRveHhINFJCcnhoSlJoOHE3X09MT3VjNHRUVk1EdUEwZW0zcjViSVk4NXVvelhHUUdVd1hTamRjS0JCeHNERlJR?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-15T15:57:34Z",
+      "dominio": "brasilforadacaverna.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
       "id": "transicao_9761",
       "titulo": "Leilões de baterias exigirão nova onda de qualificação no país, diz TTS Energia",
       "lead": "Leilões de baterias exigirão nova onda de qualificação no país, diz TTS Energia",
@@ -740,18 +752,6 @@
       "data": "2026-12-15T10:00:23Z",
       "dominio": "www.alemdaenergia.engie.com.br",
       "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "mercado-livre_16142",
-      "titulo": "Mercado Livre de Energia: entenda como funciona e veja o passo a passo para migrar",
-      "lead": "Mercado Livre de Energia: entenda como funciona e veja o passo a passo para migrar",
-      "fonte": "Além da Energia",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUXhoNHhsM3M2TFl4S2VrMHRjdDZCd3ZNUmdJNUZxTGpwaElfZFRIeGJvd0xJSDNGTGpNTVVKWWFjZTItdTFPRS12dndIak9ld2hGRUoyWVlZSlJ5aEVCLXl5ZFZ0N1NnWXB3WkxYN284V1l3TU5GS3Z0V3czeTBCWmNxWUVzQWxVbTRDZ2xENnZyNlRmQzBzZlYyajc3Zw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1767424196045-030bbde122a4?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-15T08:00:00Z",
-      "dominio": "www.alemdaenergia.engie.com.br",
-      "tema": "precos-mercado"
     }
   ]
 }

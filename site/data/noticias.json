@@ -1,14 +1,62 @@
 {
-  "updated": "2026-12-22T01:41:46Z",
+  "updated": "2026-12-22T18:27:25Z",
   "total": 60,
   "itens": [
+    {
+      "id": "transicao_89093",
+      "titulo": "Energia solar deve cair 34% no Brasil em 2027, enquanto baterias avançam 68%",
+      "lead": "Energia solar deve cair 34% no Brasil em 2027, enquanto baterias avançam 68%",
+      "fonte": "Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1Y3M2pHdkJTQnJGWHNnX1BjMlVsZkpZcW4wcUYydFQwenNLMkk4T3lZYjRvSllPYUJ1TVRVNGxwbjgzNUZCRFNna0tzUjhpbUFBeGZ1SmttTGJMSUh0Sk11YVR6aDl5aGRCSUdabU9ISkdWRVJRZXVxUU5iSURfOGRqOUhPUlVKSl9ZRzRuZXRWU2Nhb2NwQW1TX1lBcVJBREsyVGM1TzRmZ0J2?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-22T17:47:00Z",
+      "dominio": "timesbrasil.com.br",
+      "tema": "solar"
+    },
+    {
+      "id": "mercado-livre_60916",
+      "titulo": "CCEE atualiza página da Resposta da Demanda e amplia acesso a informações sobre o programa",
+      "lead": "CCEE atualiza página da Resposta da Demanda e amplia acesso a informações sobre o programa",
+      "fonte": "CCEE",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTHFlOUpaV2lWdUtjd0JGMFZ6c3h5RE1xVlNhbklxWmhQS1MyclZzMGMyT1F2T2s2eU5CNVFyZ1ZTVVg4Tll1bVRXMHhHNE9aNVQ5VC00VVBReVdodG9DeEVMUTFCeEo4ZGJiWTY3NnowMGxUZk0xX2JxZi1YdWhfWFdtVzVWTHRlNEZIRFFDM1RDQnZCalpGZW9VTmZjcGVXM0JZYThjMG01S0k3aWljN1MtaTZMRi1pcTZOSTgzdmxjMnlr?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-22T17:22:00Z",
+      "dominio": "www.ccee.org.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "politica-energetica_31928",
+      "titulo": "MME avança em iniciativas para exportação de energia",
+      "lead": "MME avança em iniciativas para exportação de energia",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaV80c3BEWkh3VkV1MVIxSUk3bERXNVM1VTZaVFVZRjljZEZ5SVhzdlA0a1FKbjdCT1dvSXZTUlhJaGo2amJqTEVwQlRrZnhNcXlveGFnWHUtbzh6OTVRcXJ6QzdSY1RnYzZCYWNMZUdBbEI4OEVhRmlQYjNVM2U5VEoxaUl3bDV5RzBIdTZqRXlsaERnalotaXhlQlBhNDZuWHQzUi1QMW9XcWxQNjgxLQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-22T10:48:00Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "empresas_13166",
+      "titulo": "Da geração ao armazenamento: o que esperar dos investimentos em energia limpa em 2027?",
+      "lead": "Da geração ao armazenamento: o que esperar dos investimentos em energia limpa em 2027?",
+      "fonte": "Exame",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV1FORm11N05ZSmF2QTFGSTlOSkxhc3BHbGR0YXhuT1ZHLWZ5ZVJqV2VFYXNHZVF1MmRHNXllVUlHQXBnMHgwUFdUQ00xVm1YUWttNW05TGNGWXlEd2NZdV8yc3dDYkNXaGJlRXpFUk11Z3RsRE12V3ExcFRlU2hvVmJHMFdyVS14SmhtZVJXZS1vTW14ZU1QYnF2RVlpbG43S1RZa0xOT28wVEU?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "editoria": "empresas",
+      "data": "2026-12-22T10:06:40Z",
+      "dominio": "exame.com",
+      "tema": "baterias-armazenamento"
+    },
     {
       "id": "politica-energetica_68396",
       "titulo": "MME encaminha decreto que regulamenta o marco legal das eólicas offshore e destrava primeiras rodadas de cessão no Brasil",
       "lead": "MME encaminha decreto que regulamenta o marco legal das eólicas offshore e destrava primeiras rodadas de cessão no Brasil",
       "fonte": "MME",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQnF5c2M4aHVobGxlNGNtTHFOVUYzTnZZalpzU2dxdDJtRzdfZWt5OHJ5WkJwMklENFhWR2owOGVmM0twbV9TZGVZRzRHT2VJT1h5MWRMa3dKRTRidDlHemhKd2RIOFJ3T2U0Vm50S1FMZVF3RDhOUm01bE01MkxwQnRlbi1wMHJnT2N4YWJkcVpnUm01UDNoS1RSYnBEbWNXVFh1YjIwbE5jTjFLZlUtdmljWFAta2VZeFFRQWJyVnRhN0Z1ZHRzaG5mOVpWSThjM2RtY3VrOWJ2MzdDaThLY2oxLVc1Q19YT0hzYW1xeG1ESHlWSEU1YUpIbnNmV3RwbDJzekVzOG9BZXly?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1508791290064-c27cc1ef7a9a?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1587168173357-99c7e95fb5cd?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-12-21T18:30:19Z",
       "dominio": "www.gov.br",
@@ -20,11 +68,26 @@
       "lead": "Por que os projetos de baterias de energia no Ceará estão entre os mais baratos?",
       "fonte": "Diário do Nordeste",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSlpuMHVaQi0yZWY1UXp3VkhkM043eHcwYUUtRnB1R2VYX083cXpZcVV3OGgzdUZCdk5Cd2ZYUXpsMzBya0d3WUdtUy1McWtjSE5IZllCV04zeERETW4tUEJ0bHlqSmFMSzhPTnpxem5keUxXSkxWTkhtYU9Ba182WHV6RTR4aFQzLU1JQUU2V0R4TUlQaFhVNTMwcDF1RGhHQnQtQnFKLTlWclZxVHR3eE9rYzY1dHllYVYxWWR5QmtiQlh2ZzZjMUh6eThndENHZS1vVnV4RXZhWHlNNEJKN0VmdzNfc3VUWkxhRTJKVzhoUVRabzkxeGlB?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-21T17:00:00Z",
       "dominio": "diariodonordeste.verdesmares.com.br",
       "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "transicao_24880",
+      "titulo": "Grupo espanhol avança em autoprodução com eólica da Engeform",
+      "lead": "Grupo espanhol avança em autoprodução com eólica da Engeform",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeE1ZcC12emhBOHdMU1lLN0x4a2FkXzFaX3oxVnEzTjFCelRxNjNYN3p0eVFXQ1RoaUpJWTc5dlBZQVQwdmUzb3Rud1p6TnNTam8zYWZiaTJ4WXk1N2Zpd1ItcFVqQ1ZCSHYwTXVuQTU3NEpfS3ZkdnNhd3E0dS1jZHVWT1dsYUg2M1lDRkp2T09abjBnWm9obk1fckYzNl95UGgwLVZZckk2YnZTZXc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1675116731363-c17d957f3444?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-21T11:50:52Z",
+      "dominio": "megawhat.uol.com.br",
+      "tambem_em": [
+        "MegaWhat"
+      ],
+      "tema": "eolica"
     },
     {
       "id": "transicao_78309",
@@ -333,7 +396,7 @@
       "lead": "Setor elétrico está 'muito perto do colapso', diz CEO da Engie",
       "fonte": "MegaWhat",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTjlUMHpGeU9nSFQ2aVQxemVFSzQ2Y0dmSTZGOU95amdiZVE3UGU5VkhTUXJHWDFDcjNlamxMQUc1Wk8teW9FNkJZaEw0aU1lbnhjUWd2Q3JmT3R0NlI4em92c1U0TV9zVnNUWWplS0M4alpGQWRqUnY5Mjk2aFFBLXl6RDRpWVlvOGdlTzY5ZzMxTVhja2tRTDNUVQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1723133371535-1412bc2e412e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-17T11:30:00Z",
       "dominio": "megawhat.uol.com.br",
@@ -412,6 +475,18 @@
       "editoria": "transicao",
       "data": "2026-12-17T01:55:20Z",
       "dominio": "www.poder360.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "transicao_76599",
+      "titulo": "Câmara aprova regras sobre cobrança por custos de armazenamento de energia em baterias",
+      "lead": "Câmara aprova regras sobre cobrança por custos de armazenamento de energia em baterias",
+      "fonte": "Portal da Câmara dos Deputados",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS2NtWU16eWVCMm84azlSLWI1Wi1IVW9JOEhYQ3VCVHZHWHdMUTA4aXRnc05aUjFiYlBBSTEtSzQ5cHRyemJ4RURsVnRoTHVNQTk4OGdfb3VjaU9Wdi15dDdNWmRQTzJsVHlwNnJmUkk2ZC1mUUplUi1PM1RQY2VkTEMxWXRGZXpmWkJyRXU0T1RCWFd1VkctcUE5NzNDcHJnVTBvcXVYbXdsd1VDVHVkaDlieGVfNS1OT2cxRk0xMktOc3RiWE4xUQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-17T01:28:00Z",
+      "dominio": "www.camara.leg.br",
       "tema": "baterias-armazenamento"
     },
     {
@@ -674,84 +749,6 @@
       "data": "2026-12-15T19:37:57Z",
       "dominio": "megawhat.uol.com.br",
       "tema": "regulacao-institucional"
-    },
-    {
-      "id": "transicao_28947",
-      "titulo": "Brasil realiza primeiros leilões de baterias para armazenar energia elétrica",
-      "lead": "Brasil realiza primeiros leilões de baterias para armazenar energia elétrica",
-      "fonte": "Brasil Fora da Caverna",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcVRtSXBpVmhLR3ltYXVORXdRME9CYUZGN2dSYUxFVmdRWFFMaGlqLUJUTUtHa1NTb042RWZ4Nm8xQTJtWkRFSG5YTHE5Q2RHQlY3V3VTLUJjSXJnT3VRMUlpSzZXYjY3dWlNYnd5RzQ2SVRveHhINFJCcnhoSlJoOHE3X09MT3VjNHRUVk1EdUEwZW0zcjViSVk4NXVvelhHUUdVd1hTamRjS0JCeHNERlJR?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-15T15:57:34Z",
-      "dominio": "brasilforadacaverna.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_9761",
-      "titulo": "Leilões de baterias exigirão nova onda de qualificação no país, diz TTS Energia",
-      "lead": "Leilões de baterias exigirão nova onda de qualificação no país, diz TTS Energia",
-      "fonte": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNzFtNjJMMTdxRV9YVjlEVktpd1g0VF90UndxaEVPOEhiSmRRMDZLSENXQ29IamZrbGVQVkVKUnVKYjhQLUl2QWZKLXE4bVpyWTA2Y2R5ZDNjdjVfYlVqRFI0Tmg1WXd0aXhiekZZclBIek0xQlVENldUMm9OcVdyLWJn?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-15T15:09:24Z",
-      "dominio": "canalsolar.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "regulacao_35159",
-      "titulo": "Aneel delega competências de fiscalização de energia ao Piauí",
-      "lead": "Aneel delega competências de fiscalização de energia ao Piauí",
-      "fonte": "CidadeVerde.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeXc4YlEtakl3UndURkNDOFJ4WjU3ZzhCLXgxSVF6aTI5ekk2aEhjaFBRb1puNUpNX195ZDU4dXZUb1FLSjZ1ejB2eWxkVkJMRDRBOTlNYzZnTk1XOWVNOXFRV1gxRGs5Vko4bkRuSzlPTFE2eEVrVmF5V0I3d1AtN0RRQTdxYVlOSk9RUkY1bEFXRnk5Mk11VnVmQjZoMmZLbHZj?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-15T13:26:00Z",
-      "dominio": "cidadeverde.com",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "mercado-livre_64185",
-      "titulo": "Mercado livre mira migração em massa, mas pode frustrar economia na conta – Edição do dia",
-      "lead": "Mercado livre mira migração em massa, mas pode frustrar economia na conta",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM3YtMHdEMGdYNWZrYkRkRXdiUUlZWDdYVmFIQW9uN3o3RUd6LVdOMmV1ZFE4R1NPdTdhUmJPVnp6aTFfOFZieEJfUEJrRWNYc0J5c01TdzBTbjBPRmt0cGw0ZlhsSmxpdFlROHptZGxJc1N2a2I0bFBubWFBcndPaHhMRVlBc0FNdGN1clA1NWRmUXRhdkJPUnhOek9OMjVnYUJISEliUXdyeW1zQWxqSWI4SGk2SEtPMEI1blpoWm9yWkg3X1JJ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-15T12:10:41Z",
-      "dominio": "megawhat.uol.com.br",
-      "tambem_em": [
-        "CNN Brasil"
-      ],
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "mercado-livre_96316",
-      "titulo": "CCEE lança série sobre mercado livre de energia",
-      "lead": "CCEE lança série sobre mercado livre de energia",
-      "fonte": "CanalEnergia",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQzB6UjBqd3R5TUFxcEhNb0ROb19uY3M1QlJaZHl6anJqMzFzd2NHTWZYMkl0Ni1tczY5UDlDazNfbUZCeFhiWXpqcDJ3dmJBT1diUmlCM3lhMlUwVkNRZ1FuMjBrWGFqSUxKdGRyMS12TURJSjRMM2hrU3paNk55RkxMOWpubzFVZHlONGhjcWE2aWFRRGZsRFhSREVzQQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-15T12:02:51Z",
-      "dominio": "www.canalenergia.com.br",
-      "tambem_em": [
-        "CCEE"
-      ],
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "transicao_71218",
-      "titulo": "Estudo analisa a viabilidade do BESS colocalizado além do leilão de capacidade",
-      "lead": "Estudo analisa a viabilidade do BESS colocalizado além do leilão de capacidade",
-      "fonte": "Além da Energia",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR0RibWtJYUt0U24tcjBOV3JKQWxSNEs0ZmpHNlFGemZ0cDdhVVd0b0lHRHROT1RMTFZXcHhSWWczQnZmM0tpeHBhUkd6X2NTVnpVTUJpRElZS0djU3VFd1JsbkoxZDRZMkVncTZxdnJIRjdTcnRDblhIV3FJMjJ1N0ltWHJOMFp0bnVjMjZNQmI4VEk?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-15T10:00:23Z",
-      "dominio": "www.alemdaenergia.engie.com.br",
-      "tema": "baterias-armazenamento"
     }
   ]
 }

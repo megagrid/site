@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-22T18:27:25Z",
+  "updated": "2026-12-22T23:55:20Z",
   "total": 60,
   "itens": [
+    {
+      "id": "transicao_75797",
+      "titulo": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia",
+      "lead": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZUFFNTNpOFl6M1hUQnhPSXZEVDJpNG4tc01DMVF3b01EeFpTWUNqWDNpaDNKUkdFaUlobFpheXB0LUduYm1teVRCUl9kQW41eVRnVVBlMjNJSlgzbGp4YUdHcDhoV3FNQkxGV0ZYSW52UEp0ZFNVcEMxNmNidWtTMkZEME9GUkhzODlkVTgxdVpkdXNwdnfSAZsBQVVfeXFMT3ZwM2FKUWw0QzRrYWsteTkzeUZOZDFLLWEyTDk4X0JPY2ItWXJNZGlqbC12NEFqVW12M3NQbEk1a2RQMHNvR2sya19wdHdGSzhSY3hwM2I4VW4wSHh4aVNGSlpuVzN3aTV1NDBrNThyeG4yRGtxVW93RWRLTm1LbzV5Q1gzRlA1WnFwSXExZkRTYjRBV1hFaUlBa28?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-22T21:00:00Z",
+      "dominio": "www.estadao.com.br",
+      "tema": "baterias-armazenamento"
+    },
     {
       "id": "transicao_89093",
       "titulo": "Energia solar deve cair 34% no Brasil em 2027, enquanto baterias avançam 68%",
@@ -15,15 +27,39 @@
       "tema": "solar"
     },
     {
+      "id": "transicao_95580",
+      "titulo": "MME abre consulta sobre exportação de excedentes de energia solar e eólica",
+      "lead": "MME abre consulta sobre exportação de excedentes de energia solar e eólica",
+      "fonte": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRUFDQkl5QXhtYnBXcS1jSWxqX1ltRW5hT2JWa3VaaERvcjNOdGtpaE9GSXpMcDRQSzdKVm9VOG13MVFiRjktT2tjamxCQlNrNW56MlZPTUNTY1E4LTBvWDZmUWNsN2h2NzVRX1FSLV9DQ0JGYmVJcW9Zb25rRkRITVNPWGVpQXVJb1E?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-22T17:32:18Z",
+      "dominio": "canalsolar.com.br",
+      "tema": "solar"
+    },
+    {
       "id": "mercado-livre_60916",
       "titulo": "CCEE atualiza página da Resposta da Demanda e amplia acesso a informações sobre o programa",
       "lead": "CCEE atualiza página da Resposta da Demanda e amplia acesso a informações sobre o programa",
       "fonte": "CCEE",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTHFlOUpaV2lWdUtjd0JGMFZ6c3h5RE1xVlNhbklxWmhQS1MyclZzMGMyT1F2T2s2eU5CNVFyZ1ZTVVg4Tll1bVRXMHhHNE9aNVQ5VC00VVBReVdodG9DeEVMUTFCeEo4ZGJiWTY3NnowMGxUZk0xX2JxZi1YdWhfWFdtVzVWTHRlNEZIRFFDM1RDQnZCalpGZW9VTmZjcGVXM0JZYThjMG01S0k3aWljN1MtaTZMRi1pcTZOSTgzdmxjMnlr?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-22T17:22:00Z",
       "dominio": "www.ccee.org.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "regulacao_14391",
+      "titulo": "ANEEL informa indisponibilidade do Sistema de Protocolo Digital (SPD) na segunda-feira (28)",
+      "lead": "ANEEL informa indisponibilidade do Sistema de Protocolo Digital (SPD) na segunda-feira (28) Governo Federal",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTEVQRXFNNFI3S3JhYUxfcGdramZGS2gwX09Ld2NyOHM3YkhqbVVNbWlzekdnOUdqQnA4VWlQbGpOMUNiVnBOSXE0NU5xWTFkNVhWUEJNdi1CWDhzRFktOFVlcTYxT3ZjRWh4SzZDX2tGZ2VtcTlIVWV3bkgxcF83dTRucDNkR01WQWlCdVd5aEhGcUpHWDY4UmpwTTZSUk5ERlZTWTYyVXhWUVVjYUVOdkpRRFRiOXVlT09JUHhsTER2bzdOM1ZXMXlIVmxEdXJTS0NSOTM5aXc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-22T15:29:00Z",
+      "dominio": "www.gov.br",
       "tema": "regulacao-institucional"
     },
     {
@@ -75,12 +111,12 @@
       "tema": "baterias-armazenamento"
     },
     {
-      "id": "transicao_24880",
-      "titulo": "Grupo espanhol avança em autoprodução com eólica da Engeform",
-      "lead": "Grupo espanhol avança em autoprodução com eólica da Engeform",
+      "id": "transicao_23920",
+      "titulo": "Grupo espanhol avança em autoprodução com eólica em Pernambuco",
+      "lead": "Grupo espanhol avança em autoprodução com eólica em Pernambuco",
       "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeE1ZcC12emhBOHdMU1lLN0x4a2FkXzFaX3oxVnEzTjFCelRxNjNYN3p0eVFXQ1RoaUpJWTc5dlBZQVQwdmUzb3Rud1p6TnNTam8zYWZiaTJ4WXk1N2Zpd1ItcFVqQ1ZCSHYwTXVuQTU3NEpfS3ZkdnNhd3E0dS1jZHVWT1dsYUg2M1lDRkp2T09abjBnWm9obk1fckYzNl95UGgwLVZZckk2YnZTZXc?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1675116731363-c17d957f3444?w=600&q=70",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN3BNQUd3c21xLW91WU85U2lhcFJDZnQ1R25Rd0tWV2FUUFVsUERMTE1uVkxYekh6ZjBxZmFvc1VxQWhfaEtONldQZE8tTkhOekU5d0VpUV9nd05OTW8tNFA4T2w1RUFKbEI4anhGN3NLMU9fWlRIVkgxR1I4U3gxZjBCWGw5VWVnY3FwSnZOalFrVERRbmtWdHNVTWFDdzY1eUd0ckZVSGtHU2h0dnZSRg?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-21T11:50:52Z",
       "dominio": "megawhat.uol.com.br",
@@ -396,7 +432,7 @@
       "lead": "Setor elétrico está 'muito perto do colapso', diz CEO da Engie",
       "fonte": "MegaWhat",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTjlUMHpGeU9nSFQ2aVQxemVFSzQ2Y0dmSTZGOU95amdiZVE3UGU5VkhTUXJHWDFDcjNlamxMQUc1Wk8teW9FNkJZaEw0aU1lbnhjUWd2Q3JmT3R0NlI4em92c1U0TV9zVnNUWWplS0M4alpGQWRqUnY5Mjk2aFFBLXl6RDRpWVlvOGdlTzY5ZzMxTVhja2tRTDNUVQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1723133371535-1412bc2e412e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-17T11:30:00Z",
       "dominio": "megawhat.uol.com.br",
@@ -713,42 +749,6 @@
       "data": "2026-12-16T03:03:28Z",
       "dominio": "www.tribunadosertao.com.br",
       "tema": "solar"
-    },
-    {
-      "id": "regulacao_57180",
-      "titulo": "ANEEL dá prazo para consumidores regularizarem sistemas à revelia",
-      "lead": "ANEEL dá prazo para consumidores regularizarem sistemas à revelia",
-      "fonte": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WTVFFa2ZLaHBqX2NwWE5qYTl3NWJvY2gweGt6RElUVHFtVW1qVDhkeGd3YWx4UDBwMmpIdUZnYXdvQ2tiUmdUR2RQZEdibUxzOXJNZHdMeVp4NmlYNExia0FSb2xkN0RnUDZ1c0MyU0hVM2c?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604380880002-8aa86df679b5?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-15T20:23:12Z",
-      "dominio": "canalsolar.com.br",
-      "tema": "consumidor-residencial"
-    },
-    {
-      "id": "regulacao_29162",
-      "titulo": "ANEEL abre inscrições para seleção de projetos de inovação e eficiência energética para o Citeenel 2027",
-      "lead": "ANEEL abre inscrições para seleção de projetos de inovação e eficiência energética para o Citeenel 2027 Governo Federal",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUWlkNTMxWnZYblJxTmt0ZWJGaE1PWHM1MXNLMjFXcml3OVFwaFBhS1BfbkUyQ0NhYXpaOERtVnB5LUdPZnpNNWdZRy1HbXJnWnEzZUFXazgxbWNnMm94ZnRaQ1VOZ2tnYm5vMG5YamtEcVRRZzFueENyRndzZUxDdTl6SmV0TG5FVFAxb1RIa2xGYlpwcFZyTHZyR2lSbjVkSUZMVFdyV2l1YnVjYkZDenZyRldmRk9KWmtadnBTSEJvSmpNMkdFSVZZUlI3TUhqZW9BdWUxV2JEVkRaNlMxMS0wbjhVMDhvNnJSZGhn?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-15T19:50:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_69462",
-      "titulo": "Aneel dá aval para ONS iniciar cortes automáticos na GD",
-      "lead": "Aneel dá aval para ONS iniciar cortes automáticos na GD",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQem1rWHh1RlUyZ0tjaFNCWDF2dkxtQkw3WXdHbUZqa2ZILWo2Y3k4UXNZQlc5amRocDBmeXlIYkkzcmkwSDRqeEJYaXpSV0FMSTVhdzNmazlaOEdDRkRkZ1ExOGNfUVZDeEVjbHhPR2o1OU9obl9KYkh6NTR0bjNSMU9kWnEtaTJ4YXhrRGRDankyLWtXYXJqZkRWMGlJOF80dDVQbk95QUpoYlVMSkM3cGlKSXQwOFBVTThONnZvZ1hUdw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-15T19:37:57Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "regulacao-institucional"
     }
   ]
 }

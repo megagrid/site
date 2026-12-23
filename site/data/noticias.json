@@ -1,14 +1,38 @@
 {
-  "updated": "2026-12-22T23:55:20Z",
+  "updated": "2026-12-23T18:21:16Z",
   "total": 60,
   "itens": [
+    {
+      "id": "politica-energetica_49242",
+      "titulo": "Lula confirma Rui Costa no MME; veja quem é o novo ministro",
+      "lead": "Lula confirma Rui Costa no MME; veja quem é o novo ministro",
+      "fonte": "eixos",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkp5ZjVjOUZweF92MU1sWE9KTjZYRFZSdm5ubVNJR1BfblhVRmNIY0Rnc3B1dG5FTkRyQWxvd0JHc2RSODVZZUxhbng0aE03VjlrdGNIUXYxczAtWmVnV3ZvNkgwbkk1Yi1maHVuU0xKRDBWVjdPMk1ESzg1ZjVuTnE4blJXa1NGUUVJbjQ4WFpRcXc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-23T17:22:46Z",
+      "dominio": "eixos.com.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "politica-energetica_24057",
+      "titulo": "Gás do Povo: Governo Federal atualiza preços de referência para 2027",
+      "lead": "Gás do Povo: Governo Federal atualiza preços de referência para 2027",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTkpwY0FreFZpS0hJT0FqVjJfT2ZrYTMzaHgyUGx2QXBkZXJMMkRqSTVlWkpvQ3dZdVR2SHRlU0pxUmhGTWNoRGtIbkdHLUZEWk12WjJ2TnF1TEg3OHFXanlWNXBhT1BBekJ2TE5pbmFrU2VCU0Z2ZGJIbVdiNDRBRUN5N1hQQ1A1YTB0NHh5RnNyY0YzQVMxemRlUjJzUUlDUmYxMzdZVVRfUnQ3Qm9qMGVwWkNqdE1iLUlxSW9KQ1ZYMGp2?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-23T00:38:25Z",
+      "dominio": "www.gov.br",
+      "tema": "precos-mercado"
+    },
     {
       "id": "transicao_75797",
       "titulo": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia",
       "lead": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia",
       "fonte": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZUFFNTNpOFl6M1hUQnhPSXZEVDJpNG4tc01DMVF3b01EeFpTWUNqWDNpaDNKUkdFaUlobFpheXB0LUduYm1teVRCUl9kQW41eVRnVVBlMjNJSlgzbGp4YUdHcDhoV3FNQkxGV0ZYSW52UEp0ZFNVcEMxNmNidWtTMkZEME9GUkhzODlkVTgxdVpkdXNwdnfSAZsBQVVfeXFMT3ZwM2FKUWw0QzRrYWsteTkzeUZOZDFLLWEyTDk4X0JPY2ItWXJNZGlqbC12NEFqVW12M3NQbEk1a2RQMHNvR2sya19wdHdGSzhSY3hwM2I4VW4wSHh4aVNGSlpuVzN3aTV1NDBrNThyeG4yRGtxVW93RWRLTm1LbzV5Q1gzRlA1WnFwSXExZkRTYjRBV1hFaUlBa28?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-22T21:00:00Z",
       "dominio": "www.estadao.com.br",
@@ -20,7 +44,7 @@
       "lead": "Energia solar deve cair 34% no Brasil em 2027, enquanto baterias avançam 68%",
       "fonte": "Times Brasil | CNBC",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1Y3M2pHdkJTQnJGWHNnX1BjMlVsZkpZcW4wcUYydFQwenNLMkk4T3lZYjRvSllPYUJ1TVRVNGxwbjgzNUZCRFNna0tzUjhpbUFBeGZ1SmttTGJMSUh0Sk11YVR6aDl5aGRCSUdabU9ISkdWRVJRZXVxUU5iSURfOGRqOUhPUlVKSl9ZRzRuZXRWU2Nhb2NwQW1TX1lBcVJBREsyVGM1TzRmZ0J2?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-22T17:47:00Z",
       "dominio": "timesbrasil.com.br",
@@ -32,7 +56,7 @@
       "lead": "MME abre consulta sobre exportação de excedentes de energia solar e eólica",
       "fonte": "Canal Solar",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRUFDQkl5QXhtYnBXcS1jSWxqX1ltRW5hT2JWa3VaaERvcjNOdGtpaE9GSXpMcDRQSzdKVm9VOG13MVFiRjktT2tjamxCQlNrNW56MlZPTUNTY1E4LTBvWDZmUWNsN2h2NzVRX1FSLV9DQ0JGYmVJcW9Zb25rRkRITVNPWGVpQXVJb1E?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-22T17:32:18Z",
       "dominio": "canalsolar.com.br",
@@ -87,6 +111,18 @@
       "tema": "baterias-armazenamento"
     },
     {
+      "id": "transicao_87449",
+      "titulo": "Como o SIN se prepara para a chegada das baterias? Diretor-geral do ONS explica",
+      "lead": "Como o SIN se prepara para a chegada das baterias? Diretor-geral do ONS explica",
+      "fonte": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObEdYZjhDaVBua1lrd1lNdGZuTzEyc3o4RldPTzJPSURJanQwaXJBdXEyaWpndnU4clFUbE51QnR0WGJkTGZfVXVINFE3VHNaMXpQS1VhV2c1Q2pSSG1TMU9JOW1ndkhjdU9UNDczTGlvcEYtdS12SjVhS2dmd293N0xLU1BWLTg?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-21T19:28:27Z",
+      "dominio": "canalsolar.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
       "id": "politica-energetica_68396",
       "titulo": "MME encaminha decreto que regulamenta o marco legal das eólicas offshore e destrava primeiras rodadas de cessão no Brasil",
       "lead": "MME encaminha decreto que regulamenta o marco legal das eólicas offshore e destrava primeiras rodadas de cessão no Brasil",
@@ -111,11 +147,11 @@
       "tema": "baterias-armazenamento"
     },
     {
-      "id": "transicao_23920",
-      "titulo": "Grupo espanhol avança em autoprodução com eólica em Pernambuco",
-      "lead": "Grupo espanhol avança em autoprodução com eólica em Pernambuco",
+      "id": "transicao_24772",
+      "titulo": "Grupo espanhol avança em autoprodução com eólica da Engeform",
+      "lead": "Grupo espanhol avança em autoprodução com eólica da Engeform",
       "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN3BNQUd3c21xLW91WU85U2lhcFJDZnQ1R25Rd0tWV2FUUFVsUERMTE1uVkxYekh6ZjBxZmFvc1VxQWhfaEtONldQZE8tTkhOekU5d0VpUV9nd05OTW8tNFA4T2w1RUFKbEI4anhGN3NLMU9fWlRIVkgxR1I4U3gxZjBCWGw5VWVnY3FwSnZOalFrVERRbmtWdHNVTWFDdzY1eUd0ckZVSGtHU2h0dnZSRg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeE1ZcC12emhBOHdMU1lLN0x4a2FkXzFaX3oxVnEzTjFCelRxNjNYN3p0eVFXQ1RoaUpJWTc5dlBZQVQwdmUzb3Rud1p6TnNTam8zYWZiaTJ4WXk1N2Zpd1ItcFVqQ1ZCSHYwTXVuQTU3NEpfS3ZkdnNhd3E0dS1jZHVWT1dsYUg2M1lDRkp2T09abjBnWm9obk1fckYzNl95UGgwLVZZckk2YnZTZXc?oc=5",
       "imagem": "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-21T11:50:52Z",
@@ -432,7 +468,7 @@
       "lead": "Setor elétrico está 'muito perto do colapso', diz CEO da Engie",
       "fonte": "MegaWhat",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTjlUMHpGeU9nSFQ2aVQxemVFSzQ2Y0dmSTZGOU95amdiZVE3UGU5VkhTUXJHWDFDcjNlamxMQUc1Wk8teW9FNkJZaEw0aU1lbnhjUWd2Q3JmT3R0NlI4em92c1U0TV9zVnNUWWplS0M4alpGQWRqUnY5Mjk2aFFBLXl6RDRpWVlvOGdlTzY5ZzMxTVhja2tRTDNUVQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1723133371535-1412bc2e412e?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-17T11:30:00Z",
       "dominio": "megawhat.uol.com.br",
@@ -710,45 +746,6 @@
       "data": "2026-12-16T10:59:00Z",
       "dominio": "www.gov.br",
       "tema": "precos-mercado"
-    },
-    {
-      "id": "regulacao_55242",
-      "titulo": "Concurso Aneel: solicitadas 165 vagas para níveis médio e superior",
-      "lead": "Concurso Aneel: solicitadas 165 vagas para níveis médio e superior",
-      "fonte": "Degrau Cultural",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFdSck5hSGg1dzN6QWluX2JYZVEwejBIcEQ1NWx0eTBHN3lSNVlZMkxZYUN1eG9ydVpnR2NPYzMxWkVCd1RvX25DY0hhVkNFVkVkZ0x0bHRESkJ4d255NlVkSl91MUpEZENKYTQzZVBFcThteUkxaTJvOXFidEZnamtVWjZKZE5UOXRUNUZZbVhNYVdyREp0TU43NXZPTnFiN1FfTUZB?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-16T10:20:00Z",
-      "dominio": "degraucultural.com.br",
-      "tema": "regulacao-institucional",
-      "tambem_em": [
-        "Estratégia Concursos"
-      ]
-    },
-    {
-      "id": "transicao_30576",
-      "titulo": "Bahia amplia protagonismo em projetos de armazenamento de energia",
-      "lead": "Bahia amplia protagonismo em projetos de armazenamento de energia",
-      "fonte": "Folha do Estado da Bahia",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEZpX1dyZWdRUkRkU2dRTDRFQmtnLTVhTFUxdjBURnl3YzFtTUN0dXJkV2JvS1lxWXdsSExuNmlYVzFBNG9wLTY0SENJMlVpbndSTmR3MmhMMi0yZG5FUVZhQ0FrQ3d1cUttanVKTDlhVWtTeVZaWjh2V1ZwRmV3WW1Jdzl5YkdRSnFoTC1xTk5XaXRXSnh1bmItanNSeDJ1TWloOVVuRGZMd1F5ZFB3SS1HZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-16T06:40:46Z",
-      "dominio": "www.jornalfolhadoestado.com",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "regulacao_55401",
-      "titulo": "Aneel dá até junho de 2027 para regularizar ampliações de geração distribuída",
-      "lead": "Aneel dá até junho de 2027 para regularizar ampliações de geração distribuída",
-      "fonte": "Tribuna do Sertão",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNblBHd3JYa3dadGd6MVRrRGlPaEN3aDZlMU83V2h6d3hwQmlWdTNsdVIzMkowWFpVOGpWejVIRWFiSGlYejVuSGtST0NlQ2pYSHBzakFVU1VZdmMtQTktX1FOeDBZeFBjNEhpTHhrbl9hVlR5UVhkaGMxOVVRTE1TVE0zRjhNTVhrSE50dXZKVFo5ZG9MX0FWcmt3ck5TX2NtLUVCTlUwRUVHZV8tdEFhRHNnZmZzUDlJOHFEVWtKVWtnWmlDOV9WbExlRDk5cno1UkVES3ptTQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1723133371535-1412bc2e412e?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-16T03:03:28Z",
-      "dominio": "www.tribunadosertao.com.br",
-      "tema": "solar"
     }
   ]
 }

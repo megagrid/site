@@ -1,14 +1,68 @@
 {
-  "updated": "2026-12-23T18:21:16Z",
+  "updated": "2026-12-23T23:48:00Z",
   "total": 60,
   "itens": [
+    {
+      "id": "tarifas_22268",
+      "titulo": "Conta de luz não terá cobrança adicional em janeiro, divulga ANEEL",
+      "lead": "Conta de luz não terá cobrança adicional em janeiro, divulga ANEEL",
+      "fonte": "Agência iNFRA",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYV9LZ1NJaVFVZ252S3V0bTJKNG1ZdnpwOU5OalpvRFkwZmZNZk5iREVxengxc0J0SkpQQ2tPNDNqNWQ5bzBlZTZDR2VRVGNvQTlKdW1JOGtkRGZSSGU3d24yV1RrSUR1WVdlNGRZbjdfZkNsTFl0ZFJ4Nm80dlhPWjE4aUxtNzBVWFFaY0stYlAzV0k3Y05KTnYyYko?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-23T23:42:17Z",
+      "dominio": "agenciainfra.com",
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "tarifas_29859",
+      "titulo": "Conta de luz terá bandeira verde em janeiro",
+      "lead": "Conta de luz terá bandeira verde em janeiro",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcEJYMkZQbGlXNGFBckNxS1NBTkhPNGE2dGZSRnVjZEEyc0VDUzRzd2YtWTdXNFVsaEZmdnd0X0I4RUtHc0JNdVhMUXBQVU93YkVnbDN4S24yek1hem5tNVpEOXpQa2dyU3F2THNzdUpfY2RQUUFndTY2QTZKbjNXb2tJc19pRV92?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-23T23:25:04Z",
+      "dominio": "megawhat.uol.com.br",
+      "tambem_em": [
+        "GZH",
+        "PORTAL FARRAPO",
+        "G1",
+        "CNN Brasil"
+      ],
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "tarifas_34155",
+      "titulo": "Ano novo começa com bandeira tarifária verde em janeiro",
+      "lead": "Ano novo começa com bandeira tarifária verde em janeiro",
+      "fonte": "Governo Federal",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRzZhN013aExlTGpXU3JZQVE2eTRKc2FjSWxiQkN6bF9DdFhvODlhYW9xdlo1UjJsLUZRNXg2cHJtR0dVWmFwU084NlhEZHpPckpYRzBjVVQ1amFDOUdYakRYNTM1b2ZtS2lQYXNCUlRVTVVOUWR6ZXg5M1g3enBtdGRYNnRtV2tqbmJVMHVrdXFseTBkT2wwdGNyNGNONmxmZVRRVGkwUDZrR3NBVWc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604380880002-8aa86df679b5?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-23T18:19:00Z",
+      "dominio": "www.gov.br",
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "politica-energetica_57001",
+      "titulo": "Lula diz que ainda vai trabalhar com Silveira e atribui troca no MME a “circunstância política”",
+      "lead": "Lula diz que ainda vai trabalhar com Silveira e atribui troca no MME a “circunstância política”",
+      "fonte": "eixos",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSUtyc2JkSmY5NzZjR3o1VlB5VUtnRUZtYmQzcE5rMmVvaUNzaWlQVmc5NDhZTW4yR0dZR0xlWHJOS1BvQk9YdE9EX0RxcUlJU2dUS2NOVFBqVmd3anJzYWNZeHpIeVlNNjRYZFBkQTlhWFNkbnBBUnpVYVNxcDFBejBocEFjc3FZYjhfTnhRLUd4M242WlNrbWxjN1BrTWE4Zkc5em5aT3FMcTd3NWNXRU5UNTlacUp4OHRjd1pjdDN2QQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-23T18:13:56Z",
+      "dominio": "eixos.com.br",
+      "tema": "regulacao-institucional"
+    },
     {
       "id": "politica-energetica_49242",
       "titulo": "Lula confirma Rui Costa no MME; veja quem é o novo ministro",
       "lead": "Lula confirma Rui Costa no MME; veja quem é o novo ministro",
       "fonte": "eixos",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkp5ZjVjOUZweF92MU1sWE9KTjZYRFZSdm5ubVNJR1BfblhVRmNIY0Rnc3B1dG5FTkRyQWxvd0JHc2RSODVZZUxhbng0aE03VjlrdGNIUXYxczAtWmVnV3ZvNkgwbkk1Yi1maHVuU0xKRDBWVjdPMk1ESzg1ZjVuTnE4blJXa1NGUUVJbjQ4WFpRcXc?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-12-23T17:22:46Z",
       "dominio": "eixos.com.br",
@@ -20,7 +74,7 @@
       "lead": "Gás do Povo: Governo Federal atualiza preços de referência para 2027",
       "fonte": "MME",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTkpwY0FreFZpS0hJT0FqVjJfT2ZrYTMzaHgyUGx2QXBkZXJMMkRqSTVlWkpvQ3dZdVR2SHRlU0pxUmhGTWNoRGtIbkdHLUZEWk12WjJ2TnF1TEg3OHFXanlWNXBhT1BBekJ2TE5pbmFrU2VCU0Z2ZGJIbVdiNDRBRUN5N1hQQ1A1YTB0NHh5RnNyY0YzQVMxemRlUjJzUUlDUmYxMzdZVVRfUnQ3Qm9qMGVwWkNqdE1iLUlxSW9KQ1ZYMGp2?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-12-23T00:38:25Z",
       "dominio": "www.gov.br",
@@ -698,54 +752,6 @@
       "data": "2026-12-16T15:39:45Z",
       "dominio": "www.bnamericas.com",
       "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_90562",
-      "titulo": "Aneel estende prazo para regularização de cadastro da Tarifa Social",
-      "lead": "Aneel estende prazo para regularização de cadastro da Tarifa Social",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU2NWWWI0RnctMmJsQ0s1S2d5UXBfdFExbjFvZHk5MFNVTUVqV0xqalhvM2c1Njh2Slp5MTZnaTMyUU9YZ1JFZ2xpYzd5bVhnTHM0cUJHSHdYbWxJZTh0aG4tcnJWZ2YyeF9uUzZUWGRvMl9ONjhhR2xwcmJQS0o5blphT2Z4clRTTTZQMDZkUjRJdXZBLUlkVk1DQnI4VEpPTktabndUWExtczQwRExF?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-16T13:59:25Z",
-      "dominio": "www.poder360.com.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "transicao_14953",
-      "titulo": "Vale do Jequitinhonha atrai R$ 1,5 bilhão em projetos de armazenamento de energia em baterias",
-      "lead": "Vale do Jequitinhonha atrai R$ 1,5 bilhão em projetos de armazenamento de energia em baterias",
-      "fonte": "Estadão Blue Studio",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeXlJWk9vdU9hMjNaZHdPUmpHSlJEWFFEQ3RBU2h5YWtBeWVmU0FFZ18xMVQ4amFLbEFQdXplTUZ2M1NwdF9KUmVTaG9OaDFaLW9ybndkNFJCUFZSZXdJVUZYcV9uY0lpXzBuX25wcTU1ODdGaGdJQmFEajBpSDBRZGVXdi1hTXl4NURwN1RxeXFJVzR5Tjk4UmdhcklHUjVWeTlYakI1WldJVXdHTmpaelNIbUlRX2NLVVowTnQ4QmpwNnV3bkpERmUtcFJ6enZCdFA2cUE0WTIycks4ZEVwVFpFRW1McnhzZ29ZdXhvQjBNYjZGN1o2cnhJSXlvMlh0?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-16T12:39:24Z",
-      "dominio": "bluestudio.estadao.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "regulacao_65988",
-      "titulo": "Aneel prorroga até abril de 2027 prazo para regularização cadastral na Tarifa Social de Energia Elétrica",
-      "lead": "Aneel prorroga até abril de 2027 prazo para regularização cadastral na Tarifa Social de Energia Elétrica",
-      "fonte": "agência eixos",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcU5UcmxjS2pSdm5iaEFyLTVsNGxLUHlmcHpDeEpXWk9Sd3d2V3BpcEJMVUJFMnM2YWU3aDVnNnZZQURIcmh0SzNfb2tyYUJ4SndkamdIWWtEM2Q0b2NyR1BiRnp6dmNsUVlKSUhOWTkwVEFGNjNZa0hYaVQ4MmpZdkFsZGswS05zbVB4MlBmRDBQWFR0Vl9mQ25tcnZBZlNMT2RfVjA1ZjhOMHhONk9TUXUzQjQyYjdzWndaM0Nzbk03THI2b1hLMjA0dnkyOWE1aEtrSE1GUnhJZjA?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-16T11:20:20Z",
-      "dominio": "eixos.com.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_48857",
-      "titulo": "ANEEL define PLD e tarifas de energia de otimização e de serviços ancilares para 2027",
-      "lead": "ANEEL define PLD e tarifas de energia de otimização e de serviços ancilares para 2027 Governo Federal",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV2IyUno1Zi1Ma1FJbjJWVDJoY0YzWlVkajNDZlJPaGpVUkJKWG5JeTF4MEEtUVJBZGxTWlV1QTVnd3VXRlRxNWxudmYxTy1SbHdEQW9WeFhFLXhyRXJ2ZGFVZjZjbXhZam1CbFZzcWQtMDllaXF3RTlNWFg3eUxKRklucWtEYk9pUnJYODVQUzZtYkFqLUEzSDRWVkFDQlpFTzByemF1U1M5eFhiTU5nMUdOQnFFWWRuUjZ6aGdyakIwWWkyMzhSSXNLTS00ckl1cUdiZzd3?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1669399213378-2853e748f217?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-16T10:59:00Z",
-      "dominio": "www.gov.br",
-      "tema": "precos-mercado"
     }
   ]
 }

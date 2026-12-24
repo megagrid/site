@@ -1,48 +1,65 @@
 {
-  "updated": "2026-12-23T23:48:00Z",
+  "updated": "2026-12-24T18:01:22Z",
   "total": 60,
   "itens": [
+    {
+      "id": "transicao_58637",
+      "titulo": "Após estreia das baterias, setor elétrico mira leilão de hidrelétricas reversíveis em 2027",
+      "lead": "Após estreia das baterias, setor elétrico mira leilão de hidrelétricas reversíveis em 2027",
+      "fonte": "eixos",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWwwNHZ0TUxhUDN3b3ZmeE9zeW1SQzBubThsbGRnWVhIcWo2V0E1RFJUWEZEZmJrU1ZTMGdtTkFnNG9ibWxLUzlVaFl1TFZqLUg2TUF5QTFrYUNsaENwZGFtZnVMVzhDR0pYUGFkdDM1Q3dVV3duZ3Z4YlBKQjQyS0ZnU19KQl8zbHVMUGU0cVJSUnRDc3hQR2Zybjk3cWZXNEstc0ZmZjBJRkc0WndzQTVuajBrVXU1SENlYjZEa0RPWVdCRkxZ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-24T15:00:00Z",
+      "dominio": "eixos.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "tarifas_51114",
+      "titulo": "Ano novo começa com bandeira tarifária verde em janeiro",
+      "lead": "Ano novo começa com bandeira tarifária verde em janeiro",
+      "fonte": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1NDRpYjk3Uk43ZmllLXlnYWROdjg4YU12S19OZk51VzNyNjhld2JPa2l4bzlNUlBhMTFxeF9XQ0lXLWZUWWFsLVhUbG5udVVpNk11bXNLX0I4WXBrVEg3WTVWdTlPeWVoVnJVV21VMHRVVEU?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-24T11:38:30Z",
+      "dominio": "canalsolar.com.br",
+      "tambem_em": [
+        "Safra",
+        "Exame",
+        "InfoMoney",
+        "Metrópoles",
+        "Agência Brasil",
+        "UOL Economia",
+        "MegaWhat",
+        "G1",
+        "Governo Federal"
+      ],
+      "tema": "consumidor-residencial"
+    },
     {
       "id": "tarifas_22268",
       "titulo": "Conta de luz não terá cobrança adicional em janeiro, divulga ANEEL",
       "lead": "Conta de luz não terá cobrança adicional em janeiro, divulga ANEEL",
       "fonte": "Agência iNFRA",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYV9LZ1NJaVFVZ252S3V0bTJKNG1ZdnpwOU5OalpvRFkwZmZNZk5iREVxengxc0J0SkpQQ2tPNDNqNWQ5bzBlZTZDR2VRVGNvQTlKdW1JOGtkRGZSSGU3d24yV1RrSUR1WVdlNGRZbjdfZkNsTFl0ZFJ4Nm80dlhPWjE4aUxtNzBVWFFaY0stYlAzV0k3Y05KTnYyYko?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1757146578941-37e7acc595a1?w=600&q=70",
       "editoria": "tarifas",
       "data": "2026-12-23T23:42:17Z",
       "dominio": "agenciainfra.com",
       "tema": "consumidor-residencial"
     },
     {
-      "id": "tarifas_29859",
-      "titulo": "Conta de luz terá bandeira verde em janeiro",
-      "lead": "Conta de luz terá bandeira verde em janeiro",
+      "id": "mercado-livre_90527",
+      "titulo": "Ultragaz é autorizada a importar energia do Paraguai",
+      "lead": "Ultragaz é autorizada a importar energia do Paraguai",
       "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcEJYMkZQbGlXNGFBckNxS1NBTkhPNGE2dGZSRnVjZEEyc0VDUzRzd2YtWTdXNFVsaEZmdnd0X0I4RUtHc0JNdVhMUXBQVU93YkVnbDN4S24yek1hem5tNVpEOXpQa2dyU3F2THNzdUpfY2RQUUFndTY2QTZKbjNXb2tJc19pRV92?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-23T23:25:04Z",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWUR6OURMaUg0QW5oWHhyUFNqR0E4MEVxdExEZTYwZk5VRnc2WU85RXd4TU5ZS0hDSThrMmR5elI0VE00OGdDZkFQQmM1UVpqTlFWUWRnQUZONkdSN3hBZkk0NHQ4eFZqdU9MNlE4NXgtMHRwQ3B6UkEyQWQ2U2tnMGpzYTU0NEVrX3Z6MWJJeG84dVpUSS03elk1SDNKN19rR2xz?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-23T19:01:38Z",
       "dominio": "megawhat.uol.com.br",
-      "tambem_em": [
-        "GZH",
-        "PORTAL FARRAPO",
-        "G1",
-        "CNN Brasil"
-      ],
-      "tema": "consumidor-residencial"
-    },
-    {
-      "id": "tarifas_34155",
-      "titulo": "Ano novo começa com bandeira tarifária verde em janeiro",
-      "lead": "Ano novo começa com bandeira tarifária verde em janeiro",
-      "fonte": "Governo Federal",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRzZhN013aExlTGpXU3JZQVE2eTRKc2FjSWxiQkN6bF9DdFhvODlhYW9xdlo1UjJsLUZRNXg2cHJtR0dVWmFwU084NlhEZHpPckpYRzBjVVQ1amFDOUdYakRYNTM1b2ZtS2lQYXNCUlRVTVVOUWR6ZXg5M1g3enBtdGRYNnRtV2tqbmJVMHVrdXFseTBkT2wwdGNyNGNONmxmZVRRVGkwUDZrR3NBVWc?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604380880002-8aa86df679b5?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-23T18:19:00Z",
-      "dominio": "www.gov.br",
-      "tema": "consumidor-residencial"
+      "tema": "precos-mercado"
     },
     {
       "id": "politica-energetica_57001",
@@ -739,18 +756,6 @@
       "editoria": "regulacao",
       "data": "2026-12-16T16:17:00Z",
       "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "mercado-livre_43955",
-      "titulo": "Honduras acelera leilão de 600MW com seca pressionando oferta de energia",
-      "lead": "Honduras acelera leilão de 600MW com seca pressionando oferta de energia",
-      "fonte": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeUdTYlh5elhUUlRMYjIydUZqcDZNU0lwZVpJR0ROY0VISGJHOEJYSUNnNHgzN3FDOVJhOGg3TzhVNE1UTmM5a1dYSGtDWVNoODZ0WlhKQTl5Q2c4NmFlOTB4N0o4WEhJMF82aG1fa1FZVkExOU84SXU4alBrMmtiRTBGdG5fbk1BcjBJR0RpSTRvV0ZlbEhHSFJGMUJfQnJzb1RTd0lfcERkYUU0NlJlRQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-16T15:39:45Z",
-      "dominio": "www.bnamericas.com",
       "tema": "regulacao-institucional"
     }
   ]

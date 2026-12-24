@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-24T18:01:22Z",
+  "updated": "2026-12-24T23:40:06Z",
   "total": 60,
   "itens": [
+    {
+      "id": "tarifas_54140",
+      "titulo": "A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde nas contas de energia elétrica em janeiro de 2027. Com isso, os consumidores não terão acréscimo na fatura relacionado ao sistema de bandeiras. A decisão foi tomada pelo",
+      "lead": "A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde nas contas de energia elétrica em janeiro de 2027. Com isso, os consumidores não terão acréscimo na fatura relacionado ao sistema de bandeiras. A decisão foi tomada pelo",
+      "fonte": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1obzVINlJCZVlDRk10Y0NWSmdWekJnUkx6anJnMmc3X3VjOTdPNUluN254WE96WUhxTmR4dlY3Wm83V2FGN2tQWXNnYjhxS2VLT2c?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-24T18:00:09Z",
+      "dominio": "www.instagram.com",
+      "tema": "consumidor-residencial"
+    },
     {
       "id": "transicao_58637",
       "titulo": "Após estreia das baterias, setor elétrico mira leilão de hidrelétricas reversíveis em 2027",
@@ -20,19 +32,12 @@
       "lead": "Ano novo começa com bandeira tarifária verde em janeiro",
       "fonte": "Canal Solar",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1NDRpYjk3Uk43ZmllLXlnYWROdjg4YU12S19OZk51VzNyNjhld2JPa2l4bzlNUlBhMTFxeF9XQ0lXLWZUWWFsLVhUbG5udVVpNk11bXNLX0I4WXBrVEg3WTVWdTlPeWVoVnJVV21VMHRVVEU?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1762115106003-30a83b29f609?w=600&q=70",
       "editoria": "tarifas",
       "data": "2026-12-24T11:38:30Z",
       "dominio": "canalsolar.com.br",
       "tambem_em": [
         "Safra",
-        "Exame",
-        "InfoMoney",
-        "Metrópoles",
-        "Agência Brasil",
-        "UOL Economia",
-        "MegaWhat",
-        "G1",
         "Governo Federal"
       ],
       "tema": "consumidor-residencial"
@@ -47,7 +52,27 @@
       "editoria": "tarifas",
       "data": "2026-12-23T23:42:17Z",
       "dominio": "agenciainfra.com",
-      "tema": "consumidor-residencial"
+      "tema": "consumidor-residencial",
+      "tambem_em": [
+        "Exame",
+        "Agência Brasil",
+        "InfoMoney",
+        "Metrópoles",
+        "UOL Economia",
+        "G1"
+      ]
+    },
+    {
+      "id": "politica-energetica_79593",
+      "titulo": "CMSE aprova medidas para ampliar a contribuição das UHEs Itaipu Binacional e Belo Monte à segurança energética do país",
+      "lead": "CMSE aprova medidas para ampliar a contribuição das UHEs Itaipu Binacional e Belo Monte à segurança energética do país",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZGZGd09faVNvSFlGTzlMRlh6WlBta1RJeVlzYmRRMUZ4MUJxQmxZUi1wSUVoN1BZclhtaHkyV0hJNFpQNUp3dzdndndVWDVmUzRIMUFIel96MDhkVlFtSVBuYVIyNzIzZHBvcEVoa2tDX2xZelUzcXNWQzU5aE9PX2dNRURFVXpDSERhYnpVVWdJQjBCb0V4aWE3aVlFNUp1RUUxQUFHX2h2bnNBeWdXVUp0Y3JWWGtZUGZTTGtpWGlmcUV1Xy1GM1pxVXdpWmdNZHQ4UnQwT2tvTW1ocnNscG80ZWdpS0F1cWhWb0xHcEVvbWhmaVN0ZXVjVG9RSlJkcUpUWWNhWHc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1772411650728-7c0ec207afb2?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-23T20:05:28Z",
+      "dominio": "www.gov.br",
+      "tema": "hidreletrica-reservatorio"
     },
     {
       "id": "mercado-livre_90527",
@@ -180,6 +205,18 @@
       "data": "2026-12-22T10:06:40Z",
       "dominio": "exame.com",
       "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "transicao_24329",
+      "titulo": "MME encaminha decreto para viabilizar primeiras ofertas de áreas de eólicas offshore",
+      "lead": "MME encaminha decreto para viabilizar primeiras ofertas de áreas de eólicas offshore",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdkJjV2FFbUdZSEFRZkRnTUc2eWhzM0hULS1ycDQ5dkJwZlpxLUhUZ0lKZXlmUWZkSldTYVdabXhZUE9vUmpsdVNFMlp6WHFTb2ZNb1pndXNPVFNQa2FJbnJFallRekl0elAzYjhDR3J5THNIWTFPWTZ6TVdaMVczcWhBZHFZRlhody1xdUlmMUhYYlYxMG9hUXhaN2V0V2t4enowMUZ6eUxTbVpDQUVoeUh4anpmbzhtR0hqS25rZVRaVmxSeDMzQTJPLWE2Zw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1548337138-e87d889cc369?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-21T19:50:48Z",
+      "dominio": "megawhat.uol.com.br",
+      "tema": "eolica"
     },
     {
       "id": "transicao_87449",
@@ -721,42 +758,6 @@
       "data": "2026-12-16T21:18:03Z",
       "dominio": "megawhat.uol.com.br",
       "tema": "precos-mercado"
-    },
-    {
-      "id": "politica-energetica_84688",
-      "titulo": "Brasil avança na estruturação do mercado de combustível sustentável para a aviação",
-      "lead": "Brasil avança na estruturação do mercado de combustível sustentável para a aviação",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSFNPZ0ZOTWxPc01yb0JQLUpPaHBsNmZxbmw0eHBCcHZvNm1xcXdJekxBUnR3MlZoTFNKY200bDNhUmdyenVQUkR0TjhCLUtUemQwSVdqZ01uUmRYUmFVUms0UHZ6dDduNWFPdzRVYUI2Qm55WjJBV1g5Z1RobzVMUG5qMU5FNzNiNFRqS1J1THhra0NWOWEwMUxZR19NRnloSVhiZnB3bkMyZWxwYThyVzhDTmktaDQ2eWNBdEdndW5TU1pDb1R3eEhtd1NKREdvak5RYXdkb2g?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1516937941344-00b4e0337589?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-16T18:40:30Z",
-      "dominio": "www.gov.br",
-      "tema": "termica-gas"
-    },
-    {
-      "id": "regulacao_97363",
-      "titulo": "ANEEL aprova redução de 27,7% na tarifa de repasse de Itaipu para 2027",
-      "lead": "ANEEL aprova redução de 27,7% na tarifa de repasse de Itaipu para 2027 Governo Federal",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2lvMTJtNDdTbkJFTUk3azVrQzVVVTZ2bnNRbFFzMTJYUUJKMGxsS3ZTck0wRlJoWjdncEJ2cUZuYjhKdkVTZTFtTUVJcTF3VmxBN01HYXV4aGl2a0doc1UzMDM5RVVYMFRBYXpzd0VpZ3JXRFJoTnQ1OXJzNmtLejhOdklSUFJlcWU4LXpmMjI0Y3BpNGthSGpQWWtRdjdaVmc1ZXFSampwdXVhNTB5czdDeFJFelh1b0lWdUdNcy0?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-16T16:24:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_11140",
-      "titulo": "Orçamento da CDE 2027, de R$ 56,4 bilhões, é aprovado pela ANEEL",
-      "lead": "Orçamento da CDE 2027, de R$ 56,4 bilhões, é aprovado pela ANEEL Governo Federal",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWc0LWxMU3dVeGNSR2JMU0xVQlUwUVdQVmJPWnRNd0pNc2wtRFRmR0E3YlBDQ2VzS0dYTjF3Wms3OVVPRnJxeWZPZlotWm1ZZW5YNHNjVzdqczRYMXI1M0dhMGlrWWdta25NS0NEaXpwOEl3QTJfdFlEZXlZV012VGdEUjM4N1NJRmlDRzhOQWg1Tng5cFg5SnlPVi1WZklpTXJyaDJQNHlwMl82V210Q213clctUQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-16T16:17:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-25T18:00:54Z",
+  "updated": "2026-12-25T23:29:42Z",
   "total": 60,
   "itens": [
     {
       "id": "dado-2026-12-25",
-      "titulo": "Reservatórios do SIN em 61,4% e PLD estável a R$ 57,31 no Sudeste/CO",
-      "lead": "PLD SE/CO a R$ 57,31/MWh · reservatórios em 61,4% · bandeira verde. Leitura diária do Megagrid sobre os dados abertos de CCEE, ONS e ANEEL.",
+      "titulo": "Reservatórios do SIN em 61,6% e PLD estável a R$ 57,31 no Sudeste/CO",
+      "lead": "PLD SE/CO a R$ 57,31/MWh · reservatórios em 61,6% · bandeira verde. Leitura diária do Megagrid sobre os dados abertos de CCEE, ONS e ANEEL.",
       "fonte": "Megagrid Dados",
       "url": "https://megagrid.com.br/#precos",
       "imagem": "https://images.unsplash.com/photo-1705747894609-6a7d17a8cfb7?w=600&q=70",
       "editoria": "mercado-livre",
-      "data": "2026-12-25T18:00:54Z",
+      "data": "2026-12-25T23:29:42Z",
       "tema": "hidreletrica-reservatorio"
     },
     {
@@ -48,14 +48,13 @@
       "data": "2026-12-24T11:38:30Z",
       "dominio": "canalsolar.com.br",
       "tambem_em": [
-        "BNews RN",
         "Brasil 61",
         "Movimento Econômico",
-        "ANEEL",
+        "Exame",
         "Agência Gov",
         "Metrópoles",
         "UOL Economia",
-        "Agência iNFRA",
+        "ANEEL",
         "G1"
       ],
       "tema": "consumidor-residencial"
@@ -71,6 +70,18 @@
       "data": "2026-12-23T20:05:28Z",
       "dominio": "www.gov.br",
       "tema": "hidreletrica-reservatorio"
+    },
+    {
+      "id": "tarifas_63699",
+      "titulo": "Conta de luz não terá cobrança adicional em janeiro, divulga ANEEL",
+      "lead": "Conta de luz não terá cobrança adicional em janeiro, divulga ANEEL",
+      "fonte": "Agência iNFRA",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYV9LZ1NJaVFVZ252S3V0bTJKNG1ZdnpwOU5OalpvRFkwZmZNZk5iREVxengxc0J0SkpQQ2tPNDNqNWQ5bzBlZTZDR2VRVGNvQTlKdW1JOGtkRGZSSGU3d24yV1RrSUR1WVdlNGRZbjdfZkNsTFl0ZFJ4Nm80dlhPWjE4aUxtNzBVWFFaY0stYlAzV0k3Y05KTnYyYko?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-23T19:40:00Z",
+      "dominio": "agenciainfra.com",
+      "tema": "consumidor-residencial"
     },
     {
       "id": "mercado-livre_90527",
@@ -744,18 +755,6 @@
       "data": "2026-12-16T21:25:11Z",
       "dominio": "megawhat.uol.com.br",
       "tema": "regulacao-institucional"
-    },
-    {
-      "id": "mercado-livre_96033",
-      "titulo": "Thopen segue em operação balanceada sem flexibilização de restrições",
-      "lead": "Thopen segue em operação balanceada sem flexibilização de restrições",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV3pqMGF4Yk9Va2tPNGNNSTNDZ3NjMDF4cXdvVHNKVkRUMFRzdjVjWmVLRUZtYVNLcVlsYVNoSm5NRElWX2RKOXM4SEVzNWR3WXFxeUQ3dHA4OUxLY3VudjhSazI4czBDT1VZdEo5WF9iNjV5alhUYUs4NkVIM1JMSl9CaHFJb3JBajBWMDhVSUU0eTZ2VzF5RGdEUy1MZWRHdW56d2g1NEdWbDJvTkdUR2tjeHd5YU0?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-16T21:18:03Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "precos-mercado"
     }
   ]
 }

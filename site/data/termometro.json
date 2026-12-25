@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-25T18:00:47Z",
+  "updated": "2026-12-25T23:29:36Z",
   "score": 30,
   "nivel": "normal",
   "nivel_desc": "Mercado em equilíbrio",
   "componentes": {
     "ear": {
       "peso": 35,
-      "valor": 61.4,
-      "score": 39
+      "valor": 61.6,
+      "score": 38
     },
     "ena": {
       "peso": 25,

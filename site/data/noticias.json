@@ -1,20 +1,45 @@
 {
-  "updated": "2026-12-26T17:04:08Z",
+  "updated": "2026-12-26T22:55:21Z",
   "total": 60,
   "itens": [
     {
-      "id": "tarifas_73218",
-      "titulo": "Brasileiros começam 2027 sem cobrança extra na conta de luz",
-      "lead": "Brasileiros começam 2027 sem cobrança extra na conta de luz",
-      "fonte": "VG Notícias",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjhHLTJNU3dqZlJCNmcyWVRLZVJ5SDVtRFFGb0F3Qm11TVR6YW1ua1VzVmlSM19YeFBtR21UZUdRSFNINDRjMWl2QmhfQUdld0NNX3UwTEgwNDk0UHlaYW9kTW03Vnk0YXhQZWNRd3VSOHBWNTNJNlBXUUFyVThqR1NkZm5jSEFzT2xuaXhJTjBoVlVmbVBIdDhSREdkdlhJZWRvTkdEZw?oc=5",
+      "id": "tarifas_95753",
+      "titulo": "Conta de luz começa 2027 sem cobrança extra com bandeira verde em janeiro",
+      "lead": "Conta de luz começa 2027 sem cobrança extra com bandeira verde em janeiro",
+      "fonte": "JD1 Notícias",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeG1KWEhaQVJnZ1k1NXpEZVRhc2RVRmw3dUtKU2JCZTlaVGdnQ2s1U2Q0SnU5N2NDMkZuLTZJTTFmNHljak1ISF91bGJUbWhUbzB2SWVzWjE1UmFaT0MxZzMwQ1IteW5tTkphdXlRY1k0ZFY0cUI0U0ozYjBWNUpLSWlIeDVESHFzWWtWVUdaVTltMHA1TVpfTkVuRVpJSjFmUXRpdkc5VkhwT2dfb0x2b01KSVgySmRPTVRueFozWW9EajEx?oc=5",
       "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
       "editoria": "tarifas",
-      "data": "2026-12-26T13:51:00Z",
-      "dominio": "www.vgnoticias.com.br",
+      "data": "2026-12-26T19:56:00Z",
+      "dominio": "www.jd1noticias.com",
       "tambem_em": [
-        "Jornal de Pomerode"
+        "HoraMS",
+        "VG Notícias"
       ],
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "transicao_30081",
+      "titulo": "Como funcionará sistema de baterias de energia do tamanho de dois campos de futebol no Ceará?",
+      "lead": "Como funcionará sistema de baterias de energia do tamanho de dois campos de futebol no Ceará?",
+      "fonte": "Diário do Nordeste",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNVVQ4NjhWMVdEUTFXT1A3UTVwdnBQbWN2UWZQbjBFWllBQkFZOHA0TkgtOXpaX2FFSE1yLWxiYXhRWkVPWHRCY0FpQkFDczFDWDM3VHY3Wlp4ZDV5TVZ2cFF6eUdoelBxQU1GcmNJTlNZazJoeUYtQmpQNHhuajI0TzRQX3NZbGVwa3YtUGZGLWRaTEF0U2M5am1kNXY4bnVDVV9ZRFRtQ1E3dXhxV3g2d1NsQUIwVnJ2TzF6dDg2MENWZG5sYXE2NGlLOTZ1RUxNMHZFa0tRam9VVGV5WnJxTmRoMFRHekhMWlMyUXpuV3psUXEybFZnNzlmMDZ6cnVVd3U4MHVoUnN2a00?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-26T19:00:00Z",
+      "dominio": "diariodonordeste.verdesmares.com.br",
+      "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "tarifas_32431",
+      "titulo": "Bandeira Tarifária Verde segue em vigor no mês de janeiro sem custos nas contas dos brasileiros",
+      "lead": "Bandeira Tarifária Verde segue em vigor no mês de janeiro sem custos nas contas dos brasileiros",
+      "fonte": "A Notícia do Ceará",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN29UVklRUFoyYTlhdm5kOWJRbDZNUVFna2ExUWZKT3k3Y1pyUGhsSWpxNnVhTGVqSzFIZDk5dHUxZncwU2NHSVQ3ZjZtVzgwTTloRXExcnlnN3RUc2xhOUZOVXRCQkJKQ1daTEg3Z3lDMUU2aEFXMWx6N2hJV2liWEtmT1FTOGd5OGFHeDN3RUFhc3I5T2Q1RmJDNXZFTUFuTFpXc1Jrc1NXeER3WGR0djdFR2xZU3V1WVRnVGJ3SDc2THVBT2c?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1757146578941-37e7acc595a1?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-26T17:08:42Z",
+      "dominio": "anoticiadoceara.com.br",
       "tema": "consumidor-residencial"
     },
     {
@@ -23,7 +48,7 @@
       "lead": "A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde nas contas de energia elétrica em janeiro de 2027. Com isso, os consumidores não terão acréscimo na fatura relacionado ao sistema de bandeiras. A decisão foi tomada pelo",
       "fonte": "Instagram",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1obzVINlJCZVlDRk10Y0NWSmdWekJnUkx6anJnMmc3X3VjOTdPNUluN254WE96WUhxTmR4dlY3Wm83V2FGN2tQWXNnYjhxS2VLT2c?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
       "editoria": "tarifas",
       "data": "2026-12-24T18:00:09Z",
       "dominio": "www.instagram.com",
@@ -143,6 +168,18 @@
       "data": "2026-12-23T17:22:46Z",
       "dominio": "eixos.com.br",
       "tema": "regulacao-institucional"
+    },
+    {
+      "id": "transicao_54430",
+      "titulo": "Cinco transformações no setor elétrico brasileiro em 2027",
+      "lead": "Cinco transformações no setor elétrico brasileiro em 2027",
+      "fonte": "Além da Energia",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWXhMNDdwTHh3Z256bXZabDFWZTZyemZGNkhWQ01pSkhkalFCcmhqeVByVndUQ1ZFdFhDby1vT0lFRFFvZl9BYnprSlgyWGkzd0psdmM0NmwtMWU1VjV0TkhKVGlza05MRUhENzgyU0c5a3hfRlFOX015ZDN6VjNBSTBaMXRCZ1FPZ3JjclRJWlBGOEpEc2cyOFV2RTRqdw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1629726797843-618688139f5a?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-23T10:00:49Z",
+      "dominio": "www.alemdaenergia.engie.com.br",
+      "tema": "solar"
     },
     {
       "id": "politica-energetica_24057",
@@ -714,48 +751,6 @@
       "data": "2026-12-16T23:31:24Z",
       "dominio": "www.gov.br",
       "tema": "solar"
-    },
-    {
-      "id": "politica-energetica_42482",
-      "titulo": "CMSE aprova metodologia e orientações sobre aversão ao risco dos modelos computacionais do setor elétrico",
-      "lead": "CMSE aprova metodologia e orientações sobre aversão ao risco dos modelos computacionais do setor elétrico GOV.BR",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRjAwMGN1cTRWZ3BNNjY3a1JpS3Mxakl4cXVFVUxLOG9VRU1zdFdvcGQtNEZIWGhVQTFMc21ZemxzTXN0dVdTSlJKRVBENDFjRzJmbUltNnlZbEJyLWFFQkN2VXlfT0VZdm5pbkIxaUdyZnBvSlljSnI2U3ZqcDNVdWZkTlFNX25sczRiUDY5Vy0zVTExRzBxWndnTWh2bDl2WXF1dlJNRURRczZjeE9UcWhsN2VtQkplTUlRNFRuX1ZDUjI3YkhqRTVjVGxLZTA5TG14MGJBZ3pCRDRKOG05aUg3YUh2djYzaWtsX2oxVHJKcl9lbjBB?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-16T23:25:28Z",
-      "dominio": "www.gov.br",
-      "tambem_em": [
-        "MME"
-      ],
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "tarifas_46628",
-      "titulo": "Principal encargo na conta de luz irá a R$ 56,4 bi em 2027, mas terá teto",
-      "lead": "Principal encargo na conta de luz irá a R$ 56,4 bi em 2027, mas terá teto",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYkVSazBoXzhxZ3dRUVJBNDFMcXdaNU5xLUJ5SWNLMkNCcXgxN05LVmZQLWMtdkFya2RKeVBIcnBORTQ3dWg3YjJocUU1NUNOcm9NczROUUl4S05KNG1VRFhYeGliQU9ZWG1TcmpXWHVVTnFMUm5aWVhUdk1lVzFlLUlnd1RtSlB2T3ExX3I5M1M0azYtMUd4QWVtLW9aQVpVWUw0SjFtaGlHejctZWlDQkY0em9HUWVN?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1652715648725-c84d5035e9a2?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-16T22:29:11Z",
-      "dominio": "economia.uol.com.br",
-      "tambem_em": [
-        "Portal do Holanda"
-      ],
-      "tema": "consumidor-residencial"
-    },
-    {
-      "id": "transicao_32263",
-      "titulo": "O Brasil almeja mais após licitar 3 GW de sistemas de armazenamento de energia em baterias (BESS), e o setor insiste em \"leilões de armazenamento todos os anos\".",
-      "lead": "O Brasil almeja mais após licitar 3 GW de sistemas de armazenamento de energia em baterias (BESS), e o setor insiste em \"leilões de armazenamento todos os anos\".",
-      "fonte": "Energía Estratégica",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQkNpbUxWLU5KNEt6WG12QWN6OElvZ0RTRnpiTkctYjJ4cHJiZVpvbm1lVTNkR3Jyay1QOWZrNHNzblZ6Z0NaRFJCczJlNHNTQTNIQ2taWjBtLUtCd2t4QmpqNU14N3c2NUJpRGFfdVBmU3hqTHFvdzBUbTFabnMwQm91OEdIMTZsc1ppOEcwRUhBbGx6YUNHNGktblRHNmtIalZ4ak5Yc21mVlRoeXpKRHhJdk9Wb04zMnQyMlU4WGVOd1Jtaml0UkxtMmd1bGhlbDRhUUZkNGR4WDhQNldxc285OHduZExlTVE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-16T21:55:59Z",
-      "dominio": "www.energiaestrategica.com",
-      "tema": "baterias-armazenamento"
     }
   ]
 }

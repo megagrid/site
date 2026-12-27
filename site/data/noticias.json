@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-27T17:36:07Z",
+  "updated": "2026-12-27T23:04:28Z",
   "total": 60,
   "itens": [
+    {
+      "id": "transicao_77477",
+      "titulo": "Balanço 2026: setor solar avança em baterias, mas vê importação de módulos recuar mais de 40%",
+      "lead": "Balanço 2026: setor solar avança em baterias, mas vê importação de módulos recuar mais de 40%",
+      "fonte": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ic0lMUUNEWlpzOUlPVzkwOG5WbXFiQUhEOHpUb2dMaEhyRDYtcUNtblFWU1V2X3ZCT1lZZGpMenNuTTZvMTVBTFRzcEVoejdOSmQ0S3FnbDMtS3diOWFNd2RSNi0yOWNnQmRjUWlTOA?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-27T20:00:32Z",
+      "dominio": "canalsolar.com.br",
+      "tema": "solar"
+    },
     {
       "id": "tarifas_39029",
       "titulo": "Conta de luz começa 2027 com bandeira verde e sem cobrança extra",
@@ -19,12 +31,24 @@
       "tema": "consumidor-residencial"
     },
     {
+      "id": "tarifas_63593",
+      "titulo": "Conta de luz: Aneel mantém bandeira tarifária verde em janeiro",
+      "lead": "Conta de luz: Aneel mantém bandeira tarifária verde em janeiro",
+      "fonte": "BETIM ONLINE",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaC1hSXl2eGVidUJUVkI0cEV0V0lIQUNNV2JjSEhRNXBVQmhKTFFHaDg1S05VSURIaDRxTVlmSWxIRElxbmdWZ1ZxNktqOFRWRHczQmpFbXAzWlY2MEl2amNBX3ZoVGt5SG1scXBlaFFpM2VZc0JERXhkMGpCSmpEMDFoTG1YSjFQcWFPMXhhQ0NuXzY2SjBCb3c5ZW9lMmd0R3NYNVg3empTX1ZD?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1762115106003-30a83b29f609?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-27T09:00:48Z",
+      "dominio": "www.betimonline.com",
+      "tema": "consumidor-residencial"
+    },
+    {
       "id": "transicao_30081",
       "titulo": "Como funcionará sistema de baterias de energia do tamanho de dois campos de futebol no Ceará?",
       "lead": "Como funcionará sistema de baterias de energia do tamanho de dois campos de futebol no Ceará?",
       "fonte": "Diário do Nordeste",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNVVQ4NjhWMVdEUTFXT1A3UTVwdnBQbWN2UWZQbjBFWllBQkFZOHA0TkgtOXpaX2FFSE1yLWxiYXhRWkVPWHRCY0FpQkFDczFDWDM3VHY3Wlp4ZDV5TVZ2cFF6eUdoelBxQU1GcmNJTlNZazJoeUYtQmpQNHhuajI0TzRQX3NZbGVwa3YtUGZGLWRaTEF0U2M5am1kNXY4bnVDVV9ZRFRtQ1E3dXhxV3g2d1NsQUIwVnJ2TzF6dDg2MENWZG5sYXE2NGlLOTZ1RUxNMHZFa0tRam9VVGV5WnJxTmRoMFRHekhMWlMyUXpuV3psUXEybFZnNzlmMDZ6cnVVd3U4MHVoUnN2a00?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-26T19:00:00Z",
       "dominio": "diariodonordeste.verdesmares.com.br",
@@ -93,6 +117,7 @@
       "dominio": "www.metropoles.com",
       "tambem_em": [
         "Agência Brasil",
+        "UOL Economia",
         "GZH",
         "G1"
       ],
@@ -728,30 +753,6 @@
       "data": "2026-12-17T01:28:00Z",
       "dominio": "www.camara.leg.br",
       "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_31468",
-      "titulo": "Agência confirma multas no total de R$ 20 milhões a 62 usinas eólicas e solares",
-      "lead": "Agência confirma multas no total de R$ 20 milhões a 62 usinas eólicas e solares Governo Federal",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOWdTQVd3aE1SUlJvZ1pDakdQRERJSmlKdE5kaEx4NUZDR0ZFV2ZDWDFRMGRSX1hKaE5jRURRd3JPWnhUS3lSWGJialBVanIyZXRMeE5iTlluc3U2aG1UWGhUWkJ1cGdZRm1ucGtCTi1TdDZWYnI2a2hFMEFEMk9YRVFWTk9oa0pidTRyTWJMMVhoUkJoa3h3enhxUV9XQzVOcEdrVWF1WHlQdU1jLUI1RUNScjNNY21KNlRwVzBrYU5wTFozc1pPdzFLRVk?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1521618755572-156ae0cdd74d?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-16T23:31:24Z",
-      "dominio": "www.gov.br",
-      "tema": "solar"
-    },
-    {
-      "id": "regulacao_63440",
-      "titulo": "Aneel prorroga até abril de 2027 prazo para regularização cadastral na Tarifa Social de Energia Elétrica",
-      "lead": "Aneel prorroga até abril de 2027 prazo para regularização cadastral na Tarifa Social de Energia Elétrica",
-      "fonte": "eixos",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcU5UcmxjS2pSdm5iaEFyLTVsNGxLUHlmcHpDeEpXWk9Sd3d2V3BpcEJMVUJFMnM2YWU3aDVnNnZZQURIcmh0SzNfb2tyYUJ4SndkamdIWWtEM2Q0b2NyR1BiRnp6dmNsUVlKSUhOWTkwVEFGNjNZa0hYaVQ4MmpZdkFsZGswS05zbVB4MlBmRDBQWFR0Vl9mQ25tcnZBZlNMT2RfVjA1ZjhOMHhONk9TUXUzQjQyYjdzWndaM0Nzbk03THI2b1hLMjA0dnkyOWE1aEtrSE1GUnhJZjA?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-16T11:20:20Z",
-      "dominio": "eixos.com.br",
-      "tema": "regulacao-institucional"
     }
   ]
 }

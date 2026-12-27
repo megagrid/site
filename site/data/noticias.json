@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-26T22:55:21Z",
+  "updated": "2026-12-27T17:36:07Z",
   "total": 60,
   "itens": [
     {
-      "id": "tarifas_95753",
-      "titulo": "Conta de luz começa 2027 sem cobrança extra com bandeira verde em janeiro",
-      "lead": "Conta de luz começa 2027 sem cobrança extra com bandeira verde em janeiro",
-      "fonte": "JD1 Notícias",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeG1KWEhaQVJnZ1k1NXpEZVRhc2RVRmw3dUtKU2JCZTlaVGdnQ2s1U2Q0SnU5N2NDMkZuLTZJTTFmNHljak1ISF91bGJUbWhUbzB2SWVzWjE1UmFaT0MxZzMwQ1IteW5tTkphdXlRY1k0ZFY0cUI0U0ozYjBWNUpLSWlIeDVESHFzWWtWVUdaVTltMHA1TVpfTkVuRVpJSjFmUXRpdkc5VkhwT2dfb0x2b01KSVgySmRPTVRueFozWW9EajEx?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
+      "id": "tarifas_39029",
+      "titulo": "Conta de luz começa 2027 com bandeira verde e sem cobrança extra",
+      "lead": "Conta de luz começa 2027 com bandeira verde e sem cobrança extra",
+      "fonte": "Sinal News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVC1KV2hwcVk2ZTB1TWhGYXZBNmdHa2RzbGpCN2ZTdlJlTElVbXRoQmsycWlBVGJaY0R1ZlpmNndwSXhOa1JMbHl1eFpYQVA1WHJVdVQ1d3BHaEtMNHMxcThONHlCQUFnNFlmNS1hS3E3dG8xYXE4VzRyVnBPM1JEN3pwUWpvZ0oxaHBXTnJPNDlFSGpR?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
       "editoria": "tarifas",
-      "data": "2026-12-26T19:56:00Z",
-      "dominio": "www.jd1noticias.com",
+      "data": "2026-12-27T15:09:01Z",
+      "dominio": "sinalnews.com.br",
       "tambem_em": [
-        "HoraMS",
-        "VG Notícias"
+        "BETIM ONLINE",
+        "JD1 Notícias"
       ],
       "tema": "consumidor-residencial"
     },
@@ -92,21 +92,10 @@
       "data": "2026-12-24T02:19:00Z",
       "dominio": "www.metropoles.com",
       "tambem_em": [
-        "UOL Economia",
+        "Agência Brasil",
+        "GZH",
         "G1"
       ],
-      "tema": "consumidor-residencial"
-    },
-    {
-      "id": "tarifas_69623",
-      "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-      "lead": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMVl1SXF5VHdUcXJtd0JNNUIySlJFdE9xQndaRHJndDMyNElsM3NUaklRTlAxUGNUWDFFT0hvWUVrYWxBMDVvOXhZVE1OdjZHQlNXWlo1V2JGQS1oRTJVRzBXVl9acnROSmhfU293dU16ZHQ1dWszTU53T2doUGl0ZU56QXZUaGFFOTF0MG1qUDZtWWZIZHJXbDd5dzh1NkRnOXFHZUFqY2M0UVNRREhNaVV0dEF2Smx6NlB3VjZaMDRvZWFi?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1555009784-ae7e7d1b97aa?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-24T00:56:00Z",
-      "dominio": "agenciabrasil.ebc.com.br",
       "tema": "consumidor-residencial"
     },
     {
@@ -751,6 +740,18 @@
       "data": "2026-12-16T23:31:24Z",
       "dominio": "www.gov.br",
       "tema": "solar"
+    },
+    {
+      "id": "regulacao_63440",
+      "titulo": "Aneel prorroga até abril de 2027 prazo para regularização cadastral na Tarifa Social de Energia Elétrica",
+      "lead": "Aneel prorroga até abril de 2027 prazo para regularização cadastral na Tarifa Social de Energia Elétrica",
+      "fonte": "eixos",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcU5UcmxjS2pSdm5iaEFyLTVsNGxLUHlmcHpDeEpXWk9Sd3d2V3BpcEJMVUJFMnM2YWU3aDVnNnZZQURIcmh0SzNfb2tyYUJ4SndkamdIWWtEM2Q0b2NyR1BiRnp6dmNsUVlKSUhOWTkwVEFGNjNZa0hYaVQ4MmpZdkFsZGswS05zbVB4MlBmRDBQWFR0Vl9mQ25tcnZBZlNMT2RfVjA1ZjhOMHhONk9TUXUzQjQyYjdzWndaM0Nzbk03THI2b1hLMjA0dnkyOWE1aEtrSE1GUnhJZjA?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-16T11:20:20Z",
+      "dominio": "eixos.com.br",
+      "tema": "regulacao-institucional"
     }
   ]
 }

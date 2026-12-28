@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:04:22Z",
+  "updated": "2026-12-28T21:46:34Z",
   "score": 30,
   "nivel": "normal",
   "nivel_desc": "Mercado em equilíbrio",
@@ -21,7 +21,7 @@
     },
     "carga": {
       "peso": 10,
-      "valor": 65063,
+      "valor": 90944,
       "score": 50
     },
     "bandeira": {

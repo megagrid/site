@@ -1,14 +1,66 @@
 {
-  "updated": "2026-12-29T02:32:32Z",
+  "updated": "2026-12-29T19:20:03Z",
   "total": 60,
   "itens": [
+    {
+      "id": "empresas_27402",
+      "titulo": "Leilões do setor elétrico movimentaram quase R$ 100 bilhões em investimentos de 2026",
+      "lead": "Leilões do setor elétrico movimentaram quase R$ 100 bilhões em investimentos de 2026",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHl5dm9fbU5jQXhOYVlsZVI4NGRUeGpDX0E0RGZsakhoTVZqenFqVWdWYktSdFFYQi1ubkR0WWdXWFFON1hHTmJBVm1Bb3dhUjhoYW9kMjhmV2hwRV94SDI3LUNqUld1Tlktd09HSW1HQ1JYTXZET1FJYlNORE5fZGt4a1pDZTVJUmFSckZ3bmJPTU5hZHBXWE1DMW9Wa3RTWXpXcTVqSXQ4RzZFd2ZmY2NHbFJkdDJkMFJN?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1546185058-592ead754d27?w=600&q=70",
+      "editoria": "empresas",
+      "data": "2026-12-29T19:15:47Z",
+      "dominio": "www.cnnbrasil.com.br",
+      "tambem_em": [
+        "MundoBA",
+        "BPMoney"
+      ],
+      "tema": "industria-generica"
+    },
+    {
+      "id": "mercado-livre_12800",
+      "titulo": "CCEE projeta PLD médio próximo ao piso regulatório em 2027",
+      "lead": "CCEE projeta PLD médio próximo ao piso regulatório em 2027",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2hIbUJONjMzb3h4bVBZeXY5cC1SMDdUOURpTGh0aldzNUxFNjJiQzF4UFJISHdzVHJ0TTUyZFBFRU5SS0hZaW9NU3hzTWlSajV2RHFwNXNoeDFfUERCT0UxbmJUbDlpc3B6Z3ZPdHBvWllxb0JZSTJFR1h2TklDLUFCdlhNV3huLTJTVUp3TVFyX2hMdDA5eEdLTFEyTkVTOFE?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-29T13:36:31Z",
+      "dominio": "megawhat.uol.com.br",
+      "tema": "precos-mercado"
+    },
+    {
+      "id": "regulacao_47335",
+      "titulo": "Aneel muda área responsável pelo registro de contratos regulados de energia",
+      "lead": "Aneel muda área responsável pelo registro de contratos regulados de energia",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORkdMbVNYMXkxSDRYMjZIeU8zRUp2WENNeHpXWTcxb1NEWXVxQmxLeEVnX1BJMENRMExlcVlJbmh3QThzSUp1OV9CMjB4SUNmdWtHY3pMRzQwdnNqVEtjck8zT3IxWThEWTJ0cHJFTUFxT1RlNVFLdWdjZmY5Y1JHdU8tZUR5YkctZk9meXM0Vlk1Z21WUzl5TFpWakpaVVlDVlpBUDlLTkZxamU3SGl5NGxsSXhLeEVPakVweF81VUlSZw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-29T11:00:00Z",
+      "dominio": "megawhat.uol.com.br",
+      "tema": "precos-mercado"
+    },
+    {
+      "id": "tarifas_12433",
+      "titulo": "Ano novo começa com bandeira tarifária verde em janeiro",
+      "lead": "Ano novo começa com bandeira tarifária verde em janeiro",
+      "fonte": "Sistema OCEPAR",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekVQblUtZXRxSFRHRkl6Tk5ZOEZCRk5vQmdpWGUxV0FSWEtJZUFwdFBzWnEtY3JfZmdlOEJ4RW1ScTRTQ2ZRMTZvdk9yTkVDemxuZU55bHJxUG9Ncy1WMkNlNWtsNjVWeEdyMGZOWG5HSDlXSTFMRUluSlkzLXNQRXY0bnpRRHR6bDJmc3hIaWV0Uy1nQkdDWXF3N1dZZ0p1czlYejZUWnI3akk?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-29T07:51:11Z",
+      "dominio": "paranacooperativo.coop.br",
+      "tema": "consumidor-residencial"
+    },
     {
       "id": "mercado-livre_67871",
       "titulo": "Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE",
       "lead": "Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE",
       "fonte": "InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcUl0Q0pjalFVU0hzT1ZTRUhQMkx2ZGJFYkVaWnZnbkFQRXZndUw4dEhlVWp3LUJGNm9XRWxpMDFNVXVadW5OVlJnZTFOeHNpRXVETG9RY1F2T21raG9XRkRPWDh1bmJfeWNEYmRYdy1nUWF2c1dDRmV3SGtiUzUzbVotR0hhb1RXUEduQTVZRXh4aE9kV0V1NG1YU1E2SVNZeHduN3F1aHRiZEtHWkHSAbMBQVVfeXFMTUg4WUoyVzVhTW1oMWpyVVdaQmR5OXJmaWc5d0FDNkJiNS11YWhBcDBiM0Ntb2E2cUNPdWFNYXJWSUxIOHJEVGNsRVhWMjg2YzdCcmRFdk9rQklWcFRxUTNpSDVrX3hMNC1jUFdOWTFLZExHRWdXX1lRODYwMWZXTmJkaDctbGdRMFdiZGV5WjFha2Nxc0U0bGdkbFREWmZrU0M1bGJiMVhPNkZZVnZKNTNUWjg?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-29T01:54:14Z",
       "dominio": "www.infomoney.com.br",
@@ -20,31 +72,14 @@
       "lead": "Bandeira verde na conta de luz em janeiro: Aneel mantém tarifa sem cobrança extra",
       "fonte": "Diário da Guanabara",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WenRPaGxCX0ItYzlVUUdHSm5Wc2RDVXJNODVZQUI5UlFFU1pndnBWUUZ2UGhGeUtoVVEwNERmMVY3dEs0dFNPOHEtZjVDckNsRWIwaDFDc1RnWnZDVVlvQWotMHFIQk8tWGxnWnJNaXZqM1BKN0E?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1762115106003-30a83b29f609?w=600&q=70",
       "editoria": "tarifas",
       "data": "2026-12-28T21:22:36Z",
       "dominio": "dgrj.com.br",
       "tambem_em": [
-        "TAGD Advogados",
-        "Tudo Rondônia",
-        "Grupo AMANHÃ"
+        "TAGD Advogados"
       ],
       "tema": "consumidor-residencial"
-    },
-    {
-      "id": "empresas_22998",
-      "titulo": "Leilões do setor elétrico somam R$ 99 bilhões em investimentos",
-      "lead": "Leilões do setor elétrico somam R$ 99 bilhões em investimentos",
-      "fonte": "BPMoney",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1N4SG1oZUdldzZ5SFBTNlp6Q0kyelN5YW4zTXlDRWRBSXVUaDFUcW5fSnY2UHlvQjF1OXE3Qk1EUmNvZlQtaVQ5VUZud0ZwSkw5d09acUI4ZTZvMjVOc2JCNW5UWUlZYU1ZUm9aYXJuSTF4bXNmV3I1TUl5VmNLcnBjbGNOTmdZRmw3UG1B?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1546185058-592ead754d27?w=600&q=70",
-      "editoria": "empresas",
-      "data": "2026-12-28T17:32:20Z",
-      "dominio": "bpmoney.com.br",
-      "tambem_em": [
-        "CNN Brasil"
-      ],
-      "tema": "industria-generica"
     },
     {
       "id": "mercado-livre_29779",
@@ -108,6 +143,18 @@
       "data": "2026-12-26T19:00:00Z",
       "dominio": "diariodonordeste.verdesmares.com.br",
       "tema": "baterias-armazenamento"
+    },
+    {
+      "id": "tarifas_97844",
+      "titulo": "Conta de luz começa 2027 sem taxa extra: Aneel mantém bandeira tarifária verde em janeiro",
+      "lead": "Conta de luz começa 2027 sem taxa extra: Aneel mantém bandeira tarifária verde em janeiro",
+      "fonte": "HoraMS",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0l6ZmhzUWg3cVdHa09SOTROZlUyR19xY3pFSXdHVWFKZzF2QUhheU5aOGJkLVp3NnY2TmlQa3ZTRjU3eUx6d2R6eThPeUdOT3dnT3Y1OVo4YndfVFNwSTFpSDdSWWFzZ1pKTjE1NlNhcUtsY1Q1bGsxd0hvM1YtVG02MFRPZw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-26T18:51:13Z",
+      "dominio": "horams.com.br",
+      "tema": "consumidor-residencial"
     },
     {
       "id": "tarifas_32431",
@@ -705,54 +752,6 @@
         "Valor Econômico",
         "Portal da Câmara dos Deputados"
       ],
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "regulacao_37844",
-      "titulo": "Agência prorroga projeto experimental do Programa Resposta da Demanda",
-      "lead": "Agência prorroga projeto experimental do Programa Resposta da Demanda Governo Federal",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZDh3N25iYnlBTVJ0LTRXMUVCOTBVdHdGTm92ZHpaSVBhTlE1SkJuYTBGRGtqM2pNeGhINUZVTGlJRndrb1lmUTlQcjU4YlhMQXNjTzROdUItbkNISDVRSVVnTmdfNWVOX3hWYjBkdVowYlppRVItZ3M1SkxqbThReVpWZEtJSkxSM3NZNms1R0NNRzZ5a0Q5T3NrVWFHUVMyemljRE9WUUFXXy15S2U4NGRpYndGLXJTcnNCalozQ28?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-17T11:41:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "transicao_18489",
-      "titulo": "Setor elétrico está 'muito perto do colapso', diz CEO da Engie",
-      "lead": "Setor elétrico está 'muito perto do colapso', diz CEO da Engie",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTjlUMHpGeU9nSFQ2aVQxemVFSzQ2Y0dmSTZGOU95amdiZVE3UGU5VkhTUXJHWDFDcjNlamxMQUc1Wk8teW9FNkJZaEw0aU1lbnhjUWd2Q3JmT3R0NlI4em92c1U0TV9zVnNUWWplS0M4alpGQWRqUnY5Mjk2aFFBLXl6RDRpWVlvOGdlTzY5ZzMxTVhja2tRTDNUVQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1723133371535-1412bc2e412e?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-17T11:30:00Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "solar"
-    },
-    {
-      "id": "mercado-livre_96454",
-      "titulo": "Novo encargo vai reduzir em 15,7% subsídios da CDE às renováveis em 2027",
-      "lead": "Novo encargo vai reduzir em 15,7% subsídios da CDE às renováveis em 2027",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV182ZnprOW9qdFJYZWxpRTRKcGVYLUdkZm9nZ1MxTThPTkN3M01zNFBJSy0xR3BiY2NyY3VsbEx3RzJ6eXUzUnUtWE1iTUNUVkl2dDZxZzRJcThxVjVRdy03YkJjS0FROWhNWDNWaXFRVmhUT19ZSFdLVGxKUUlDOVgxbTR1RWp0dXEyc0p5QWI3b0hMSXo1SGx2cTByZVVqYUt0MGs5Zk5wQTlwU3Z2YUFFa19CS25SbUtoeWtnSHRvWGRhWDFj?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-17T11:00:00Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "transicao_49536",
-      "titulo": "Baterias do leilão de energia já tinham quem pagasse por lei, mas a Câmara aprovou trocar o pagador",
-      "lead": "Baterias do leilão de energia já tinham quem pagasse por lei, mas a Câmara aprovou trocar o pagador",
-      "fonte": "O Tempo",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOG04NmRNZlY0UzhCcW95MUJPTml4elNrc1ppc2dXYk5xM1RieXYzZmUtSE1IdXVfNXMyTGFRUUs3VEFlX0NBbFVCMGlVY3NNbGRwUVFKbXcwMXpaRzhjTnN1b3pHVjFVNUVlOTJubXQzbWNWZndxS0Y3S3hBNkxYTjAyVDBkNXRhQk9fZlBtdEhDbmtGVUhXYUhXOHR4Q2ZTdHFrNXhNMGppTHEzVFNkel9IckpBc0xlSDJoZWE1a1Vtd2swV0MwOERsMTAwY28?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-17T10:47:59Z",
-      "dominio": "www.otempo.com.br",
       "tema": "baterias-armazenamento"
     }
   ]

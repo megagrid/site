@@ -1,22 +1,119 @@
 {
-  "updated": "2026-12-30T00:53:47Z",
+  "updated": "2026-12-30T23:07:45Z",
   "total": 60,
   "itens": [
     {
-      "id": "tarifas_81144",
-      "titulo": "Janeiro começa com bandeira verde e sem cobrança extra na conta de energia",
-      "lead": "Janeiro começa com bandeira verde e sem cobrança extra na conta de energia",
-      "fonte": "O Imparcial",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLXhCd0VRMndLR014MklVUkZPcTZwZmltZDZnOXRhOEJqdm1OMHZuZDdLbHd2VUtOQ0xDOWZkeEVndTA1T2ozTEJHNEYydVAwcW1hQ2tsRlJQaDFZQ0N5Q1VKc0FIOHlsTVJEVF9PR0VvVlJPdGxYQzJnN0ZmVE5sWC1xSDhuU1g4RUdndVNHMWNmRHlwMVRpZG9nNGRFZjhHLTJwZEhIc01yWWk5NGh1cHNSLS11Vi0xN2c?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "id": "regulacao_17447",
+      "titulo": "Aneel recalcula prêmios de risco hidrológico para 2027",
+      "lead": "Aneel recalcula prêmios de risco hidrológico para 2027",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2dOUmcxcTQxY3Vyd1NBOFlLNjdETUR4cElzM0RVVE1XbWh5eUJHN1lvZktwT0tvQzM2SERvS25wYm95WkRscWlWWElpSm5sWkVnSVZlSncteXlUSk0ySk8xbzNFVk53Z0tHSjYtRC1JLU5haXI4d1oyeXdhczZFa3Zhc1NkZTZjOFhaQlM4WVZHQWM2c3VvRkh2RlFoUVlDZFppb2F3?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-30T18:25:00Z",
+      "dominio": "megawhat.uol.com.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "politica-energetica_61060",
+      "titulo": "Gás do Povo marca avanço histórico na política energética brasileira e chega a 45 milhões de pessoas em todo o país",
+      "lead": "Gás do Povo marca avanço histórico na política energética brasileira e chega a 45 milhões de pessoas em todo o país",
+      "fonte": "www.gov.br",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOblZfZlNRVUMtb2p5b3ZpWmdBWnRZOGZPYVJQMDhpaVB4VW45aloyTlFDNDg2MWtuTzV4QUd3azdSX1dyYnBDYlJoc0ZvYXZnai1jZVNVQXNYems5UG42YnBQWVA4NmhnWThLdE9xUUxpTTJFTDNOUzU5T0NCdUZScTJPaXFGaVQ0WlltY2VyYW5lNnBLcjlaZUQyNXkzcEJ5SjJxaDBDR2dYRWZlbE5KSWlIRTFPbFkyMUFpSHQ4YVZqbWVCc0VEbUV2WUEyd3NCRUx6OGZpM1FVdExiNDljcEVzVjZLVGhTNXU4T1Z6U2RBdkxE?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-30T17:02:15Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "mercado-livre_74929",
+      "titulo": "Consumidores cobram compensação por erros de distribuidoras no mercado livre",
+      "lead": "Consumidores cobram compensação por erros de distribuidoras no mercado livre",
+      "fonte": "TAGD Advogados",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTjJmSURHWHRjbGxaZU5sZmRTQ2lmOExPSWx2VWdQeVZETnZqMXZqTVZvbTVFS0c4SmpXWmhnRmlZTGV5MFRDZVdzMEVUb24wWDljWi1nMl9UdEQyb3BDSmlLRGkxaFoyUjZGb0w3ZThMLUJxalRJTzEyZGxnZlJIb0lyNUk5UGluYkU4a05fS3RlVVlNTTktVHFKdlV5blRWR1E?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1762115106003-30a83b29f609?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-30T16:51:37Z",
+      "dominio": "tagdlaw.com.br",
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "tarifas_35506",
+      "titulo": "Aneel mantém bandeira verde de energia elétrica na conta de luz em janeiro - Portal da Cidade - Brumadinho / MG",
+      "lead": "Aneel mantém bandeira verde de energia elétrica na conta de luz em janeiro",
+      "fonte": "Portal da Cidade - Brumadinho / MG",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSnU3bGZBdjBkYW1yZFhMREFBTDljMFJYX0lZT3dZY2tUUS1ocXlHS2h2cWI0RDhXcUN0OG1BT0lSX0Qya0VFY2hIT0lwQU9vNzNaMUpYX1pEY1hVb0NfSTQ1X3JYc2VrQy1oRFhibkpPemJQRVJkMGlYYXdPZHFNc1NSZnhqZHJEb0dSWmtaVE5nM0tqZnJqcU13bFdUbEo3emEtUXBUNkxYTTZFMVlvN3YzdktlYWw2SXN5N1g4SHNIeHY3bHktT1FzcWx5RDhQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1652715648725-c84d5035e9a2?w=600&q=70",
       "editoria": "tarifas",
-      "data": "2026-12-29T22:01:00Z",
-      "dominio": "oimparcial.com.br",
+      "data": "2026-12-30T16:15:00Z",
+      "dominio": "brumadinho.portaldacidade.com",
       "tambem_em": [
+        "O Imparcial",
         "Diário da Guanabara",
         "TAGD Advogados"
       ],
       "tema": "consumidor-residencial"
+    },
+    {
+      "id": "mercado-livre_80842",
+      "titulo": "STF limita efeitos de decisão que afastou ICMS sobre subsídio de luz",
+      "lead": "STF limita efeitos de decisão que afastou ICMS sobre subsídio de luz",
+      "fonte": "Migalhas",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVzgxRWdaMG40YW9uSEh4dWNtNzZyYVpieVZWRkZNWHFrekVIUWxXUU5LeHViQnk1T1JzeWZWZWhLanJyb3dEQ1l1UnNndU5wQkFudDEzSnJ2T04waG1Pejk4UnZlMTlPc0ZtSEk0S3kwZXNHVTZCNENBdUxUSHF4UTFJN0JCSmtKNk5FRWg3RElmWG1IUXRycm1leHdSOXNRNnFDSzVZYndFMUJuNlY3aQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-30T15:00:05Z",
+      "dominio": "www.migalhas.com.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "politica-energetica_66628",
+      "titulo": "Luz para Todos: MME acelera combate à pobreza energética e transforma a vida de milhares de brasileiros",
+      "lead": "Luz para Todos: MME acelera combate à pobreza energética e transforma a vida de milhares de brasileiros www.gov.br",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONGVVZ3g5UHM4WU9qd3plWW5wNWNNdGxCRWV2VUtzVHRma2dVWVNvX1BYNTBYVlJqOUVCTGkyUHFSQk5USjhSLWhNUHJjanBORlZrcUhaV0czQWotV0w4ZUs5Q3d5TUlkTGJWaGY2NEttVDkxYmdFdEpqczRHUkVhTVBUY3kydlFUNExWSmJ2MmJFQjdFbHNPZmgxU09JMEx1SVBlZnNOSkwteko1ZnR4ZFl0dklxUWd5SUtKS3NxbkNRLVQ0cHgyNEQzVDA2OUMwOEItNWJQLUZ5aE9ET0prOHJVTQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-30T13:30:43Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "politica-energetica_22127",
+      "titulo": "MME define novas regras para tornar mais transparente o cálculo do preço da energia elétrica no Brasil",
+      "lead": "MME define novas regras para tornar mais transparente o cálculo do preço da energia elétrica no Brasil www.gov.br",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMUZkdHA0UkxxV1pjNDJudUhBNmdOUGVPcnZPQjk5bmxwVGVrdWIzSWlSRkRTOVhSYWdob3l2Szh6eU5lNHc5SGd4M0tsc0ZWTlA5c0NUalN6NlNuSzlKbXhfQmJSMzFZaUxYeFBEdzdlUTFqXzRXUXpMTndYUG9RdF9yXzBBN0t5NkpwRzBRMjRCZk1YQmt4b1JJdXE3WE9QZ1BoamN4TWJvRm5hM0Z1ZGNoRVcxWmE2TTdvLWJ4X19lMDVnWTI4N0wxSGVUb2ExNXl3bFBMbXZwZW5uMHFkM05tRQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1707762890671-52ef6d6f51e7?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-30T12:21:35Z",
+      "dominio": "www.gov.br",
+      "tema": "precos-mercado"
+    },
+    {
+      "id": "regulacao_45499",
+      "titulo": "ANEEL comunica novo procedimento para declaração de operações em teste e comercial",
+      "lead": "ANEEL comunica novo procedimento para declaração de operações em teste e comercial Governo Federal",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPenVYVkxTal94R0VnS3p2X0hLUWpNUDFwaXZ5X25BRlp6ZlNQRFVfZEVZWGNqT2t4cTVmdkVDRWpZbER1RUR6ekNySzlEcWU0WlpHUVpMazBzYlNRZnY3U2pXcFJBVV9iZEZoRzl4YVNWVVdBMEljQVRkNnZZZVRTeDZ3VFdZVHZfWlg5LTd2c1FPZWZhQ0VWLXdRcmxLNzl3Mmt5emZMbU5zSjUzSXZlSk5kOEhzS1MtcFZKZXVLczJUZk1YTDNGdWowS202UHdsNHc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-30T08:07:00Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "mercado-livre_81755",
+      "titulo": "CCEE lamenta o falecimento do engenheiro Altino Ventura Filho",
+      "lead": "CCEE lamenta o falecimento do engenheiro Altino Ventura Filho",
+      "fonte": "CCEE",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdk96MjdwemoybGpTNDZSY1FZX1NqRF9oRFQ3WVB4b3N3LXpUR25VWmFjaWFWY01jY2JtMzJUUUdYVzhfM3B3MFBWQjdmM2R5YTgyT2ViaGIxbXBTV1VJOFFQZXFJR2lmbDZYUkRVQ2tzN3Vab2hHT1R0R2RvNEkxSnpXZmtnaHhlZkliSndVeEJBQ2tma2tnc0FLcHcxUQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-29T22:19:00Z",
+      "dominio": "www.ccee.org.br",
+      "tema": "regulacao-institucional"
     },
     {
       "id": "empresas_27402",
@@ -29,10 +126,21 @@
       "data": "2026-12-29T19:15:47Z",
       "dominio": "www.cnnbrasil.com.br",
       "tambem_em": [
-        "MundoBA",
         "BPMoney"
       ],
       "tema": "industria-generica"
+    },
+    {
+      "id": "politica-energetica_86872",
+      "titulo": "Alexandre Silveira publica livro com balanço de quatro anos de gestão à frente do Ministério de Minas e Energia",
+      "lead": "Alexandre Silveira publica livro com balanço de quatro anos de gestão à frente do Ministério de Minas e Energia www.gov.br",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxON21EdFlCWVZaMC16QjI3Z2dDYlJyOGxzc0FnOVctaTA1X3dHbXVPSHBjRUViQXVPcTFMTW91YWFsRWtqbFo5NDhNRHJYOGMzeEtzalQ3R0xjbWs2cWNOdkxGeTRvRlZTcGtSOVhfZnNCZWI5VFhSQ1hRbUYxeFAwdTJmR29YQ3VkX0RpSmU3LU94WkdWSzhueUktMmU1YWtBY044ZFNRT0ZzSW1YbTFReFdYSVlaS082WlZxbXNhQ3RfbDBURmM2NlctNmtOZVpISlhFMFVibkMtbXc3Nm1sT1N1aUl1c3l4M2lXQ05DUQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-29T13:40:51Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
     },
     {
       "id": "mercado-livre_12800",
@@ -40,7 +148,7 @@
       "lead": "CCEE projeta PLD médio próximo ao piso regulatório em 2027",
       "fonte": "MegaWhat",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2hIbUJONjMzb3h4bVBZeXY5cC1SMDdUOURpTGh0aldzNUxFNjJiQzF4UFJISHdzVHJ0TTUyZFBFRU5SS0hZaW9NU3hzTWlSajV2RHFwNXNoeDFfUERCT0UxbmJUbDlpc3B6Z3ZPdHBvWllxb0JZSTJFR1h2TklDLUFCdlhNV3huLTJTVUp3TVFyX2hMdDA5eEdLTFEyTkVTOFE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1707762890671-52ef6d6f51e7?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1767424196045-030bbde122a4?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-29T13:36:31Z",
       "dominio": "megawhat.uol.com.br",
@@ -64,7 +172,7 @@
       "lead": "Ano novo começa com bandeira tarifária verde em janeiro",
       "fonte": "Sistema OCEPAR",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekVQblUtZXRxSFRHRkl6Tk5ZOEZCRk5vQmdpWGUxV0FSWEtJZUFwdFBzWnEtY3JfZmdlOEJ4RW1ScTRTQ2ZRMTZvdk9yTkVDemxuZU55bHJxUG9Ncy1WMkNlNWtsNjVWeEdyMGZOWG5HSDlXSTFMRUluSlkzLXNQRXY0bnpRRHR6bDJmc3hIaWV0Uy1nQkdDWXF3N1dZZ0p1czlYejZUWnI3akk?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1555009784-ae7e7d1b97aa?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
       "editoria": "tarifas",
       "data": "2026-12-29T07:51:11Z",
       "dominio": "paranacooperativo.coop.br",
@@ -81,6 +189,18 @@
       "data": "2026-12-29T01:54:14Z",
       "dominio": "www.infomoney.com.br",
       "tema": "consumidor-residencial"
+    },
+    {
+      "id": "regulacao_85423",
+      "titulo": "Aneel prevê aumento de 44% no orçamento para suas atividades em 2027",
+      "lead": "Aneel prevê aumento de 44% no orçamento para suas atividades em 2027",
+      "fonte": "MegaWhat",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFVFWnFOU1kwemNGR3RZcXduYzBTdFFxTXA4OXpnRElWUVBmcUVRMzFqRGRyUjFmMGtsaDZMbnkwQURsZjY3UDE2cExDZmdJdzBLMkJjSnQwWmtDYWR1TkdTRTE3cWFXNnNNQUhqRmgxNUJRdlVKSVljMi1Md0JoS0J2MGtIUDl1SXEydXNZOU8yTHJwbHlGVS1Nalo3eXNObDJFdEV4VHh6dw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-28T19:52:04Z",
+      "dominio": "megawhat.uol.com.br",
+      "tema": "regulacao-institucional"
     },
     {
       "id": "mercado-livre_29779",
@@ -204,21 +324,9 @@
       "data": "2026-12-24T11:38:30Z",
       "dominio": "canalsolar.com.br",
       "tambem_em": [
-        "Governo Federal"
-      ],
-      "tema": "consumidor-residencial"
-    },
-    {
-      "id": "tarifas_73634",
-      "titulo": "Conta de luz: Aneel anuncia bandeira tarifária verde para janeiro",
-      "lead": "Conta de luz: Aneel anuncia bandeira tarifária verde para janeiro",
-      "fonte": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVlBNTFibWE2OWNNLUlwZzRGRW41THdnMklvRzdqdkJoSTN6SFdhZjlBYlN3bFB6ZjdfTjRURFBLUHk3a1R6OXdCOWo4cTU5bzdNdVdZRHg3OTdDY3Bjc2JidmlrNDVJbWhuSWVULWF6LWtkUWpzNXdaci1rWlM5dW5qaHNhN01WdzI1bmlDLVhMWHRwRlVtY2xIRTZuQ2s?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-24T02:19:00Z",
-      "dominio": "www.metropoles.com",
-      "tambem_em": [
+        "Agência Gov",
+        "Metrópoles",
+        "ANEEL",
         "G1"
       ],
       "tema": "consumidor-residencial"
@@ -277,7 +385,7 @@
       "lead": "Lula diz que ainda vai trabalhar com Silveira e atribui troca no MME a “circunstância política”",
       "fonte": "eixos",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSUtyc2JkSmY5NzZjR3o1VlB5VUtnRUZtYmQzcE5rMmVvaUNzaWlQVmc5NDhZTW4yR0dZR0xlWHJOS1BvQk9YdE9EX0RxcUlJU2dUS2NOVFBqVmd3anJzYWNZeHpIeVlNNjRYZFBkQTlhWFNkbnBBUnpVYVNxcDFBejBocEFjc3FZYjhfTnhRLUd4M242WlNrbWxjN1BrTWE4Zkc5em5aT3FMcTd3NWNXRU5UNTlacUp4OHRjd1pjdDN2QQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-12-23T18:13:56Z",
       "dominio": "eixos.com.br",
@@ -640,119 +748,6 @@
       "editoria": "transicao",
       "data": "2026-12-17T19:24:47Z",
       "dominio": "www.bnamericas.com",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "regulacao_69701",
-      "titulo": "ANEEL aprova estudos para ampliação de UHE no Paraná",
-      "lead": "ANEEL aprova estudos para ampliação de UHE no Paraná www.gov.br",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaWpMQ2wxem1ZQkhHTFFwTjd3Y1d1NkJ2dE1hTjN3MTZHQjAzeFRHcUlQakxIc1BnRjJUOFlfSGoyOUc2U3RrS1FaWWJqVWw1QUlLSGo4LVh6bS1mQzBzQUxSQldPZnQ0TndfNl91R1JmQkI5RXktdUVGSW5laVFQWTBJMVJ6WGp3Ty1DcXlDNEZoQk5lRTlGeW9uMXYySGVhTTY5UXcxbGxzZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1569918190173-6a5792908184?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-17T18:53:21Z",
-      "dominio": "www.gov.br",
-      "tema": "hidreletrica-reservatorio"
-    },
-    {
-      "id": "transicao_67205",
-      "titulo": "O setor privado pede a aprovação de uma lei fundamental para financiar 3 GW de sistemas de armazenamento de energia em baterias (BESS) no Brasil antes do recesso.",
-      "lead": "O setor privado pede a aprovação de uma lei fundamental para financiar 3 GW de sistemas de armazenamento de energia em baterias (BESS) no Brasil antes do recesso.",
-      "fonte": "Energía Estratégica",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSEltNG9aYklwY3pkZ3V3Wnoyc3ZnSlNXZEQ5SjRtd2hIOW9GNndiUDFiVDhuVEFlcld0cGxXc0hjTEUzQk4zMEVyUUk0R3RrM0xKY0pKbWdlSTBhNEhZYnM0Ym9odE9YUHZOMkJmV0steHZ6WFMwcldWdVZfRTFaVjBKeG0tdGZHOU1MaTdnc1duN2ctaVZ0MU5TdFhkODEyaVUxVU9CcGNCa25pb3NjN3Z5YVJWRWtpRzljS0wtcGY3UExzNWtlWEpwZ1A?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-17T16:45:51Z",
-      "dominio": "www.energiaestrategica.com",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "mercado-livre_5117",
-      "titulo": "Bipolo de R$26,5bi e novos LRCAPs marcam agenda de leilões do setor elétrico em 2027",
-      "lead": "Bipolo de R$26,5bi e novos LRCAPs marcam agenda de leilões do setor elétrico em 2027",
-      "fonte": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVGdVTm91QnFuLWtOS0xCTHhfYU1KbTI2YzRBNEhJbHlWdTVXazhFV3RDdFhrOFRWSzZrU3hXN0RIWnkta1V0Q0o2NXZsTUJObHZZWEIwdVc0aWNBWS1hRGlSZ3N5cmhYaWNEOXJnLTNPUExrQ3lXbU9mVWw3cmZlamJILXhScjVVU1pRLWthbVFhZ2xZWFNqNUZtX19Qc3V5RmlNUFBGYXVpZnh3a1RsSDlINk8xMzBmWm8tVg?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1707762890671-52ef6d6f51e7?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-17T14:17:54Z",
-      "dominio": "www.bnamericas.com",
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "mercado-livre_72863",
-      "titulo": "CCEE recebe homenagem da ABSAE pelo leilão de armazenamento",
-      "lead": "CCEE recebe homenagem da ABSAE pelo leilão de armazenamento",
-      "fonte": "CCEE",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX0E2djYzNjRkVWhjbEZwTjBac2ZrclZwc0tWTGR5Z000X2gyWkZQMndiWFlybWQzVV9sblhSVENEMl9xMEJ0ZXpTdV9LeDE1NWp5VXZTbE9GcHdXTWxZeEc5b2hiX1FVY2pWeGVjeTFYQ2tUbGFCbHpPXzVMQ0ozaW0tUjJnRm5yRDJlMk04MUV0T0U0ZWV2Rk9IWQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-17T14:04:00Z",
-      "dominio": "www.ccee.org.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "politica-energetica_23812",
-      "titulo": "Setor de distribuição de energia elétrica gera quase 10 mil empregos formais nos últimos 4 anos e prepara novo ciclo de contratações",
-      "lead": "Setor de distribuição de energia elétrica gera quase 10 mil empregos formais nos últimos 4 anos e prepara novo ciclo de contratações",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWDBBSU5PNldaNHowOTdZcWplNWxRR2ZFaFN4d2d5SkxibTRvdUtpSDZCOWNPZWEtX19OcGFzOU1oby1sQXV1VHktQ2lOM2JERHhLeVJCM1hOcWNZcVZ5c3oxOXplcFFfUnRDeUVtUXlrWHV5WTZJYURGTmVWbk84UThLcWNIM1VBZlFBVDJZaVFidmNPTW9GQ0xKc2lvNUZPZzdjRThwMzVGMXpvS18wUjRFZHE0dEQzeDlGZnN5SGRnRkN0VzVRb1FIRTVhczhIcVdTejl2NDdTdkM1NXJJem1Yei1uRUU4d0szMkU3M2pMbGpubzc4S21mX1hGVkhEWXEtNEJuQVpScUlmTDJ6UUctWXd5ajRkSUtz?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-17T13:32:50Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "politica-energetica_37809",
-      "titulo": "Gás para Empregar: cenário internacional reforça importância do fortalecimento do mercado brasileiro",
-      "lead": "Gás para Empregar: cenário internacional reforça importância do fortalecimento do mercado brasileiro www.gov.br",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMW96Z01FN0pCRkJFb3NHS1BVQ2tnNG1pMHNuQl9rb01SVk43T1h5ekVoVmY0cFFmYXVobnFfemxvVjVBdWNUeFFibWowLTNva05lSW4yNEJmdm8zOGxjWWlXUDk4X1Q5RFZqLXZnQ1dCYzEzNHRIeFN6ZkNlUzBUUHI4ZFpxYUdvOGdJeFJrS3JZM1QwSmZqNXVtMHhUTTdjc25yZkdjOWxPUGFTMGVYU0pQZlpJZ2g1cUswM2JET1V0bW83dzJaa1BvclRuenJpT0E2cGZVTVI3YUN5Y2VRc2FxRUtxdk5hZ04ycXQyZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-17T13:15:15Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "transicao_32425",
-      "titulo": "Colômbia facilita instalação de baterias em ...",
-      "lead": "Colômbia facilita instalação de baterias em ...",
-      "fonte": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObDIweHFOMEplUWdsQnM0WlV2OHNOa0tUd193TWM2YUNUQldndUZ0MlJKSW91WW5TTk9wYS1zNG5XVUNtUHczQmdBZ2M1OXZLSmNMc0tDLVl6ZUM4cFlrcWRaanNfd3Z1ejFhdzc2enZncVhOQUh0cjI2ZnoxTlNvTTJxTU9jZ0k4cUEtaHBrbVdEY2Yxa0o1eXJJcFU5eC1WZ1ZPQmxMYm90WEJoTlVoa0lXbTEwblllQ0lILTUyWWo3S29lLWxuWUlqREhveHBtMUEzeWpRRmtPaHlsS1B6Qm45WWxvOXlEZHpPTUZlQ1U?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-17T13:07:30Z",
-      "dominio": "www.bnamericas.com",
-      "truncado": true,
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "politica-energetica_78140",
-      "titulo": "Coordenado pelo MME, GT-19 encerra trabalhos sobre infraestrutura para pequenos e microrreatores nucleares no Brasil",
-      "lead": "Coordenado pelo MME, GT-19 encerra trabalhos sobre infraestrutura para pequenos e microrreatores nucleares no Brasil",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU2dWZ3VaQzZNRG1KcnQ5bldid19DZjBqRExIbDdtS0xscHVYWlhJOWU0YTNxNHRRTW1TQ2NOT0FEdFJIVFFUeUxPaWh0NGZuYTBGZjF4RnhOX1JxbjlHV1M4Z3g3QkFpZl9wWEtBQTR2M3NaNmFTQnB1NFh3LXRaZ0dmNndxLWF2NzlzTHM0UHFXelh5SXNzaHVUb0YzSXVZdi03N0FLUUdxT3NmRkxWZXRKWUcwc1JnQ0tobjA5cnh4N2tqakpHSzJETEdIdlZpZWhITWJvUXNCcC1xbmd6QUVkd09SdTdKWW1mMEd4aUhGUW9ocXJVRTdCSzJRNGJMUmxTcQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1509390032417-bd802f3fc669?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-17T12:39:58Z",
-      "dominio": "www.gov.br",
-      "tema": "termica-gas"
-    },
-    {
-      "id": "transicao_82408",
-      "titulo": "Câmara aprova projeto sobre custos de baterias do setor elétrico com consumidores",
-      "lead": "Câmara aprova projeto sobre custos de baterias do setor elétrico com consumidores",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZExaYk9TRW5kaGhWd09CM2U5elRiME5rU2swOG5JVHVoZE1IYWFOYWtLZ0JyX1c4UGxSaFpxaEtNSU5WLXZUc3dHZlluWHlpOHVNMGRTXzM0MGJnbVQ0MUZjR25MRFVDMXNwbDN5MVlheS0yajNETTRSdjZJMDhUd3ZBZl9heEp2V1VXdUVqanpvUjJPTUxNU0hsU2ZuTHVnUmVhWmI4djhmVHNiSXVmX0FzNUdKeGw4SmfSAb8BQVVfeXFMUGFYWU5CSkx1WTYwTGVrQjJMNC14a2xyQzduTTd4VE52TEdHSTdKMlRlNzNyWnV0XzVyRnZ2Q3hWMENzSE54OWNES08tYjNpb1F2MVNCUmpkZWJfanphVXVhTk9WMU5jQmI3eGVoS0pkRTRzd3RFUFVMNzBsZnp0WGRSOFZLZlZFbU82bXJDNjlWa2ctVmVrdDBkTm1Ob3JwTWxsZnFydFZhbFNVbDI2cFlzbHlmTll6dUJQbHlhMjg?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-17T12:33:51Z",
-      "dominio": "www.infomoney.com.br",
-      "tambem_em": [
-        "Valor Econômico",
-        "Portal da Câmara dos Deputados"
-      ],
       "tema": "baterias-armazenamento"
     }
   ]

@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-29T19:20:03Z",
+  "updated": "2026-12-30T00:53:47Z",
   "total": 60,
   "itens": [
+    {
+      "id": "tarifas_81144",
+      "titulo": "Janeiro começa com bandeira verde e sem cobrança extra na conta de energia",
+      "lead": "Janeiro começa com bandeira verde e sem cobrança extra na conta de energia",
+      "fonte": "O Imparcial",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLXhCd0VRMndLR014MklVUkZPcTZwZmltZDZnOXRhOEJqdm1OMHZuZDdLbHd2VUtOQ0xDOWZkeEVndTA1T2ozTEJHNEYydVAwcW1hQ2tsRlJQaDFZQ0N5Q1VKc0FIOHlsTVJEVF9PR0VvVlJPdGxYQzJnN0ZmVE5sWC1xSDhuU1g4RUdndVNHMWNmRHlwMVRpZG9nNGRFZjhHLTJwZEhIc01yWWk5NGh1cHNSLS11Vi0xN2c?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-29T22:01:00Z",
+      "dominio": "oimparcial.com.br",
+      "tambem_em": [
+        "Diário da Guanabara",
+        "TAGD Advogados"
+      ],
+      "tema": "consumidor-residencial"
+    },
     {
       "id": "empresas_27402",
       "titulo": "Leilões do setor elétrico movimentaram quase R$ 100 bilhões em investimentos de 2026",
@@ -24,7 +40,7 @@
       "lead": "CCEE projeta PLD médio próximo ao piso regulatório em 2027",
       "fonte": "MegaWhat",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2hIbUJONjMzb3h4bVBZeXY5cC1SMDdUOURpTGh0aldzNUxFNjJiQzF4UFJISHdzVHJ0TTUyZFBFRU5SS0hZaW9NU3hzTWlSajV2RHFwNXNoeDFfUERCT0UxbmJUbDlpc3B6Z3ZPdHBvWllxb0JZSTJFR1h2TklDLUFCdlhNV3huLTJTVUp3TVFyX2hMdDA5eEdLTFEyTkVTOFE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1707762890671-52ef6d6f51e7?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-29T13:36:31Z",
       "dominio": "megawhat.uol.com.br",
@@ -48,7 +64,7 @@
       "lead": "Ano novo começa com bandeira tarifária verde em janeiro",
       "fonte": "Sistema OCEPAR",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekVQblUtZXRxSFRHRkl6Tk5ZOEZCRk5vQmdpWGUxV0FSWEtJZUFwdFBzWnEtY3JfZmdlOEJ4RW1ScTRTQ2ZRMTZvdk9yTkVDemxuZU55bHJxUG9Ncy1WMkNlNWtsNjVWeEdyMGZOWG5HSDlXSTFMRUluSlkzLXNQRXY0bnpRRHR6bDJmc3hIaWV0Uy1nQkdDWXF3N1dZZ0p1czlYejZUWnI3akk?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1555009784-ae7e7d1b97aa?w=600&q=70",
       "editoria": "tarifas",
       "data": "2026-12-29T07:51:11Z",
       "dominio": "paranacooperativo.coop.br",
@@ -64,21 +80,6 @@
       "editoria": "mercado-livre",
       "data": "2026-12-29T01:54:14Z",
       "dominio": "www.infomoney.com.br",
-      "tema": "consumidor-residencial"
-    },
-    {
-      "id": "tarifas_60673",
-      "titulo": "Bandeira verde na conta de luz em janeiro: Aneel mantém tarifa sem cobrança extra",
-      "lead": "Bandeira verde na conta de luz em janeiro: Aneel mantém tarifa sem cobrança extra",
-      "fonte": "Diário da Guanabara",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WenRPaGxCX0ItYzlVUUdHSm5Wc2RDVXJNODVZQUI5UlFFU1pndnBWUUZ2UGhGeUtoVVEwNERmMVY3dEs0dFNPOHEtZjVDckNsRWIwaDFDc1RnWnZDVVlvQWotMHFIQk8tWGxnWnJNaXZqM1BKN0E?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1762115106003-30a83b29f609?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-28T21:22:36Z",
-      "dominio": "dgrj.com.br",
-      "tambem_em": [
-        "TAGD Advogados"
-      ],
       "tema": "consumidor-residencial"
     },
     {

@@ -1,14 +1,50 @@
 {
-  "updated": "2026-12-30T23:07:45Z",
+  "updated": "2026-12-31T00:33:41Z",
   "total": 60,
   "itens": [
+    {
+      "id": "mercado-livre_33432",
+      "titulo": "Mercado livre de energia pode reduzir conta de luz em 2027",
+      "lead": "Mercado livre de energia pode reduzir conta de luz em 2027",
+      "fonte": "Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQckNGbjdvQk9UbG4yN0g4VHhjQ0d4VktSSFljcndVcTNNS3dpVEI3a1ZDcy0wOUxTcFQ0X0FVQnVCVjJUcGEwQlRtX0I3a1RvUUloaWNoV2Y4RGw4NTJyZXZNSGJoaG9YY2J5Um1xTEh5NGJTNE16Vlh2LVZrR0Q1R3J3ZnJpeGxEVGp3Q25Yb3d3MEhzRXc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-30T23:22:00Z",
+      "dominio": "www.gazetadopovo.com.br",
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "politica-energetica_14629",
+      "titulo": "MME avança em projetos que fortalecem fiscalização sobre atividade minerária com liberação de mais de R$ 11 milhões",
+      "lead": "MME avança em projetos que fortalecem fiscalização sobre atividade minerária com liberação de mais de R$ 11 milhões",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaFZzNUIzZ1RRSUdwWHdqQ29nWTB0UXVKQVh6NlIxeFZJbmdkWXVKOEVna0VYYVp6VmRJRHU4LUFXWFVibTJNRzdhUC1NVmV5cTZCVTZERkxUS2VSRnpwT1Q3cnRucnJHMC1ENjltWkZZZEx5Z1c0SXY2X0RTSkdzbnU3Z3pPSVNQNDRvaFpOUEdYVFZOc3NHS3plQzZnOVo2Y053ekhWeGJteFlNNDZVMTJGNlpGV25NN3ZRSngzXzY0NUN0N2ZLb0JxcUtOZTcyQ0N3b1RyWHJRVGZHR0kxWVhYRUVIUDJ6SVNmV2JhU2ljZVFHZmtXc0xpX0xhNU05cmFZ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-30T19:35:23Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "politica-energetica_2377",
+      "titulo": "Expansão recorde da transmissão fortalece infraestrutura elétrica e segurança energética do país",
+      "lead": "Expansão recorde da transmissão fortalece infraestrutura elétrica e segurança energética do país www.gov.br",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZWZ1TU5EeUNZLTFMcGEzMFRvQ1lyQ0hCR3lzNlpEZFVJRWhzV1lPWGZtUFgxbjhPX2pXenU0VVFTZ0VraHlnZXBJMW1iLU8tNl91NmNiTjhXdHVBcS1sMkFiTXBVNml2WjhZbUNTSjB1My1MTWR2NzB6X2lsWlBtbWdEOVpaaUtQd3M1SkNjWFdDaXdLSnVRTXFKQUFlWEFiRWxta1FZbmtfN0FuVGRfa1ZZa1dpZTE3dXMxN19Vckw3VHZrcDRxUzI5VUFmNWVpUXljR1lUQ0psbVU?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1543489816-c87b0f5f7dd4?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-30T19:06:57Z",
+      "dominio": "www.gov.br",
+      "tema": "transmissao-rede"
+    },
     {
       "id": "regulacao_17447",
       "titulo": "Aneel recalcula prêmios de risco hidrológico para 2027",
       "lead": "Aneel recalcula prêmios de risco hidrológico para 2027",
       "fonte": "MegaWhat",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2dOUmcxcTQxY3Vyd1NBOFlLNjdETUR4cElzM0RVVE1XbWh5eUJHN1lvZktwT0tvQzM2SERvS25wYm95WkRscWlWWElpSm5sWkVnSVZlSncteXlUSk0ySk8xbzNFVk53Z0tHSjYtRC1JLU5haXI4d1oyeXdhczZFa3Zhc1NkZTZjOFhaQlM4WVZHQWM2c3VvRkh2RlFoUVlDZFppb2F3?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
       "editoria": "regulacao",
       "data": "2026-12-30T18:25:00Z",
       "dominio": "megawhat.uol.com.br",
@@ -49,9 +85,11 @@
       "data": "2026-12-30T16:15:00Z",
       "dominio": "brumadinho.portaldacidade.com",
       "tambem_em": [
-        "O Imparcial",
+        "Sistema OCEPAR",
         "Diário da Guanabara",
-        "TAGD Advogados"
+        "TAGD Advogados",
+        "Grupo AMANHÃ",
+        "HoraMS"
       ],
       "tema": "consumidor-residencial"
     },
@@ -90,6 +128,18 @@
       "data": "2026-12-30T12:21:35Z",
       "dominio": "www.gov.br",
       "tema": "precos-mercado"
+    },
+    {
+      "id": "politica-energetica_44986",
+      "titulo": "Soberania, inclusão e desenvolvimento marcam avanços históricos nos setores de energia e mineração",
+      "lead": "Soberania, inclusão e desenvolvimento marcam avanços históricos nos setores de energia e mineração www.gov.br",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQlZMR3Y4eDNvM1lhdlVVSWthM1ozejdtWWsxWWFheEdMSC1QRERqVjFKcFJmbmRQSDVEZHhiOVg1aWZISmU0cDhGd2toc3hqQ2VaMlZmZXpqYkoyWnhUT0psR2Y4QXJwYmpHZnhjdGQ3NDdXVExaY2dkc1pFWHdfYmJCSjVyem91cjNkMG9CYXR5djJWR0pvMkR5TGNOcFluUTNXSjhrMkZsUTQ1RmRzaXNJODZxUW5pOGxwTk91bkloNUdET2pUSDBtSDJ1a0pscmNaU2hqVU5KUkV2?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-30T12:01:07Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
     },
     {
       "id": "regulacao_45499",
@@ -165,18 +215,6 @@
       "data": "2026-12-29T11:00:00Z",
       "dominio": "megawhat.uol.com.br",
       "tema": "precos-mercado"
-    },
-    {
-      "id": "tarifas_12433",
-      "titulo": "Ano novo começa com bandeira tarifária verde em janeiro",
-      "lead": "Ano novo começa com bandeira tarifária verde em janeiro",
-      "fonte": "Sistema OCEPAR",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekVQblUtZXRxSFRHRkl6Tk5ZOEZCRk5vQmdpWGUxV0FSWEtJZUFwdFBzWnEtY3JfZmdlOEJ4RW1ScTRTQ2ZRMTZvdk9yTkVDemxuZU55bHJxUG9Ncy1WMkNlNWtsNjVWeEdyMGZOWG5HSDlXSTFMRUluSlkzLXNQRXY0bnpRRHR6bDJmc3hIaWV0Uy1nQkdDWXF3N1dZZ0p1czlYejZUWnI3akk?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-29T07:51:11Z",
-      "dominio": "paranacooperativo.coop.br",
-      "tema": "consumidor-residencial"
     },
     {
       "id": "mercado-livre_67871",
@@ -266,18 +304,6 @@
       "tema": "baterias-armazenamento"
     },
     {
-      "id": "tarifas_97844",
-      "titulo": "Conta de luz começa 2027 sem taxa extra: Aneel mantém bandeira tarifária verde em janeiro",
-      "lead": "Conta de luz começa 2027 sem taxa extra: Aneel mantém bandeira tarifária verde em janeiro",
-      "fonte": "HoraMS",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0l6ZmhzUWg3cVdHa09SOTROZlUyR19xY3pFSXdHVWFKZzF2QUhheU5aOGJkLVp3NnY2TmlQa3ZTRjU3eUx6d2R6eThPeUdOT3dnT3Y1OVo4YndfVFNwSTFpSDdSWWFzZ1pKTjE1NlNhcUtsY1Q1bGsxd0hvM1YtVG02MFRPZw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-26T18:51:13Z",
-      "dominio": "horams.com.br",
-      "tema": "consumidor-residencial"
-    },
-    {
       "id": "tarifas_32431",
       "titulo": "Bandeira Tarifária Verde segue em vigor no mês de janeiro sem custos nas contas dos brasileiros",
       "lead": "Bandeira Tarifária Verde segue em vigor no mês de janeiro sem custos nas contas dos brasileiros",
@@ -325,8 +351,6 @@
       "dominio": "canalsolar.com.br",
       "tambem_em": [
         "Agência Gov",
-        "Metrópoles",
-        "ANEEL",
         "G1"
       ],
       "tema": "consumidor-residencial"
@@ -725,30 +749,6 @@
       "data": "2026-12-17T21:25:00Z",
       "dominio": "www.ocafezinho.com",
       "tema": "consumidor-residencial"
-    },
-    {
-      "id": "transicao_37809",
-      "titulo": "Baterias prometem revolucionar o setor elétrico brasileiro",
-      "lead": "Baterias prometem revolucionar o setor elétrico brasileiro",
-      "fonte": "Tribuna do Agreste",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaFpnMWlaTUxQTHBwaUp5azBnTFowa0d5cGpTa19oLTdsd0V6TjZSX081ZFBWdW51VmRGbWhuckpSaFNGV0NBVGlQLWpXOEdmelhOUzN2Z1FkZEs5eFcwXzhNQ2xWalY0TEZxTUFVVElIdzI3QnYzNVpGU25Db0tuQlI0VHJ3WjgtUElHc1EtaGE2RUR1dGZqZEIxNHYzTlpMbW9jTWZYRUNvUWV4YUh5YUJucXBDVVFmMEw0?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-17T20:37:00Z",
-      "dominio": "www.tribunadoagreste.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_46260",
-      "titulo": "Presidente dominicano Abinader inaugura primeiro sistema de armazenamento em baterias da rede nacional",
-      "lead": "Presidente dominicano Abinader inaugura primeiro sistema de armazenamento em baterias da rede nacional",
-      "fonte": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd1JZcHk5MnZ3QlRjNlNhNDNmbkZSaVZGcl90TG92X0ZNNElkc3BLZExwYUJ6aWdQVVZtTnJYa2FteVd6aXpWODVDTU1fbjRzVU50LXFleUFydmdzcmVJbVh6SkdNMHlUN0hid3E0TTJQcmNmeUE0ZjVYWGxaU0VQS1ZiT2tMOURtUzNHNVVpX3h5UFZ3UWlncXlaMHFDVVpneTJ1OHBMMk9EUXdGeWxmN1FGQjFFR0hSaGdZT0FacUM1NDJ4NDNsM2lYRElBM2lGOXUzeVRrZFE?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-17T19:24:47Z",
-      "dominio": "www.bnamericas.com",
-      "tema": "baterias-armazenamento"
     }
   ]
 }

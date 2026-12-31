@@ -1,18 +1,94 @@
 {
-  "updated": "2026-12-31T00:33:41Z",
+  "updated": "2026-12-31T19:15:20Z",
   "total": 60,
   "itens": [
     {
-      "id": "mercado-livre_33432",
-      "titulo": "Mercado livre de energia pode reduzir conta de luz em 2027",
-      "lead": "Mercado livre de energia pode reduzir conta de luz em 2027",
-      "fonte": "Gazeta do Povo",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQckNGbjdvQk9UbG4yN0g4VHhjQ0d4VktSSFljcndVcTNNS3dpVEI3a1ZDcy0wOUxTcFQ0X0FVQnVCVjJUcGEwQlRtX0I3a1RvUUloaWNoV2Y4RGw4NTJyZXZNSGJoaG9YY2J5Um1xTEh5NGJTNE16Vlh2LVZrR0Q1R3J3ZnJpeGxEVGp3Q25Yb3d3MEhzRXc?oc=5",
+      "id": "mercado-livre_10142",
+      "titulo": "Mercado livre de energia abre para comércio em 2027",
+      "lead": "Mercado livre de energia abre para comércio em 2027",
+      "fonte": "Claudio Dantas",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pSWJsRzFJVkE1a3cwaFJ3dkxfNXZwckQwYWkwdEEzVmVXNEk5dmpwcVFsZkNpNnNmLWJ0QlRiOVZ6aFBuZjVYNnlwenJhVE9jNERzSjI4UmRxYXg4V2R3b0lGeGFqa0JhdXpr?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-31T18:02:00Z",
+      "dominio": "claudiodantas.com.br",
+      "tambem_em": [
+        "Tribuna do Paraná",
+        "Gazeta do Povo"
+      ],
+      "tema": "precos-mercado"
+    },
+    {
+      "id": "politica-energetica_15452",
+      "titulo": "De recordes na produção a novos mercados, Lei do Combustível do Futuro transforma setor de biocombustíveis no Brasil",
+      "lead": "De recordes na produção a novos mercados, Lei do Combustível do Futuro transforma setor de biocombustíveis no Brasil",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZm5RaVk1em5LWVo3eGNzcGl4QkVBaHNwTGNWTVhDQ2pCWjF2TWF5bVg5VVh1czd0cXRNM2J6LWJBcU9ydXptZ1lWd0R0elg3bDl5ckVVQjlueFRtMXRHYjBkSFctYzNYRVVpYnVjdHFPVUdlNmQzY25FaXB6ZG5ZamRtSXBZV1Z1NVpHRDBJbFdVWkdPa1kxajU3ZUhwaUJzcVRtYlFwN0dpRmk2dGs2SGtLMDNqM1c2VUJILUJrS24xSFlxVU8yNWkyRkhfQVo1dzFMUk9TaXVsdFZ6a2RWU1ZPYTkyTVJuLTZaU0FzRmxJZUhh?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1509390288171-ce2088f7d08e?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-31T16:55:54Z",
+      "dominio": "www.gov.br",
+      "tema": "termica-gas"
+    },
+    {
+      "id": "politica-energetica_29773",
+      "titulo": "Luz do Povo beneficia 19,7 milhões de famílias em todos os estados brasileiros",
+      "lead": "Luz do Povo beneficia 19,7 milhões de famílias em todos os estados brasileiros",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdGZwcGdlZVZzV3czQ2ZOVjhxVUROM2FTNlpMaUVHdEJLd0IyN3U5ZDlIZGhKZ2RVX3JTVDhONEp0V1J3RzVWRWl2RG9od3Vkd3dTQUlLRS0zamR1N3NlZ2Rfb0E4bFhKY19BU3d0ajhjbkNaYXF4aGxyVkNQMklFQjhBV2IwWV9hdjZLdEJ2U0hjRWNWeElFZlYtMk5SUGVCVnNrT3JUeTVWQ1kyODJlc3FTUkRNcHRfV21IU3h2UUxsbHc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-31T13:57:19Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "mercado-livre_86342",
+      "titulo": "Leilões de energia deixam conta de R$ 602 bilhões para consumidores",
+      "lead": "Leilões de energia deixam conta de R$ 602 bilhões para consumidores",
+      "fonte": "Claudio Dantas",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6V1hleTZUdF9fSnRZdWhzeWdld3pQd0dCcHhaVXlTRTF3OFZ0WWZwanp2Zzg3ME1xOENydUlTbGsyOE1JZnFvdmkxX085NS1LMFllVTdaSTh2SEJnMXFtX2FzdGZPdWc3ZmJMbTFIZXNILVVPY0FXSGtfU25Mbm8?oc=5",
       "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
       "editoria": "mercado-livre",
-      "data": "2026-12-30T23:22:00Z",
-      "dominio": "www.gazetadopovo.com.br",
+      "data": "2026-12-31T13:30:27Z",
+      "dominio": "claudiodantas.com.br",
       "tema": "consumidor-residencial"
+    },
+    {
+      "id": "regulacao_39066",
+      "titulo": "ANEEL prorroga prazo de regularização da Tarifa Social e evita corte do benefício para 190,7 mil famílias em Minas",
+      "lead": "ANEEL prorroga prazo de regularização da Tarifa Social e evita corte do benefício para 190,7 mil famílias em Minas",
+      "fonte": "Jornal S'passo",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSDk4d1VRWFJ4UjlTTWxOcDRETDdIOTRkMmRiUXR6TmN5OTdSbFRRczlXRVU4YmY1cDBBZEZWbmx2d3RtS2prc3FUWThGUDY5OHNSZ3dkOG1sbnBVZTdfNndzNG5FdEdWbnRmS3hESlVRYTl5RU1WVjA2YTJTUlFlOHZuWFo3b0k4bl8wdFI4NkxncnFWMWpneUVtQTNfczRpeGNCaHJiX096ejF3SmFtZXpUdjMtVk9mNzFWdWlKN2dfVkZHZHFGaVhtbllXMU5OdFptakM4S0J5QQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-31T13:14:51Z",
+      "dominio": "jornalspasso.com.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "mercado-livre_37140",
+      "titulo": "Brasil fortalece protagonismo global com a criação da Política Nacional De Transição Energética",
+      "lead": "Brasil fortalece protagonismo global com a criação da Política Nacional De Transição Energética",
+      "fonte": "www.gov.br",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTk4zQW9JNFlNUnpOWkVaV2loQmxwNy1DaVBPRXZRakdlaHJmY2c2UjA5SmNPanNPV2U2NFkxbWhJUFpnMkQtQmQ2ODRsNzdYbk5zZHBUOENfRDNEZERGZFJkMmNaLTBXU3lWcVRCZk83ZnZNSXVuTUJRZXh1SUlQbTl4bmROZmFVcmZOMTJYUE85TFlYd1pWWjNVbnhTQl9vNURfU3V5ZjNKNjk0NGFTdlJ5Q25ObUk3UlhfT3g4LXEtdjZFX2FZYTljdmZCbzFJQ3lEU29wcHJhdw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-31T12:30:45Z",
+      "dominio": "www.gov.br",
+      "tema": "precos-mercado"
+    },
+    {
+      "id": "transicao_43440",
+      "titulo": "Acre terá o primeiro sistema de baterias licitado na transmissão de energia do Brasil",
+      "lead": "Acre terá o primeiro sistema de baterias licitado na transmissão de energia do Brasil",
+      "fonte": "Acre Agora",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOWtsN2E2enlXUzh2R1hzbk1UWlpiWW9mX3UtbXY0bjlXakxrUTgwQ280RVRuS0JWQ0N5UmppVVdwTnZfWnVvM3FmdExaZmZVZTNwX0xXVXEtMkNUd2FPVkJkS1FISkRGdEdRR1ZWaXAyS3QyRVh4Nms0NXpzSmswVmNuWUMxbmpvYXhlZDFZclBxRlA3bUh2OE5wWXhtbk5TdFlCYkE3VDluWDZ1ME16cjVQZXZZbnpRb3dv0gHDAUFVX3lxTE5fY1NvWDByYnF4el82U3luQWtYQTV0RTV5ZER4TW5PYUVPMzExc3FoTkprTjVjWEtud3B0Nkh5NXlQbllZYlNSYUswc2VTa193WjJaVWFPcUFyTXhWMllHZFBSTUpBZUd0Q3F0X0JsWTNvUG1JamFKaFJMaXJyakZ1NHpTUmlhS3M0c3cwU0VvamRIU0tVRXlzR3ZrdEtkdmoza0RJd09PcGhZN2Y3OUJ3bmlPcmdQcXc2RGhYbTZhQ3RIbw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-31T05:18:02Z",
+      "dominio": "acreagora.com",
+      "tema": "baterias-armazenamento"
     },
     {
       "id": "politica-energetica_14629",
@@ -20,7 +96,7 @@
       "lead": "MME avança em projetos que fortalecem fiscalização sobre atividade minerária com liberação de mais de R$ 11 milhões",
       "fonte": "MME",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaFZzNUIzZ1RRSUdwWHdqQ29nWTB0UXVKQVh6NlIxeFZJbmdkWXVKOEVna0VYYVp6VmRJRHU4LUFXWFVibTJNRzdhUC1NVmV5cTZCVTZERkxUS2VSRnpwT1Q3cnRucnJHMC1ENjltWkZZZEx5Z1c0SXY2X0RTSkdzbnU3Z3pPSVNQNDRvaFpOUEdYVFZOc3NHS3plQzZnOVo2Y053ekhWeGJteFlNNDZVMTJGNlpGV25NN3ZRSngzXzY0NUN0N2ZLb0JxcUtOZTcyQ0N3b1RyWHJRVGZHR0kxWVhYRUVIUDJ6SVNmV2JhU2ljZVFHZmtXc0xpX0xhNU05cmFZ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-12-30T19:35:23Z",
       "dominio": "www.gov.br",
@@ -94,6 +170,18 @@
       "tema": "consumidor-residencial"
     },
     {
+      "id": "transicao_54243",
+      "titulo": "A Índia aumentou seus leilões de sistemas de armazenamento de energia em baterias (BESS) em 2,5 vezes e atingiu 155,1 GWh instalados em 2026.",
+      "lead": "A Índia aumentou seus leilões de sistemas de armazenamento de energia em baterias (BESS) em 2,5 vezes e atingiu 155,1 GWh instalados em 2026.",
+      "fonte": "Energía Estratégica",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeElsLWdlaExUbUZFUE1YeEViNzdQZ0VKQjlFX1I1MEhJdkFrNjZydy1HcFhBVGJuSFZzaXFNZ3FDR1VtTzVITzJYSmNieEFWTV93TEZGQ0FXOGNOWnBzemFfazFLWFNvak9pZHliR0xKWEY5dm1EZXZfaV81anNXcHNKU3RCd29YdkdoSXhjM19JQnduVjNjOEVXZzVSR3hCRUpMQVd1OHJhZkVBQkIzNzlYYm5YeTZlbFdVc25XUXlDekd6MmdxZA?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
+      "editoria": "transicao",
+      "data": "2026-12-30T16:09:44Z",
+      "dominio": "www.energiaestrategica.com",
+      "tema": "baterias-armazenamento"
+    },
+    {
       "id": "mercado-livre_80842",
       "titulo": "STF limita efeitos de decisão que afastou ICMS sobre subsídio de luz",
       "lead": "STF limita efeitos de decisão que afastou ICMS sobre subsídio de luz",
@@ -103,6 +191,18 @@
       "editoria": "mercado-livre",
       "data": "2026-12-30T15:00:05Z",
       "dominio": "www.migalhas.com.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "regulacao_83881",
+      "titulo": "ANEEL acompanha in loco as medidas adotadas pela Light para restabelecer a energia no Rio de Janeiro",
+      "lead": "ANEEL acompanha in loco as medidas adotadas pela Light para restabelecer a energia no Rio de Janeiro Governo Federal",
+      "fonte": "ANEEL",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVTQzU292TkRCX3pjSzV5SVROTTdsWWJQMUx3RVRxbldXRUZGNDQtQkEyWnc2a1JmX0UyNW13MjlSZG90TktEQXdYYlJPb0hZclFIQ2FYa0c2dDVjclpXRXZnM0xtRWU2V1hBZkZvM1hKR3I5cmtFbVhlU3NubzNDV19GWVp4czRQX2ZZRUF0dkZXMkN0bEYxOEhHVUVBNnBDek5uc05taE9WQnJVSW0zWDFpWDlNQXZDUHZMT1hBaEtXVi1oUlhuRzB3WjFacjQ0R3g0RDk2N0MtaGM?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
+      "editoria": "regulacao",
+      "data": "2026-12-30T14:37:00Z",
+      "dominio": "www.gov.br",
       "tema": "regulacao-institucional"
     },
     {
@@ -297,7 +397,7 @@
       "lead": "Como funcionará sistema de baterias de energia do tamanho de dois campos de futebol no Ceará?",
       "fonte": "Diário do Nordeste",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNVVQ4NjhWMVdEUTFXT1A3UTVwdnBQbWN2UWZQbjBFWllBQkFZOHA0TkgtOXpaX2FFSE1yLWxiYXhRWkVPWHRCY0FpQkFDczFDWDM3VHY3Wlp4ZDV5TVZ2cFF6eUdoelBxQU1GcmNJTlNZazJoeUYtQmpQNHhuajI0TzRQX3NZbGVwa3YtUGZGLWRaTEF0U2M5am1kNXY4bnVDVV9ZRFRtQ1E3dXhxV3g2d1NsQUIwVnJ2TzF6dDg2MENWZG5sYXE2NGlLOTZ1RUxNMHZFa0tRam9VVGV5WnJxTmRoMFRHekhMWlMyUXpuV3psUXEybFZnNzlmMDZ6cnVVd3U4MHVoUnN2a00?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-26T19:00:00Z",
       "dominio": "diariodonordeste.verdesmares.com.br",
@@ -333,7 +433,7 @@
       "lead": "Após estreia das baterias, setor elétrico mira leilão de hidrelétricas reversíveis em 2027",
       "fonte": "eixos",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWwwNHZ0TUxhUDN3b3ZmeE9zeW1SQzBubThsbGRnWVhIcWo2V0E1RFJUWEZEZmJrU1ZTMGdtTkFnNG9ibWxLUzlVaFl1TFZqLUg2TUF5QTFrYUNsaENwZGFtZnVMVzhDR0pYUGFkdDM1Q3dVV3duZ3Z4YlBKQjQyS0ZnU19KQl8zbHVMUGU0cVJSUnRDc3hQR2Zybjk3cWZXNEstc0ZmZjBJRkc0WndzQTVuajBrVXU1SENlYjZEa0RPWVdCRkxZ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
       "editoria": "transicao",
       "data": "2026-12-24T15:00:00Z",
       "dominio": "eixos.com.br",
@@ -350,8 +450,7 @@
       "data": "2026-12-24T11:38:30Z",
       "dominio": "canalsolar.com.br",
       "tambem_em": [
-        "Agência Gov",
-        "G1"
+        "Governo Federal"
       ],
       "tema": "consumidor-residencial"
     },
@@ -365,6 +464,21 @@
       "editoria": "tarifas",
       "data": "2026-12-24T00:56:00Z",
       "dominio": "agenciabrasil.ebc.com.br",
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "tarifas_55542",
+      "titulo": "Conta de luz: Aneel mantém bandeira tarifária verde em janeiro",
+      "lead": "Conta de luz: Aneel mantém bandeira tarifária verde em janeiro",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONU1NNEt4NG5QeUJIZ2NpQzEtYXVNdVpwbFlQY245aVgzRnBNREV3Ylh1WTRleWVBRU9TX1JiNjBCSm9RcnB2SXUweWhYd3NNUVk0QkZvZVp1Z3JFRnQ0cVNxT0diVEx1X2FCYW5WemhEUW1weDlBY3R1RDNQd0VXUVVhWWFGcGxaZ1BRWTgtNkNTQUh4UV9fcGh4NHRXOE5CT2VZeXBCNUpwRkplUTF5ZG9SYlZrcUHSAcYBQVVfeXFMUEQtZ0dIN2hTT1NjVHhWaEE1UHpIaWVuQ0FONkM1cC1INktYU2VLMzVZdkQwVnRmVjJ4ZC1PSTRidGtXdlRBeUhQX2pFbl9mc2kzWHFqaXNpdGhRTTZTcnNIUm1IUUcydllqZlE1TXdqNXRnUUhILVk0c0VUUGhtdjlKcHlYNzc4OFRNTnNneE5tbkZ4cFRCQXFSZldIRFhIYXBlc2hsRU1MMndmbEV3MW5vT1J6UzJhWk1GTW8zZkRYdmdlVGNR?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-23T23:21:20Z",
+      "dominio": "g1.globo.com",
+      "tambem_em": [
+        "Metrópoles"
+      ],
       "tema": "consumidor-residencial"
     },
     {
@@ -633,122 +747,6 @@
       "data": "2026-12-19T13:00:46Z",
       "dominio": "canalsolar.com.br",
       "tema": "precos-mercado"
-    },
-    {
-      "id": "transicao_72509",
-      "titulo": "Parlamentares brasileiros aprovam o compartilhamento dos custos de sistemas de armazenamento de energia em baterias (BESS) entre os consumidores e encaminham o projeto de lei ao Senado.",
-      "lead": "Parlamentares brasileiros aprovam o compartilhamento dos custos de sistemas de armazenamento de energia em baterias (BESS) entre os consumidores e encaminham o projeto de lei ao Senado.",
-      "fonte": "Energía Estratégica",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVzhiZXktMldQTW5ScUY1aW5nV3BPTXc2Zi05T1JEMVM5SGx2a3NyRTJQRFp6Y0kzLVpOeTlwZUVuZ1JxTW5tdFhVbGtKMXEtOG16OUk5aG9GWHdOeWUyZFp5eng0RWxZUDltM1NYbV9reE9keF9fRTdxRVRGb3NBNVM2TjRLQjR6TXNYQk0xMVR4MFlJc19wcFEzRmlBQms2OUhUZmluSnZEenFPQzI3R2x4aVd5eHJ1WGI4WGdPTFhmd2Q0XzBFOXNRcTBxLTAwaUFKZnRQMXMtTGxwTGoyVVoyNndVLXpGOG1RanhlSzk5YUN4b0VjMTd5MjY2czMzRWFEWGNSVnU?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-18T21:56:15Z",
-      "dominio": "www.energiaestrategica.com",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_72794",
-      "titulo": "Leilões de baterias evidenciam papel estratégico de Itaipu no sistema elétrico brasileiro",
-      "lead": "Leilões de baterias evidenciam papel estratégico de Itaipu no sistema elétrico brasileiro",
-      "fonte": "Brasil Fora da Caverna",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTkpLeE55UDB6em5FOVRfNkhaNnhDWHBYZGZsWHJFYTJPcnBERGRUWm5GUzdOaGp4YjN1YzUzbmtMQVJ5alJZM1JsSUFSbXNiTGpwYUZLNmdsY0lEUURndUdPRjk0OUZiNWZvUmh3cUE0cEhYbWtzc211M2pQMWljT01RSHo2Skx2REV4TkF6UTJvNk9WdGlLeWNNYTdEdllxellpSTJUdUlpMFN5ZkZTSDdJUE9HOGpQQkYwWExvR1dhb1k?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-18T21:00:07Z",
-      "dominio": "brasilforadacaverna.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "mercado-livre_71874",
-      "titulo": "Mercado livre de energia: os 5 movimentos de 2026 que gestores precisam acompanhar em 2027",
-      "lead": "Mercado livre de energia: os 5 movimentos de 2026 que gestores precisam acompanhar em 2027",
-      "fonte": "Administradores",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ3hhQ05nVGFGaGlFNTdXVjZVX0Nna0tCV0ppcHozZEhjQmp4empHbkJNbms3Z3VXVWpRYTdSTkJUUjBHcXhpR1dXYlAweWxMU0dsM1lPWGtFMFJ2TFd4NXZySVhxV2lvT1phOWdDdDhzX0JNSjdjXzFVcDZCdk5LZzJ3WjBINzdpV0tob3U4cjlVbXpNeUJLS1pkOHdpVDB4UXU0aTBWcHFnMW5YN0NzTVYtN19jaTRFSkxrU2lyOEdxVTdacWxwazQ5NjZQQQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1669399213378-2853e748f217?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-18T20:12:30Z",
-      "dominio": "www.administradores.com.br",
-      "tema": "precos-mercado"
-    },
-    {
-      "id": "regulacao_5217",
-      "titulo": "ANEEL lança quarta edição do boletim InfoTarifa",
-      "lead": "ANEEL lança quarta edição do boletim InfoTarifa Governo Federal",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmNVZUNCUE5kczJ3cHplYTIzR0s2OHd0aUUweHhESF80Q2RjMmcxWV9kQnRMb0M2VFl2a25kbzF2NTBSc19nZnlHdWFwU2FnWWZxOHRzTFNyS3JNeHRhUnVtdHVycjFkVnpLN2FwT2ZlaUtjZzNZd21SeXlrNEtHYkZXbVFQcTdtRFlDZ29aNy1IOXFxSzVnV01sWExlOUc4NnF3?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-18T19:19:52Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "tarifas_26939",
-      "titulo": "Tarifa de energia sobe 9,3% em 2026 e fica acima da inflação, pressionada pela CDE",
-      "lead": "Tarifa de energia sobe 9,3% em 2026 e fica acima da inflação, pressionada pela CDE",
-      "fonte": "eixos",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaXlsbThlakJDYWZMS0RoRVljN09rM3NNZmhGd0MteXpUYmExSnEyQkdpZ2xNaENUSTZ3UzFDd0lWbHl0YTVObVd5N1QtcGhqb0FJc2piYjlzM1lJbHJianktZkNObHg0UzJ4dmRnYUYxTHpYU09veXY1WUdrc1loZzdKTkhrTDFKYTNfeHFvN2JaTVhaVG5mOFpNN1JXUFdfdkZ1SHdyMWVPR2MxNjdXaDFYbXQ3WG9nWmc?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1775492783108-5714035b298b?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-18T17:11:24Z",
-      "dominio": "eixos.com.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "tarifas_91929",
-      "titulo": "Conta de luz deve ter quase R$ 48 bilhões em subsídios em 2027, além de impostos e taxas",
-      "lead": "Conta de luz deve ter quase R$ 48 bilhões em subsídios em 2027, além de impostos e taxas",
-      "fonte": "R7",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUmJoRnpyV0U0dFphYnRMQk1ZdG5rUk1UWlFJbWRadWROOHM2bVhNeG9OLThfbTEtQzd1M3M3eXFQd3lNSEJzTlhLa0hUSExBYzZwODdwU0prSDE1a1V0em9DVjlGUExtaTNuOENVNnFSMmIyRjdESWdQbEFMSXJZVWVRRDRBZElsdW5aMGF0LVFHNWpOdGJUcHhYcGp0MkQ0bXZkZXRDdnFVZTIwRzdMSjVSOWltUlBvQ0V0QXQxb3BBUmVoNzMwWTlvTEJaYzMy?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-18T04:32:31Z",
-      "dominio": "noticias.r7.com",
-      "tambem_em": [
-        "Expressão Rondônia",
-        "G1",
-        "CNN Brasil"
-      ],
-      "tema": "consumidor-residencial"
-    },
-    {
-      "id": "transicao_8436",
-      "titulo": "Câmara aprova projeto que faz consumidor pagar por energia de baterias e pode encarecer conta de luz",
-      "lead": "Câmara aprova projeto que faz consumidor pagar por energia de baterias e pode encarecer conta de luz",
-      "fonte": "Tribuna da Bahia",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY19QMWVFRjdfNTdhU2xOUzJnMW9CMnNNQ3pDVFBscG9adWhIN1BGN2g4ZVhZY0xBWkkwaVFQS2NWQ05EdktNZF9RcnpsU0thNDVEcG1YM3h0bDRGVkpsZHR5a1dBd1hNMk4tSmYyWjdfVk4zTVNPZlhSd2RiaDFKQnZDMUtZeXZOdlZCZUVJOUc2T0pGZXpRWnAwXy1HelM5aklRSXdIekY1VUNaYWtyUUtZSlkxUm1rZEg2eEF1RVY2YThsYUgwc0xPU0NXQVRZV3NGY3dCWQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-18T04:00:00Z",
-      "dominio": "www.trbn.com.br",
-      "tambem_em": [
-        "Estadão"
-      ],
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "regulacao_90921",
-      "titulo": "Atuação da Agrespi reduz impacto do reajuste da energia elétrica no Piauí",
-      "lead": "Atuação da Agrespi reduz impacto do reajuste da energia elétrica no Piauí",
-      "fonte": "Portal Chapada Grande",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMmhNY1ZraEowUHVZRWpCVDFhaW5pMnRpSnVtbTdfTFE5ak5Ea29lcTZWNUFPb1JCTjNHaFo2Mkhwc0lfUmlCbmQwZG15Q0htdGE3WndCdFduTVMtTG5CdnhfNV94MDEtNV9YR2RkN3c1R1Rza0lUbnJyRzF5NHVhS2NCQk9ma3E5M3IzYXVDZXRvQ2lLb09rbnM5UkxZdUdrZGswd2k5ZWFiY3RYSTZFZDBHR1dKOFhZd3c?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-18T00:16:20Z",
-      "dominio": "www.chapadagrande.com",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "tarifas_27813",
-      "titulo": "CDE de R$ 56,4 bi pesa 0,67% a mais na conta de luz do Norte e Nordeste",
-      "lead": "CDE de R$ 56,4 bi pesa 0,67% a mais na conta de luz do Norte e Nordeste",
-      "fonte": "O Cafezinho",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZk10UlJfQXZnNnljTjR1c01ibWpndTV0VXRuNHVXZnpWb2I1OXRIUmJwYWlQb1B2XzMxX1J6Qm9IcjlLWmh6MzNjYUhMTVRyRXgzZGk4eE92Ynp1RUJCVUFjbElPSjJiak9obDB3ZDNaWUFNR05uTlhQQ1pISzZRMVh5TG84cDZJSEpEVVNZMjY1V0lUbHk2T1Nfbzc5eDdfYTEwVWM2NTJ6QdIBrwFBVV95cUxQak1oYkFLR2NmWWpnOHY4ZnVfUy0zZzVxdU4xR2lvQ19Od2VDOHlGWVBONGVLZjJRd3ZvY3R0eHhzWnZia3dINXYta3JtYTl1UGlIVHQ1TnQ2UDRMY2d6dFRCQkZ6eHNEYzlpcmdoSWRuMG1vb1gyazhlN3NDN3FDNnR4aTk0bHdqbXFuSXNCbnJqZTN3SzM1MDZ2WEFDbWotWjV1WWttOWotNk1HWkNz?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1555009784-ae7e7d1b97aa?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-17T21:25:00Z",
-      "dominio": "www.ocafezinho.com",
-      "tema": "consumidor-residencial"
     }
   ]
 }

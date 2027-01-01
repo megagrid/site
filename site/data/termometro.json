@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T00:54:21Z",
-  "score": 30,
+  "updated": "2027-01-01T19:14:40Z",
+  "score": 36,
   "nivel": "normal",
   "nivel_desc": "Mercado em equilíbrio",
   "componentes": {
@@ -17,11 +17,11 @@
     "pld_momentum": {
       "peso": 20,
       "valor": 57.31,
-      "score": 8
+      "score": 33
     },
     "carga": {
       "peso": 10,
-      "valor": 97874,
+      "valor": 99357,
       "score": 50
     },
     "bandeira": {

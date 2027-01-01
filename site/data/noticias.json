@@ -1,14 +1,54 @@
 {
-  "updated": "2027-01-01T00:54:28Z",
+  "updated": "2027-01-01T19:14:47Z",
   "total": 60,
   "itens": [
+    {
+      "id": "tarifas_83746",
+      "titulo": "2027 começa com bandeira tarifária verde em janeiro",
+      "lead": "2027 começa com bandeira tarifária verde em janeiro",
+      "fonte": "Portal Contexto",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM2d0ajBGNk50S3UwYkdqOE80N1lIMGRwZmpMNzZpemg1Mm5fRXdpRjlOMjNFcnJ1WWNxNk5FSm1weHlheExRbWFLaXo2NW5zX3d4dmFDLWJXUVJsRjlJYk9IcmpLd0dKUlo1LXNVNkd6eVgzdmhwVkFuME1BODlCaUttbGw1QQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1604176857763-71877b24864e?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2027-01-01T16:06:24Z",
+      "dominio": "portalcontexto.com",
+      "tambem_em": [
+        "Gazeta de Toledo",
+        "Diario de Aparecida"
+      ],
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "tarifas_91383",
+      "titulo": "Conta de luz de janeiro vem sem taxa extra em Aracati com bandeira verde pelo quarto mês",
+      "lead": "Conta de luz de janeiro vem sem taxa extra em Aracati com bandeira verde pelo quarto mês",
+      "fonte": "Sinal News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0sxOU93SGF1clF5WE95TUhPVWFuekRYZlVmZ0VzR0p5eE1FVVU5V3JXQmdCTDBzRkhoVVU2NUNrRXNUY2RjZXVUVEp5TWpGOWVVNkgyM2xwdy1lbmQtVktiYVhVd3dhRjgzOERBUXRZMDlESXVEYTRlRDU2Sy1OX2RmcnZNSjRGck1Gb2J6dVJHcjBYb200R2FuUVplanlMYktZZ3d3VGM4SnZFRDVTZ09vcTA?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2027-01-01T15:40:06Z",
+      "dominio": "sinalnews.com.br",
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "politica-energetica_37052",
+      "titulo": "Avaliação ambiental inédita abre caminho para a oferta de 29 blocos de petróleo e gás no Nordeste",
+      "lead": "Avaliação ambiental inédita abre caminho para a oferta de 29 blocos de petróleo e gás no Nordeste www.gov.br",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcUhuanhIdjJxd2FjVkl3OWl4ejVfNk0xaGJXQVcyX1BDMXMyLTdGQ21PMzVYQjlZNVBvdUk5MHF3NGtBYlBZVEJMY09Wd0FsZk04VE51X1M4al9WbUVrVmUtMTc1eGJxYldFX1NSdmk5TkstdWt4Z2VuZTNUZUFOOG0xbXRQX0xzcnRhRFdON3ctTkRLNzF4YXNTNnM5RnZDLUxjR21NWWs4TG5aZVhNdnhfQ2V1NGs3MktwbnlOQk40RU5yQjlNSmw5dWV5X2NXb0VibXZrQ25IUmFZ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2027-01-01T15:05:07Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
     {
       "id": "politica-energetica_45458",
       "titulo": "Governo do Brasil aprova o Plano Decenal de Expansão de Energia 2036",
       "lead": "Governo do Brasil aprova o Plano Decenal de Expansão de Energia 2036",
       "fonte": "MME",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdm9tdmJmaXMwdTFNTDBvdW5vVFJFd2JJRjFKZzBEUGpULTlzQmZ3WTI2RG5Jd3ZpcmFOUFAyV2hrR2ZrWGFPd21MQlMtWHpKWUZ6NmtFMl9HSXJJMjJiMUtJMDNUazZ0a2loM0VCTGhaUDV0SWJTWmtRcHdmWldUeTFjdmF4cERpZkRuc1kwWnFXSm9jUjFwSFcwUzk1dXlaalFGT19oUGhXQTVzTFNGUFJ3eEY3QQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-12-31T22:16:39Z",
       "dominio": "www.gov.br",
@@ -20,23 +60,11 @@
       "lead": "MME publica plano para eliminar o uso de mercúrio na mineração artesanal de ouro no Brasil www.gov.br",
       "fonte": "MME",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORjROdUFkQUZDNVVXbGtrLWZ3YnpvcjFpdEM1b0NtVWpXcEcyMkt4VmlzNHlvdnozOFNTS2RJRjF0UlJMQkFKaTNwSHdaZUJJRnlkMEktcWVCRzVUeFNhZWl2ek44RUgzZ0VuZUE1YVFJLUptVVI4eC1jSjRoa0t3VG5qdzNVYUN6NDRBYmo5NHNJaVc0VE1nQkdfVDczRUZKcDhDNWpTQWRISFJTeTZrYU9KeGNWM1lLbGQtUE9hUHB1N25DNF9HQ1VnU3VycUd4eUpMRmk5MkdQbW1xS3NLOE44VGthQQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
       "editoria": "politica-energetica",
       "data": "2026-12-31T22:16:28Z",
       "dominio": "www.gov.br",
       "tema": "regulacao-institucional"
-    },
-    {
-      "id": "tarifas_46916",
-      "titulo": "Goiás começa 2027 sem cobrança extra de bandeira tarifária na conta de luz",
-      "lead": "Goiás começa 2027 sem cobrança extra de bandeira tarifária na conta de luz",
-      "fonte": "Diario de Aparecida",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUzRqS1hWbmRQU3JHclEtcU4wUVl6d2Q4ekEwanN0MTNaa1ljRjBaVEwwa3F2ZHZKejdYaWQ2bTl5THJpUjhQT3lFQ1RheGU3WFdySlpJOW5VVFFfa2FLQTI4ZENJS3I0WVZPSlYzNlgyN21YV2dPRnpzS1ZTWUtCRlU0aXhfV0Eza1dIMl9EVFNkS18tSEJNZmVQYlBiOXlfanhrS3BlZnNibS1LeS1xU2Q0bG45a2h5VG1IZmNxUDI?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
-      "editoria": "tarifas",
-      "data": "2026-12-31T20:00:52Z",
-      "dominio": "www.diariodeaparecida.com.br",
-      "tema": "consumidor-residencial"
     },
     {
       "id": "politica-energetica_47168",
@@ -112,6 +140,18 @@
       "editoria": "regulacao",
       "data": "2026-12-31T13:14:51Z",
       "dominio": "jornalspasso.com.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "politica-energetica_27653",
+      "titulo": "MME renova concessão da Enel Ceará por 30 anos e reforça exigências de qualidade no fornecimento de energia",
+      "lead": "MME renova concessão da Enel Ceará por 30 anos e reforça exigências de qualidade no fornecimento de energia www.gov.br",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONnVOWF9HbnRIOFlSZnI1Q3lZZ3c4dEN3RU9TcmtMZEozclQ2NnRlVWIxOUxuRk9hX2VLektsRjI0NXFoWUp4NWhpRTZRX0o4dldBN1NQMmFhaTFnbktxMUdFU0g1TDhYTWlLcUphV3kxX2dsSnpYMktabHhxZ25PdXZmTzRlWnZLZVc2V3ppOHZXUGR2b3NLZThPeWx5U0M1TnlGODZCUUNEcEVyYTJWUXQtMmFPREVGZ0RXcUpydHU3LVF2RXlHZzBhNi1QcmNvTV84MXRXSEYxckZxWFByOWJCRnkyWHVobGxnOQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-31T12:43:14Z",
+      "dominio": "www.gov.br",
       "tema": "regulacao-institucional"
     },
     {
@@ -377,15 +417,39 @@
       "tema": "precos-mercado"
     },
     {
+      "id": "tarifas_66618",
+      "titulo": "Ano novo começa com bandeira tarifária verde em janeiro",
+      "lead": "Ano novo começa com bandeira tarifária verde em janeiro",
+      "fonte": "Sistema OCEPAR",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekVQblUtZXRxSFRHRkl6Tk5ZOEZCRk5vQmdpWGUxV0FSWEtJZUFwdFBzWnEtY3JfZmdlOEJ4RW1ScTRTQ2ZRMTZvdk9yTkVDemxuZU55bHJxUG9Ncy1WMkNlNWtsNjVWeEdyMGZOWG5HSDlXSTFMRUluSlkzLXNQRXY0bnpRRHR6bDJmc3hIaWV0Uy1nQkdDWXF3N1dZZ0p1czlYejZUWnI3akk?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-29T07:51:11Z",
+      "dominio": "paranacooperativo.coop.br",
+      "tema": "consumidor-residencial"
+    },
+    {
       "id": "mercado-livre_67871",
       "titulo": "Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE",
       "lead": "Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE",
       "fonte": "InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcUl0Q0pjalFVU0hzT1ZTRUhQMkx2ZGJFYkVaWnZnbkFQRXZndUw4dEhlVWp3LUJGNm9XRWxpMDFNVXVadW5OVlJnZTFOeHNpRXVETG9RY1F2T21raG9XRkRPWDh1bmJfeWNEYmRYdy1nUWF2c1dDRmV3SGtiUzUzbVotR0hhb1RXUEduQTVZRXh4aE9kV0V1NG1YU1E2SVNZeHduN3F1aHRiZEtHWkHSAbMBQVVfeXFMTUg4WUoyVzVhTW1oMWpyVVdaQmR5OXJmaWc5d0FDNkJiNS11YWhBcDBiM0Ntb2E2cUNPdWFNYXJWSUxIOHJEVGNsRVhWMjg2YzdCcmRFdk9rQklWcFRxUTNpSDVrX3hMNC1jUFdOWTFLZExHRWdXX1lRODYwMWZXTmJkaDctbGdRMFdiZGV5WjFha2Nxc0U0bGdkbFREWmZrU0M1bGJiMVhPNkZZVnZKNTNUWjg?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1762115106003-30a83b29f609?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-29T01:54:14Z",
       "dominio": "www.infomoney.com.br",
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "tarifas_24674",
+      "titulo": "Conta de luz terá bandeira verde em janeiro",
+      "lead": "Conta de luz terá bandeira verde em janeiro",
+      "fonte": "TAGD Advogados",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vQnRIVTFNUVVSYzRicjJMMFJDSEFWeC1jWVVrRzUxM1VYT1JvLXFZdF9NejlpLWxzX2tydFR0TjBrTU1lRGpaYVV5RjRIakxfenU4QzZDS1ByaXlDdU9MX1FvWDg4a2lBLUVPeDZFT1Y1UlNnbmc?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1652715648725-c84d5035e9a2?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-28T20:33:52Z",
+      "dominio": "tagdlaw.com.br",
       "tema": "consumidor-residencial"
     },
     {
@@ -684,66 +748,6 @@
       "data": "2026-12-22T15:29:00Z",
       "dominio": "www.gov.br",
       "tema": "regulacao-institucional"
-    },
-    {
-      "id": "politica-energetica_31928",
-      "titulo": "MME avança em iniciativas para exportação de energia",
-      "lead": "MME avança em iniciativas para exportação de energia",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaV80c3BEWkh3VkV1MVIxSUk3bERXNVM1VTZaVFVZRjljZEZ5SVhzdlA0a1FKbjdCT1dvSXZTUlhJaGo2amJqTEVwQlRrZnhNcXlveGFnWHUtbzh6OTVRcXJ6QzdSY1RnYzZCYWNMZUdBbEI4OEVhRmlQYjNVM2U5VEoxaUl3bDV5RzBIdTZqRXlsaERnalotaXhlQlBhNDZuWHQzUi1QMW9XcWxQNjgxLQ?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-22T10:48:00Z",
-      "dominio": "www.gov.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "empresas_13166",
-      "titulo": "Da geração ao armazenamento: o que esperar dos investimentos em energia limpa em 2027?",
-      "lead": "Da geração ao armazenamento: o que esperar dos investimentos em energia limpa em 2027?",
-      "fonte": "Exame",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV1FORm11N05ZSmF2QTFGSTlOSkxhc3BHbGR0YXhuT1ZHLWZ5ZVJqV2VFYXNHZVF1MmRHNXllVUlHQXBnMHgwUFdUQ00xVm1YUWttNW05TGNGWXlEd2NZdV8yc3dDYkNXaGJlRXpFUk11Z3RsRE12V3ExcFRlU2hvVmJHMFdyVS14SmhtZVJXZS1vTW14ZU1QYnF2RVlpbG43S1RZa0xOT28wVEU?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
-      "editoria": "empresas",
-      "data": "2026-12-22T10:06:40Z",
-      "dominio": "exame.com",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_24329",
-      "titulo": "MME encaminha decreto para viabilizar primeiras ofertas de áreas de eólicas offshore",
-      "lead": "MME encaminha decreto para viabilizar primeiras ofertas de áreas de eólicas offshore",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdkJjV2FFbUdZSEFRZkRnTUc2eWhzM0hULS1ycDQ5dkJwZlpxLUhUZ0lKZXlmUWZkSldTYVdabXhZUE9vUmpsdVNFMlp6WHFTb2ZNb1pndXNPVFNQa2FJbnJFallRekl0elAzYjhDR3J5THNIWTFPWTZ6TVdaMVczcWhBZHFZRlhody1xdUlmMUhYYlYxMG9hUXhaN2V0V2t4enowMUZ6eUxTbVpDQUVoeUh4anpmbzhtR0hqS25rZVRaVmxSeDMzQTJPLWE2Zw?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1548337138-e87d889cc369?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-21T19:50:48Z",
-      "dominio": "megawhat.uol.com.br",
-      "tema": "eolica"
-    },
-    {
-      "id": "transicao_87449",
-      "titulo": "Como o SIN se prepara para a chegada das baterias? Diretor-geral do ONS explica",
-      "lead": "Como o SIN se prepara para a chegada das baterias? Diretor-geral do ONS explica",
-      "fonte": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObEdYZjhDaVBua1lrd1lNdGZuTzEyc3o4RldPTzJPSURJanQwaXJBdXEyaWpndnU4clFUbE51QnR0WGJkTGZfVXVINFE3VHNaMXpQS1VhV2c1Q2pSSG1TMU9JOW1ndkhjdU9UNDczTGlvcEYtdS12SjVhS2dmd293N0xLU1BWLTg?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1732030373864-d37573915751?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-21T19:28:27Z",
-      "dominio": "canalsolar.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "politica-energetica_68396",
-      "titulo": "MME encaminha decreto que regulamenta o marco legal das eólicas offshore e destrava primeiras rodadas de cessão no Brasil",
-      "lead": "MME encaminha decreto que regulamenta o marco legal das eólicas offshore e destrava primeiras rodadas de cessão no Brasil",
-      "fonte": "MME",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQnF5c2M4aHVobGxlNGNtTHFOVUYzTnZZalpzU2dxdDJtRzdfZWt5OHJ5WkJwMklENFhWR2owOGVmM0twbV9TZGVZRzRHT2VJT1h5MWRMa3dKRTRidDlHemhKd2RIOFJ3T2U0Vm50S1FMZVF3RDhOUm01bE01MkxwQnRlbi1wMHJnT2N4YWJkcVpnUm01UDNoS1RSYnBEbWNXVFh1YjIwbE5jTjFLZlUtdmljWFAta2VZeFFRQWJyVnRhN0Z1ZHRzaG5mOVpWSThjM2RtY3VrOWJ2MzdDaThLY2oxLVc1Q19YT0hzYW1xeG1ESHlWSEU1YUpIbnNmV3RwbDJzekVzOG9BZXly?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1587168173357-99c7e95fb5cd?w=600&q=70",
-      "editoria": "politica-energetica",
-      "data": "2026-12-21T18:30:19Z",
-      "dominio": "www.gov.br",
-      "tema": "eolica"
     }
   ]
 }

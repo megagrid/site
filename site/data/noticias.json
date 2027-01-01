@@ -1,14 +1,62 @@
 {
-  "updated": "2026-12-31T19:15:20Z",
+  "updated": "2027-01-01T00:54:28Z",
   "total": 60,
   "itens": [
+    {
+      "id": "politica-energetica_45458",
+      "titulo": "Governo do Brasil aprova o Plano Decenal de Expansão de Energia 2036",
+      "lead": "Governo do Brasil aprova o Plano Decenal de Expansão de Energia 2036",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdm9tdmJmaXMwdTFNTDBvdW5vVFJFd2JJRjFKZzBEUGpULTlzQmZ3WTI2RG5Jd3ZpcmFOUFAyV2hrR2ZrWGFPd21MQlMtWHpKWUZ6NmtFMl9HSXJJMjJiMUtJMDNUazZ0a2loM0VCTGhaUDV0SWJTWmtRcHdmWldUeTFjdmF4cERpZkRuc1kwWnFXSm9jUjFwSFcwUzk1dXlaalFGT19oUGhXQTVzTFNGUFJ3eEY3QQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-31T22:16:39Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "politica-energetica_95742",
+      "titulo": "MME publica plano para eliminar o uso de mercúrio na mineração artesanal de ouro no Brasil",
+      "lead": "MME publica plano para eliminar o uso de mercúrio na mineração artesanal de ouro no Brasil www.gov.br",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORjROdUFkQUZDNVVXbGtrLWZ3YnpvcjFpdEM1b0NtVWpXcEcyMkt4VmlzNHlvdnozOFNTS2RJRjF0UlJMQkFKaTNwSHdaZUJJRnlkMEktcWVCRzVUeFNhZWl2ek44RUgzZ0VuZUE1YVFJLUptVVI4eC1jSjRoa0t3VG5qdzNVYUN6NDRBYmo5NHNJaVc0VE1nQkdfVDczRUZKcDhDNWpTQWRISFJTeTZrYU9KeGNWM1lLbGQtUE9hUHB1N25DNF9HQ1VnU3VycUd4eUpMRmk5MkdQbW1xS3NLOE44VGthQQ?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1777125990655-95b602173140?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-31T22:16:28Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
+    {
+      "id": "tarifas_46916",
+      "titulo": "Goiás começa 2027 sem cobrança extra de bandeira tarifária na conta de luz",
+      "lead": "Goiás começa 2027 sem cobrança extra de bandeira tarifária na conta de luz",
+      "fonte": "Diario de Aparecida",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUzRqS1hWbmRQU3JHclEtcU4wUVl6d2Q4ekEwanN0MTNaa1ljRjBaVEwwa3F2ZHZKejdYaWQ2bTl5THJpUjhQT3lFQ1RheGU3WFdySlpJOW5VVFFfa2FLQTI4ZENJS3I0WVZPSlYzNlgyN21YV2dPRnpzS1ZTWUtCRlU0aXhfV0Eza1dIMl9EVFNkS18tSEJNZmVQYlBiOXlfanhrS3BlZnNibS1LeS1xU2Q0bG45a2h5VG1IZmNxUDI?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1684684383508-261dd0e8f467?w=600&q=70",
+      "editoria": "tarifas",
+      "data": "2026-12-31T20:00:52Z",
+      "dominio": "www.diariodeaparecida.com.br",
+      "tema": "consumidor-residencial"
+    },
+    {
+      "id": "politica-energetica_47168",
+      "titulo": "MME fortalece ações de prevenção e reparação através do Novo Acordo do Rio Doce",
+      "lead": "MME fortalece ações de prevenção e reparação através do Novo Acordo do Rio Doce",
+      "fonte": "MME",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXZvSUYxSHhvU1k0YlgyYUlES2tkcUZTQlpGNXdjX3ZTTXI4cHBzdVdaUmJVX0g2TGYtNnExeEtpMzRiSE9FRlgxNGhCWnQ4N19xblNCNUJmSW51N055bW11Z0dZN1VPRS12eUtYS0pyejZOYnpWWjNUT3FRM0g0VVZxOXV2NmNHVF9vU0poRTliMmhaWEp1WEFvbFNOdjVSUWlBZWhqeWlkWFZGM2tNRGZyNzVyQXpLQjVSbzJjeU52cjFy?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=70",
+      "editoria": "politica-energetica",
+      "data": "2026-12-31T18:54:36Z",
+      "dominio": "www.gov.br",
+      "tema": "regulacao-institucional"
+    },
     {
       "id": "mercado-livre_10142",
       "titulo": "Mercado livre de energia abre para comércio em 2027",
       "lead": "Mercado livre de energia abre para comércio em 2027",
       "fonte": "Claudio Dantas",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pSWJsRzFJVkE1a3cwaFJ3dkxfNXZwckQwYWkwdEEzVmVXNEk5dmpwcVFsZkNpNnNmLWJ0QlRiOVZ6aFBuZjVYNnlwenJhVE9jNERzSjI4UmRxYXg4V2R3b0lGeGFqa0JhdXpr?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=600&q=70",
+      "imagem": "https://images.unsplash.com/photo-1707762890671-52ef6d6f51e7?w=600&q=70",
       "editoria": "mercado-livre",
       "data": "2026-12-31T18:02:00Z",
       "dominio": "claudiodantas.com.br",
@@ -125,6 +173,18 @@
       "data": "2026-12-30T18:25:00Z",
       "dominio": "megawhat.uol.com.br",
       "tema": "regulacao-institucional"
+    },
+    {
+      "id": "mercado-livre_58282",
+      "titulo": "Governo prevê desenvolvimento de modelos do setor elétrico em código aberto",
+      "lead": "Governo prevê desenvolvimento de modelos do setor elétrico em código aberto",
+      "fonte": "Tribuna do Agreste",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNXzkzc2Z2TUpCN1ZjbW53YkNqRDBKZE8tWFJBcGhPcE81cEZqNTlUYjhOeHRKVERjV1p0SGFQajEzNlpYNFpXdlczZmd5M0VGemhNdjZUV0NjMGpxeUdTNndqMVI4bDdmN3cyR2t3Mk9NSkx6V1VhUmJRSGZ6aXM1eFl1TWRxbE9XS3dBdk14VzlBUU43WXRmZU9SbVI0UDBjV3N2SjlPeGM1aXRHbF90czlCbGhOODdmaDdLUGdVN0lKYjBVTzdsT0ZwN1NnejExZlE?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1767424196045-030bbde122a4?w=600&q=70",
+      "editoria": "mercado-livre",
+      "data": "2026-12-30T17:50:00Z",
+      "dominio": "www.tribunadoagreste.com.br",
+      "tema": "precos-mercado"
     },
     {
       "id": "politica-energetica_61060",
@@ -684,69 +744,6 @@
       "data": "2026-12-21T18:30:19Z",
       "dominio": "www.gov.br",
       "tema": "eolica"
-    },
-    {
-      "id": "transicao_71270",
-      "titulo": "Por que os projetos de baterias de energia no Ceará estão entre os mais baratos?",
-      "lead": "Por que os projetos de baterias de energia no Ceará estão entre os mais baratos?",
-      "fonte": "Diário do Nordeste",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSlpuMHVaQi0yZWY1UXp3VkhkM043eHcwYUUtRnB1R2VYX083cXpZcVV3OGgzdUZCdk5Cd2ZYUXpsMzBya0d3WUdtUy1McWtjSE5IZllCV04zeERETW4tUEJ0bHlqSmFMSzhPTnpxem5keUxXSkxWTkhtYU9Ba182WHV6RTR4aFQzLU1JQUU2V0R4TUlQaFhVNTMwcDF1RGhHQnQtQnFKLTlWclZxVHR3eE9rYzY1dHllYVYxWWR5QmtiQlh2ZzZjMUh6eThndENHZS1vVnV4RXZhWHlNNEJKN0VmdzNfc3VUWkxhRTJKVzhoUVRabzkxeGlB?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1605191737662-98ba90cb953e?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-21T17:00:00Z",
-      "dominio": "diariodonordeste.verdesmares.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_24772",
-      "titulo": "Grupo espanhol avança em autoprodução com eólica da Engeform",
-      "lead": "Grupo espanhol avança em autoprodução com eólica da Engeform",
-      "fonte": "MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeE1ZcC12emhBOHdMU1lLN0x4a2FkXzFaX3oxVnEzTjFCelRxNjNYN3p0eVFXQ1RoaUpJWTc5dlBZQVQwdmUzb3Rud1p6TnNTam8zYWZiaTJ4WXk1N2Zpd1ItcFVqQ1ZCSHYwTXVuQTU3NEpfS3ZkdnNhd3E0dS1jZHVWT1dsYUg2M1lDRkp2T09abjBnWm9obk1fckYzNl95UGgwLVZZckk2YnZTZXc?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-21T11:50:52Z",
-      "dominio": "megawhat.uol.com.br",
-      "tambem_em": [
-        "MegaWhat"
-      ],
-      "tema": "eolica"
-    },
-    {
-      "id": "transicao_78309",
-      "titulo": "Licenciamento ambiental é desafio para projetos de baterias, aponta EPE",
-      "lead": "Licenciamento ambiental é desafio para projetos de baterias, aponta EPE",
-      "fonte": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MdnJOaDFIMGRCS2pDa3RjdnpTbkNZMXJtWlVJSi1WYkMyeHhiY2pGWExPWnJOZWNjWjM4cXJnTlJadDNKeUFaX2FIOHJ3aWU5T2ZIX1R1eWZ5T3ZENzRKLWxNV1RtWnJFc1JKR01wcEFCX2VfanFOR2o0SE4?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1717386255785-59c670564341?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-20T20:00:50Z",
-      "dominio": "canalsolar.com.br",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "transicao_30833",
-      "titulo": "Leilões de baterias ampliam alternativas para o sistema elétrico, mas exigem planejamento integrado",
-      "lead": "Leilões de baterias ampliam alternativas para o sistema elétrico, mas exigem planejamento integrado",
-      "fonte": "Exame",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZXRtaDNBSzdoNDY2dVIzMTFCbzFpVlo3U3NraTZndG8tc0FFdkhlNlBkWmJzbXZvZlZackZ6VEZPQ1NZai1oRDhnQ1laelFkWTkwTERGeFVmZUtKRzVBMHZiR1BrOE5pbUlJLTQ0aUpMYU1xWFRHWE1uR1NEZXlNc2VqM3NvNGpZSWpTQ3FtaEwzb1huWlZyT0QwRW1yTHVsTVFuX2l6bDNJdTZndndYeXFiUjA4dVlSd3dyV293?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1742899273038-67ff67477663?w=600&q=70",
-      "editoria": "transicao",
-      "data": "2026-12-20T17:02:22Z",
-      "dominio": "exame.com",
-      "tema": "baterias-armazenamento"
-    },
-    {
-      "id": "mercado-livre_41594",
-      "titulo": "ANEEL estima 2 mil migrações para o Mercado Livre de Energia até maio de 2027",
-      "lead": "ANEEL estima 2 mil migrações para o Mercado Livre de Energia até maio de 2027",
-      "fonte": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0LUFTTTNwWVFhd2Q4alIxVU5aa25zQzFCZExUMUliRHlib0k3Ymc0YUc1S2RtUE1LTW5hZlRkQXlHbGtZLTZFREJzeVJEQnliUHlDci1IMl9lNERPT0pYOWdwZ0szYlFBSFMzZnN1VG9TU1dJR3g4?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1638481826540-7710b13f7d53?w=600&q=70",
-      "editoria": "mercado-livre",
-      "data": "2026-12-19T13:00:46Z",
-      "dominio": "canalsolar.com.br",
-      "tema": "precos-mercado"
     }
   ]
 }

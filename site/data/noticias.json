@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:14:47Z",
+  "updated": "2027-01-02T00:54:12Z",
   "total": 60,
   "itens": [
     {
@@ -105,6 +105,18 @@
       "data": "2026-12-31T16:55:54Z",
       "dominio": "www.gov.br",
       "tema": "termica-gas"
+    },
+    {
+      "id": "empresas_32446",
+      "titulo": "Leilões de transmissão de energia em 2027 podem atrair investimentos de R$ 50 bilhões",
+      "lead": "Leilões de transmissão de energia em 2027 podem atrair investimentos de R$ 50 bilhões",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWkd0TlhqLUhUYTZjQWJPbWVsNGFWQ2JEUm1EcUV2SU1tYm1SbWRiN0h6YXdLLTB2N3hpOHFPQ3Bkb3BfNEwweGw4Z2tBMkJlVHlqaS1JQTdLUDN0b2ZiOE9rR01RbXRkMzVIRU9BY3o5R1RISWpnekVPX3VtRjRmQlNQWktHZWdsbzNnazkwSEtZTUt4NXMzXy1WTHZQcTZRQ2JGa09peWUtYkdQLUJoSHhsWUV4TXVaR2sxNWhR0gHDAUFVX3lxTE9lMlg0ODNidlZhUmg2dkp4RWR0bTV3dVUxWGZSU0VGMEQzUk5lSDZzbGozbTRBU3VzVVBLMU5SRDN6WWs0bVctTkJFMmJtVHlRRV91a29sWElqY3dlem9sZ3NiZ1lWSHFBd1N3M1MtTnFoUXFWT3pVTHVoazUwMTl6eFBtMnRhTVMyV3JHS2pUYmxoWm1YY2dGVEYzcW8ycjlCVDFUano4UjEyN0trTWM3dlhqNVVyeHZkT1Fzd1RidU9Lbw?oc=5",
+      "imagem": "https://images.unsplash.com/photo-1509390559807-3144e7d29097?w=600&q=70",
+      "editoria": "empresas",
+      "data": "2026-12-31T16:39:00Z",
+      "dominio": "www.estadao.com.br",
+      "tema": "transmissao-rede"
     },
     {
       "id": "politica-energetica_29773",
@@ -735,18 +747,6 @@
       "editoria": "mercado-livre",
       "data": "2026-12-22T17:22:00Z",
       "dominio": "www.ccee.org.br",
-      "tema": "regulacao-institucional"
-    },
-    {
-      "id": "regulacao_14391",
-      "titulo": "ANEEL informa indisponibilidade do Sistema de Protocolo Digital (SPD) na segunda-feira (28)",
-      "lead": "ANEEL informa indisponibilidade do Sistema de Protocolo Digital (SPD) na segunda-feira (28) Governo Federal",
-      "fonte": "ANEEL",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTEVQRXFNNFI3S3JhYUxfcGdramZGS2gwX09Ld2NyOHM3YkhqbVVNbWlzekdnOUdqQnA4VWlQbGpOMUNiVnBOSXE0NU5xWTFkNVhWUEJNdi1CWDhzRFktOFVlcTYxT3ZjRWh4SzZDX2tGZ2VtcTlIVWV3bkgxcF83dTRucDNkR01WQWlCdVd5aEhGcUpHWDY4UmpwTTZSUk5ERlZTWTYyVXhWUVVjYUVOdkpRRFRiOXVlT09JUHhsTER2bzdOM1ZXMXlIVmxEdXJTS0NSOTM5aXc?oc=5",
-      "imagem": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=600&q=70",
-      "editoria": "regulacao",
-      "data": "2026-12-22T15:29:00Z",
-      "dominio": "www.gov.br",
       "tema": "regulacao-institucional"
     }
   ]
